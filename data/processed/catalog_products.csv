@@ -1,0 +1,195 @@
+product_id,title,category,price_usd,discount_pct,rating,stock,brand,sku,availability_status,min_order_qty,weight_field_raw
+1,Essence Mascara Lash Princess,beauty,9.99,10.48,2.56,99,Essence,BEA-ESS-ESS-001,In Stock,48,4
+2,Eyeshadow Palette with Mirror,beauty,19.99,18.19,2.86,34,Glamour Beauty,BEA-GLA-EYE-002,In Stock,20,9
+3,Powder Canister,beauty,14.99,9.84,4.64,89,Velvet Touch,BEA-VEL-POW-003,In Stock,22,8
+4,Red Lipstick,beauty,12.99,12.16,4.36,91,Chic Cosmetics,BEA-CHI-LIP-004,In Stock,40,1
+5,Red Nail Polish,beauty,8.99,11.44,4.32,79,Nail Couture,BEA-NAI-NAI-005,In Stock,22,8
+6,Calvin Klein CK One,fragrances,49.99,1.89,4.37,29,Calvin Klein,FRA-CAL-CAL-006,In Stock,9,7
+7,Chanel Coco Noir Eau De,fragrances,129.99,16.51,4.26,58,Chanel,FRA-CHA-CHA-007,In Stock,1,7
+8,Dior J'adore,fragrances,89.99,14.72,3.8,98,Dior,FRA-DIO-DIO-008,In Stock,10,4
+9,Dolce Shine Eau de,fragrances,69.99,0.62,3.96,4,Dolce & Gabbana,FRA-DOL-DOL-009,Low Stock,2,6
+10,Gucci Bloom Eau de,fragrances,79.99,14.39,2.74,91,Gucci,FRA-GUC-GUC-010,In Stock,2,7
+11,Annibale Colombo Bed,furniture,1899.99,8.57,4.77,88,Annibale Colombo,FUR-ANN-ANN-011,In Stock,1,10
+12,Annibale Colombo Sofa,furniture,2499.99,14.4,3.92,60,Annibale Colombo,FUR-ANN-ANN-012,In Stock,1,6
+13,Bedside Table African Cherry,furniture,299.99,19.09,2.87,64,Furniture Co.,FUR-FUR-BED-013,In Stock,3,2
+14,Knoll Saarinen Executive Conference Chair,furniture,499.99,2.01,4.88,26,Knoll,FUR-KNO-KNO-014,In Stock,5,10
+15,Wooden Bathroom Sink With Mirror,furniture,799.99,8.8,3.59,7,Bath Trends,FUR-BAT-WOO-015,Low Stock,2,10
+16,Apple,groceries,1.99,12.62,4.19,8,Unbranded,GRO-BRD-APP-016,In Stock,7,9
+17,Beef Steak,groceries,12.99,9.61,4.47,86,Unbranded,GRO-BRD-BEE-017,In Stock,43,10
+18,Cat Food,groceries,8.99,9.58,3.13,46,Unbranded,GRO-BRD-FOO-018,In Stock,18,10
+19,Chicken Meat,groceries,9.99,13.7,3.19,97,Unbranded,GRO-BRD-CHI-019,In Stock,22,1
+20,Cooking Oil,groceries,4.99,9.33,4.8,10,Unbranded,GRO-BRD-COO-020,In Stock,46,5
+21,Cucumber,groceries,1.49,0.16,4.07,84,Unbranded,GRO-BRD-CUC-021,In Stock,2,4
+22,Dog Food,groceries,10.99,10.27,4.55,71,Unbranded,GRO-BRD-FOO-022,In Stock,43,10
+23,Eggs,groceries,2.99,11.05,2.53,9,Unbranded,GRO-BRD-EGG-023,In Stock,32,2
+24,Fish Steak,groceries,14.99,4.23,3.78,74,Unbranded,GRO-BRD-FIS-024,In Stock,50,6
+25,Green Bell Pepper,groceries,1.29,0.16,3.25,33,Unbranded,GRO-BRD-GRE-025,In Stock,12,2
+26,Green Chili Pepper,groceries,0.99,1.0,3.66,3,Unbranded,GRO-BRD-GRE-026,Low Stock,39,7
+27,Honey Jar,groceries,6.99,14.4,3.97,34,Unbranded,GRO-BRD-HON-027,In Stock,47,2
+28,Ice Cream,groceries,5.49,8.69,3.39,27,Unbranded,GRO-BRD-CRE-028,In Stock,42,1
+29,Juice,groceries,3.99,12.06,3.94,50,Unbranded,GRO-BRD-JUI-029,In Stock,25,1
+30,Kiwi,groceries,2.49,15.22,4.93,99,Unbranded,GRO-BRD-KIW-030,In Stock,30,5
+31,Lemon,groceries,0.79,9.7,3.53,31,Unbranded,GRO-BRD-LEM-031,In Stock,29,3
+32,Milk,groceries,3.49,13.74,2.61,27,Unbranded,GRO-BRD-MIL-032,In Stock,5,5
+33,Mulberry,groceries,4.99,12.87,4.95,99,Unbranded,GRO-BRD-MUL-033,In Stock,43,5
+34,Nescafe Coffee,groceries,7.99,1.59,4.82,57,Unbranded,GRO-BRD-NES-034,In Stock,8,6
+35,Potatoes,groceries,2.29,5.38,4.81,13,Unbranded,GRO-BRD-POT-035,In Stock,9,9
+36,Protein Powder,groceries,19.99,7.59,4.18,80,Unbranded,GRO-BRD-PRO-036,In Stock,6,9
+37,Red Onions,groceries,1.99,9.9,4.2,82,Unbranded,GRO-BRD-ONI-037,In Stock,8,9
+38,Rice,groceries,5.99,9.29,3.18,59,Unbranded,GRO-BRD-RIC-038,In Stock,20,5
+39,Soft Drinks,groceries,1.99,17.48,4.75,53,Unbranded,GRO-BRD-SOF-039,In Stock,10,9
+40,Strawberry,groceries,3.99,1.12,3.08,46,Unbranded,GRO-BRD-STR-040,In Stock,12,1
+41,Tissue Paper Box,groceries,2.49,13.28,2.69,86,Unbranded,GRO-BRD-TIS-041,In Stock,44,1
+42,Water,groceries,0.99,14.92,4.96,53,Unbranded,GRO-BRD-WAT-042,In Stock,28,4
+43,Decoration Swing,home-decoration,59.99,10.41,3.16,47,Unbranded,HOM-BRD-DEC-043,In Stock,8,4
+44,Family Tree Photo Frame,home-decoration,29.99,14.87,4.53,77,Unbranded,HOM-BRD-FAM-044,In Stock,15,1
+45,House Showpiece Plant,home-decoration,39.99,7.46,4.67,28,Unbranded,HOM-BRD-HOU-045,In Stock,3,8
+46,Plant Pot,home-decoration,14.99,6.84,3.01,59,Unbranded,HOM-BRD-PLA-046,In Stock,31,9
+47,Table Lamp,home-decoration,49.99,7.09,3.55,9,Unbranded,HOM-BRD-TAB-047,In Stock,2,4
+48,Bamboo Spatula,kitchen-accessories,7.99,2.84,3.27,37,Unbranded,KIT-BRD-BAM-048,In Stock,29,3
+49,Black Aluminium Cup,kitchen-accessories,5.99,15.65,4.46,75,Unbranded,KIT-BRD-BLA-049,In Stock,48,7
+50,Black Whisk,kitchen-accessories,9.99,10.24,3.9,73,Unbranded,KIT-BRD-BLA-050,In Stock,40,1
+51,Boxed Blender,kitchen-accessories,39.99,7.26,4.56,9,Unbranded,KIT-BRD-BOX-051,In Stock,4,1
+52,Carbon Steel Wok,kitchen-accessories,29.99,6.53,4.05,40,Unbranded,KIT-BRD-CAR-052,In Stock,9,2
+53,Chopping Board,kitchen-accessories,12.99,8.03,3.7,14,Unbranded,KIT-BRD-CHO-053,In Stock,5,2
+54,Citrus Squeezer Yellow,kitchen-accessories,8.99,12.1,4.63,22,Unbranded,KIT-BRD-CIT-054,In Stock,38,2
+55,Egg Slicer,kitchen-accessories,6.99,14.76,3.09,40,Unbranded,KIT-BRD-SLI-055,In Stock,32,2
+56,Electric Stove,kitchen-accessories,49.99,14.04,4.11,21,Unbranded,KIT-BRD-ELE-056,In Stock,8,5
+57,Fine Mesh Strainer,kitchen-accessories,9.99,3.5,3.04,85,Unbranded,KIT-BRD-FIN-057,In Stock,43,9
+58,Fork,kitchen-accessories,3.99,8.07,3.11,7,Unbranded,KIT-BRD-FOR-058,In Stock,36,9
+59,Glass,kitchen-accessories,4.99,7.92,4.02,46,Unbranded,KIT-BRD-GLA-059,In Stock,17,10
+60,Grater Black,kitchen-accessories,10.99,3.56,3.21,84,Unbranded,KIT-BRD-GRA-060,In Stock,5,3
+61,Hand Blender,kitchen-accessories,34.99,17.02,3.86,84,Unbranded,KIT-BRD-HAN-061,In Stock,11,5
+62,Ice Cube Tray,kitchen-accessories,5.99,0.63,4.71,13,Unbranded,KIT-BRD-CUB-062,In Stock,16,3
+63,Kitchen Sieve,kitchen-accessories,7.99,18.91,3.09,68,Unbranded,KIT-BRD-KIT-063,In Stock,5,5
+64,Knife,kitchen-accessories,14.99,18.86,3.26,7,Unbranded,KIT-BRD-KNI-064,Low Stock,50,3
+65,Lunch Box,kitchen-accessories,12.99,10.34,4.93,94,Unbranded,KIT-BRD-LUN-065,In Stock,39,9
+66,Microwave Oven,kitchen-accessories,89.99,12.13,4.82,59,Unbranded,KIT-BRD-MIC-066,In Stock,4,9
+67,Mug Tree Stand,kitchen-accessories,15.99,9.25,2.64,88,Unbranded,KIT-BRD-TRE-067,In Stock,45,3
+68,Pan,kitchen-accessories,24.99,3.0,2.79,90,Unbranded,KIT-BRD-PRD-068,In Stock,17,8
+69,Plate,kitchen-accessories,3.99,7.31,3.65,66,Unbranded,KIT-BRD-PLA-069,In Stock,6,4
+70,Red Tongs,kitchen-accessories,6.99,14.52,4.42,82,Unbranded,KIT-BRD-TON-070,In Stock,23,7
+71,Silver Pot With Glass Cap,kitchen-accessories,39.99,5.7,3.22,40,Unbranded,KIT-BRD-SIL-071,In Stock,10,7
+72,Slotted Turner,kitchen-accessories,8.99,13.35,3.4,88,Unbranded,KIT-BRD-SLO-072,In Stock,34,8
+73,Spice Rack,kitchen-accessories,19.99,12.09,4.87,79,Unbranded,KIT-BRD-SPI-073,In Stock,18,7
+74,Spoon,kitchen-accessories,4.99,1.53,4.03,59,Unbranded,KIT-BRD-SPO-074,In Stock,15,6
+75,Tray,kitchen-accessories,16.99,7.48,4.62,71,Unbranded,KIT-BRD-TRA-075,In Stock,23,10
+76,Wooden Rolling Pin,kitchen-accessories,11.99,9.75,2.92,80,Unbranded,KIT-BRD-WOO-076,In Stock,11,7
+77,Yellow Peeler,kitchen-accessories,5.99,12.48,4.24,35,Unbranded,KIT-BRD-YEL-077,In Stock,6,7
+78,Apple MacBook Pro 14 Inch Space Grey,laptops,1999.99,4.69,3.65,24,Apple,LAP-APP-APP-078,In Stock,1,9
+79,Asus Zenbook Pro Dual Screen Laptop,laptops,1799.99,11.14,3.95,45,Asus,LAP-ASU-ASU-079,In Stock,1,9
+80,Huawei Matebook X Pro,laptops,1399.99,9.38,4.98,75,Huawei,LAP-HUA-HUA-080,In Stock,1,9
+81,Lenovo Yoga 920,laptops,1099.99,6.55,2.86,40,Lenovo,LAP-LEN-LEN-081,In Stock,1,9
+82,New DELL XPS 13 9300 Laptop,laptops,1499.99,11.89,2.67,74,Dell,LAP-DEL-DEL-082,In Stock,1,2
+83,Blue & Black Check Shirt,mens-shirts,29.99,15.35,3.64,38,Fashion Trends,MEN-FAS-BLU-083,In Stock,18,4
+84,Gigabyte Aorus Men Tshirt,mens-shirts,24.99,0.94,3.18,90,Gigabyte,MEN-GIG-GIG-084,In Stock,16,4
+85,Man Plaid Shirt,mens-shirts,34.99,19.5,3.46,82,Classic Wear,MEN-CLA-PLA-085,In Stock,13,3
+86,Man Short Sleeve Shirt,mens-shirts,19.99,6.83,2.9,2,Casual Comfort,MEN-CAS-SHO-086,Low Stock,4,2
+87,Men Check Shirt,mens-shirts,27.99,11.38,2.72,95,Urban Chic,MEN-URB-CHE-087,In Stock,12,10
+88,Nike Air Jordan 1 Red And Black,mens-shoes,149.99,4.12,4.77,7,Nike,MEN-NIK-NIK-088,In Stock,1,3
+89,Nike Baseball Cleats,mens-shoes,79.99,18.04,3.88,12,Nike,MEN-NIK-NIK-089,In Stock,3,9
+90,Puma Future Rider Trainers,mens-shoes,89.99,4.2,4.9,90,Puma,MEN-PUM-PUM-090,In Stock,10,6
+91,Sports Sneakers Off White & Red,mens-shoes,119.99,4.97,4.77,17,Off White,MEN-OFF-SPO-091,In Stock,5,7
+92,Sports Sneakers Off White Red,mens-shoes,109.99,0.04,4.69,62,Off White,MEN-OFF-SPO-092,In Stock,3,9
+93,Brown Leather Belt Watch,mens-watches,89.99,5.99,4.19,32,Fashion Timepieces,MEN-FAS-BRO-093,In Stock,7,10
+94,Longines Master Collection,mens-watches,1499.99,17.24,3.87,100,Longines,MEN-LON-LON-094,In Stock,1,4
+95,Rolex Cellini Date Black Dial,mens-watches,8999.99,8.88,4.97,40,Rolex,MEN-ROL-ROL-095,In Stock,1,2
+96,Rolex Cellini Moonphase,mens-watches,12999.99,17.52,2.58,36,Rolex,MEN-ROL-ROL-096,In Stock,1,2
+97,Rolex Datejust,mens-watches,10999.99,3.73,3.66,86,Rolex,MEN-ROL-ROL-097,In Stock,1,4
+98,Rolex Submariner Watch,mens-watches,13999.99,5.05,2.69,55,Rolex,MEN-ROL-ROL-098,In Stock,1,4
+99,Amazon Echo Plus,mobile-accessories,99.99,12.07,4.99,61,Amazon,MOB-AMA-AMA-099,In Stock,9,5
+100,Apple Airpods,mobile-accessories,129.99,15.54,4.15,67,Apple,MOB-APP-APP-100,In Stock,4,4
+101,Apple AirPods Max Silver,mobile-accessories,549.99,13.67,3.47,59,Apple,MOB-APP-APP-101,In Stock,1,2
+102,Apple Airpower Wireless Charger,mobile-accessories,79.99,4.48,3.68,1,Apple,MOB-APP-APP-102,Low Stock,7,5
+103,Apple HomePod Mini Cosmic Grey,mobile-accessories,99.99,18.1,4.62,27,Apple,MOB-APP-APP-103,In Stock,8,10
+104,Apple iPhone Charger,mobile-accessories,19.99,18.52,4.15,31,Apple,MOB-APP-APP-104,In Stock,14,1
+105,Apple MagSafe Battery Pack,mobile-accessories,99.99,17.17,3.62,1,Apple,MOB-APP-APP-105,Low Stock,4,6
+106,Apple Watch Series 4 Gold,mobile-accessories,349.99,12.02,2.74,33,Apple,MOB-APP-APP-106,In Stock,3,6
+107,Beats Flex Wireless Earphones,mobile-accessories,49.99,5.73,4.24,50,Beats,MOB-BEA-BEA-107,In Stock,17,8
+108,iPhone 12 Silicone Case with MagSafe Plum,mobile-accessories,29.99,13.85,3.62,69,Apple,MOB-APP-IPH-108,In Stock,4,7
+109,Monopod,mobile-accessories,19.99,8.58,4.43,48,TechGear,MOB-TEC-MON-109,In Stock,30,10
+110,Selfie Lamp with iPhone,mobile-accessories,14.99,19.4,3.55,58,GadgetMaster,MOB-GAD-SEL-110,In Stock,22,10
+111,Selfie Stick Monopod,mobile-accessories,12.99,19.12,3.88,11,SnapTech,MOB-SNA-SEL-111,In Stock,8,2
+112,TV Studio Camera Pedestal,mobile-accessories,499.99,8.31,2.78,15,ProVision,MOB-PRO-STU-112,In Stock,1,4
+113,Generic Motorcycle,motorcycle,3999.99,12.1,4.91,34,Generic Motors,MOT-GEN-GEN-113,In Stock,1,8
+114,Kawasaki Z800,motorcycle,8999.99,9.77,3.98,52,Kawasaki,MOT-KAW-KAW-114,In Stock,1,9
+115,MotoGP CI.H1,motorcycle,14999.99,6.92,2.97,10,MotoGP,MOT-MOT-MOT-115,In Stock,1,1
+116,Scooter Motorcycle,motorcycle,2999.99,6.27,2.53,84,ScootMaster,MOT-SCO-SCO-116,In Stock,1,7
+117,Sportbike Motorcycle,motorcycle,7499.99,11.58,3.94,0,SpeedMaster,MOT-SPE-SPO-117,Out of Stock,1,10
+118,Attitude Super Leaves Hand Soap,skin-care,8.99,18.49,3.19,94,Attitude,SKI-ATT-ATT-118,In Stock,41,1
+119,Olay Ultra Moisture Shea Butter Body Wash,skin-care,12.99,16.39,4.51,34,Olay,SKI-OLA-OLA-119,In Stock,33,4
+120,Vaseline Men Body and Face Lotion,skin-care,9.99,13.39,3.16,95,Vaseline,SKI-VAS-VAS-120,In Stock,9,4
+121,iPhone 5s,smartphones,199.99,12.91,2.83,25,Apple,SMA-APP-IPH-121,In Stock,3,2
+122,iPhone 6,smartphones,299.99,6.69,3.41,60,Apple,SMA-APP-IPH-122,In Stock,5,7
+123,iPhone 13 Pro,smartphones,1099.99,9.37,4.12,56,Apple,SMA-APP-IPH-123,In Stock,1,8
+124,iPhone X,smartphones,899.99,19.59,2.51,37,Apple,SMA-APP-IPH-124,In Stock,2,1
+125,Oppo A57,smartphones,249.99,2.43,3.94,19,Oppo,SMA-OPP-OPP-125,In Stock,3,5
+126,Oppo F19 Pro Plus,smartphones,399.99,18.64,3.51,78,Oppo,SMA-OPP-OPP-126,In Stock,1,6
+127,Oppo K1,smartphones,299.99,18.29,4.25,55,Oppo,SMA-OPP-OPP-127,In Stock,5,5
+128,Realme C35,smartphones,149.99,15.3,4.2,48,Realme,SMA-REA-REA-128,In Stock,3,2
+129,Realme X,smartphones,299.99,6.95,3.7,12,Realme,SMA-REA-REA-129,In Stock,3,4
+130,Realme XT,smartphones,349.99,11.51,4.58,80,Realme,SMA-REA-REA-130,In Stock,3,3
+131,Samsung Galaxy S7,smartphones,299.99,19.55,3.3,67,Samsung,SMA-SAM-SAM-131,In Stock,1,10
+132,Samsung Galaxy S8,smartphones,499.99,19.45,4.4,0,Samsung,SMA-SAM-SAM-132,Out of Stock,4,6
+133,Samsung Galaxy S10,smartphones,699.99,5.59,3.06,19,Samsung,SMA-SAM-SAM-133,In Stock,2,9
+134,Vivo S1,smartphones,249.99,10.17,3.5,50,Vivo,SMA-VIV-VIV-134,In Stock,1,4
+135,Vivo V9,smartphones,299.99,17.67,3.6,82,Vivo,SMA-VIV-VIV-135,In Stock,2,4
+136,Vivo X21,smartphones,499.99,17.41,4.26,7,Vivo,SMA-VIV-VIV-136,In Stock,3,10
+137,American Football,sports-accessories,19.99,4.93,4.91,53,Unbranded,SPO-BRD-AME-137,In Stock,1,2
+138,Baseball Ball,sports-accessories,8.99,1.71,2.57,100,Unbranded,SPO-BRD-BAS-138,In Stock,11,5
+139,Baseball Glove,sports-accessories,24.99,2.9,3.96,22,Unbranded,SPO-BRD-BAS-139,In Stock,8,1
+140,Basketball,sports-accessories,14.99,7.44,4.66,75,Unbranded,SPO-BRD-BAS-140,In Stock,11,7
+141,Basketball Rim,sports-accessories,39.99,7.74,4.6,43,Unbranded,SPO-BRD-BAS-141,In Stock,9,1
+142,Cricket Ball,sports-accessories,12.99,8.63,3.53,30,Unbranded,SPO-BRD-CRI-142,In Stock,11,7
+143,Cricket Bat,sports-accessories,29.99,3.29,3.17,98,Unbranded,SPO-BRD-CRI-143,In Stock,16,10
+144,Cricket Helmet,sports-accessories,44.99,9.64,4.69,10,Unbranded,SPO-BRD-CRI-144,In Stock,4,10
+145,Cricket Wicket,sports-accessories,29.99,16.93,4.73,25,Unbranded,SPO-BRD-CRI-145,In Stock,20,5
+146,Feather Shuttlecock,sports-accessories,5.99,2.95,2.85,95,Unbranded,SPO-BRD-FEA-146,In Stock,30,4
+147,Football,sports-accessories,17.99,5.15,3.28,96,Unbranded,SPO-BRD-FOO-147,In Stock,27,1
+148,Golf Ball,sports-accessories,9.99,17.37,4.3,84,Unbranded,SPO-BRD-GOL-148,In Stock,40,3
+149,Iron Golf,sports-accessories,49.99,6.53,4.41,90,Unbranded,SPO-BRD-IRO-149,In Stock,8,2
+150,Metal Baseball Bat,sports-accessories,29.99,19.51,4.66,16,Unbranded,SPO-BRD-MET-150,In Stock,9,7
+151,Tennis Ball,sports-accessories,6.99,11.76,4.06,28,Unbranded,SPO-BRD-TEN-151,In Stock,6,3
+152,Tennis Racket,sports-accessories,49.99,19.61,4.03,6,Unbranded,SPO-BRD-TEN-152,Low Stock,5,7
+153,Volleyball,sports-accessories,11.99,12.25,3.84,0,Unbranded,SPO-BRD-VOL-153,Out of Stock,44,3
+154,Black Sun Glasses,sunglasses,29.99,4.94,4.41,60,Fashion Shades,SUN-FAS-BLA-154,In Stock,17,1
+155,Classic Sun Glasses,sunglasses,24.99,4.94,3.86,1,Fashion Shades,SUN-FAS-CLA-155,Low Stock,18,8
+156,Green and Black Glasses,sunglasses,34.99,1.01,4.55,24,Fashion Shades,SUN-FAS-GRE-156,In Stock,15,7
+157,Party Glasses,sunglasses,19.99,11.22,2.79,86,Fashion Fun,SUN-FAS-PAR-157,In Stock,39,9
+158,Sunglasses,sunglasses,22.99,1.51,3.02,27,Fashion Shades,SUN-FAS-SUN-158,In Stock,8,1
+159,iPad Mini 2021 Starlight,tablets,499.99,3.64,3.18,47,Apple,TAB-APP-IPA-159,In Stock,3,5
+160,Samsung Galaxy Tab S8 Plus Grey,tablets,599.99,13.31,4.68,62,Samsung,TAB-SAM-SAM-160,In Stock,1,1
+161,Samsung Galaxy Tab White,tablets,349.99,18.2,3.72,92,Samsung,TAB-SAM-SAM-161,In Stock,5,5
+162,Blue Frock,tops,29.99,12.13,4.17,52,Unbranded,TOP-BRD-BLU-162,In Stock,4,5
+163,Girl Summer Dress,tops,19.99,19.2,4.77,43,Unbranded,TOP-BRD-GIR-163,In Stock,46,5
+164,Gray Dress,tops,34.99,14.28,2.72,55,Unbranded,TOP-BRD-GRA-164,In Stock,13,1
+165,Short Frock,tops,24.99,13.45,3.23,22,Unbranded,TOP-BRD-SHO-165,In Stock,5,10
+166,Tartan Dress,tops,39.99,12.95,4.05,73,Unbranded,TOP-BRD-TAR-166,In Stock,1,8
+167,300 Touring,vehicle,28999.99,3.98,4.05,54,Chrysler,VEH-CHR-TOU-167,In Stock,1,9
+168,Charger SXT RWD,vehicle,32999.99,8.23,2.58,57,Dodge,VEH-DOD-CHA-168,In Stock,1,6
+169,Dodge Hornet GT Plus,vehicle,24999.99,2.63,2.65,82,Dodge,VEH-DOD-DOD-169,In Stock,1,8
+170,Durango SXT RWD,vehicle,36999.99,16.44,4.07,95,Dodge,VEH-DOD-DUR-170,In Stock,1,1
+171,Pacifica Touring,vehicle,31999.99,14.76,3.62,53,Chrysler,VEH-CHR-PAC-171,In Stock,1,9
+172,Blue Women's Handbag,womens-bags,49.99,17.88,2.92,76,Fashionista,WOM-FAS-BLU-172,In Stock,5,7
+173,Heshe Women's Leather Bag,womens-bags,129.99,3.87,4.92,99,Heshe,WOM-HES-HES-173,In Stock,5,3
+174,Prada Women Bag,womens-bags,599.99,14.09,2.71,75,Prada,WOM-PRA-PRA-174,In Stock,1,4
+175,White Faux Leather Backpack,womens-bags,39.99,15.2,3.36,39,Urban Chic,WOM-URB-WHI-175,In Stock,7,7
+176,Women Handbag Black,womens-bags,59.99,11.63,2.89,11,Elegance Collection,WOM-ELE-WOM-176,In Stock,9,6
+177,Black Women's Gown,womens-dresses,129.99,10.48,3.64,25,Unbranded,WOM-BRD-BLA-177,In Stock,5,2
+178,Corset Leather With Skirt,womens-dresses,89.99,16.26,3.05,30,Unbranded,WOM-BRD-COR-178,In Stock,3,1
+179,Corset With Black Skirt,womens-dresses,79.99,15.06,4.52,33,Unbranded,WOM-BRD-COR-179,In Stock,5,7
+180,Dress Pea,womens-dresses,49.99,17.68,4.88,6,Unbranded,WOM-BRD-DRE-180,Low Stock,6,1
+181,Marni Red & Black Suit,womens-dresses,179.99,19.02,4.48,62,Unbranded,WOM-BRD-MAR-181,In Stock,2,3
+182,Green Crystal Earring,womens-jewellery,29.99,15.24,3.96,54,Unbranded,WOM-BRD-GRE-182,In Stock,15,2
+183,Green Oval Earring,womens-jewellery,24.99,15.18,3.57,73,Unbranded,WOM-BRD-GRE-183,In Stock,19,10
+184,Tropical Earring,womens-jewellery,19.99,0.76,4.4,1,Unbranded,WOM-BRD-TRO-184,Low Stock,31,3
+185,Black & Brown Slipper,womens-shoes,19.99,3.33,2.53,3,Comfort Trends,WOM-COM-BLA-185,Low Stock,47,5
+186,Calvin Klein Heel Shoes,womens-shoes,79.99,3.19,4.92,93,Calvin Klein,WOM-CAL-CAL-186,In Stock,6,6
+187,Golden Shoes Woman,womens-shoes,49.99,13.93,3.26,88,Fashion Diva,WOM-FAS-GOL-187,In Stock,7,4
+188,Pampi Shoes,womens-shoes,29.99,14.14,3.05,49,Pampi,WOM-PAM-PAM-188,In Stock,12,7
+189,Red Shoes,womens-shoes,34.99,17.69,3.25,7,Fashion Express,WOM-FAS-SHO-189,Low Stock,8,10
+190,IWC Ingenieur Automatic Steel,womens-watches,4999.99,9.45,2.93,90,IWC,WOM-IWC-ING-190,In Stock,1,3
+191,Rolex Cellini Moonphase,womens-watches,15999.99,4.11,3.83,52,Rolex,WOM-ROL-ROL-191,In Stock,1,10
+192,Rolex Datejust Women,womens-watches,10999.99,15.94,2.86,4,Rolex,WOM-ROL-ROL-192,Low Stock,1,3
+193,Watch Gold for Women,womens-watches,799.99,18.34,4.24,0,Fashion Gold,WOM-FAS-WAT-193,Out of Stock,1,1
+194,Women's Wrist Watch,womens-watches,129.99,12.6,3.52,12,Fashion Co.,WOM-FAS-WOM-194,In Stock,5,1

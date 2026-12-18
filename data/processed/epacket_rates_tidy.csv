@@ -1,0 +1,2912 @@
+country_label,iso3,zone,weight_oz,weight_lb,rate_usd
+Canada,CAN,1,1.0,0.0625,6.64
+Canada,CAN,1,2.0,0.125,6.94
+Canada,CAN,1,3.0,0.1875,7.24
+Canada,CAN,1,4.0,0.25,7.54
+Canada,CAN,1,5.0,0.3125,7.84
+Canada,CAN,1,6.0,0.375,8.14
+Canada,CAN,1,7.0,0.4375,8.43
+Canada,CAN,1,8.0,0.5,8.75
+Canada,CAN,1,9.0,0.5625,9.04
+Canada,CAN,1,10.0,0.625,9.34
+Canada,CAN,1,11.0,0.6875,9.63
+Canada,CAN,1,12.0,0.75,9.94
+Canada,CAN,1,13.0,0.8125,10.24
+Canada,CAN,1,14.0,0.875,10.53
+Canada,CAN,1,15.0,0.9375,10.85
+Canada,CAN,1,16.0,1.0,11.14
+Canada,CAN,1,17.0,1.0625,11.44
+Canada,CAN,1,18.0,1.125,11.74
+Canada,CAN,1,19.0,1.1875,12.04
+Canada,CAN,1,20.0,1.25,12.33
+Canada,CAN,1,21.0,1.3125,12.64
+Canada,CAN,1,22.0,1.375,12.95
+Canada,CAN,1,23.0,1.4375,13.24
+Canada,CAN,1,24.0,1.5,13.54
+Canada,CAN,1,25.0,1.5625,13.84
+Canada,CAN,1,26.0,1.625,14.14
+Canada,CAN,1,27.0,1.6875,14.43
+Canada,CAN,1,28.0,1.75,14.74
+Canada,CAN,1,29.0,1.8125,15.03
+Canada,CAN,1,30.0,1.875,15.34
+Canada,CAN,1,31.0,1.9375,15.65
+Canada,CAN,1,32.0,2.0,15.94
+Canada,CAN,1,33.0,2.0625,16.24
+Canada,CAN,1,34.0,2.125,16.54
+Canada,CAN,1,35.0,2.1875,16.84
+Canada,CAN,1,36.0,2.25,17.13
+Canada,CAN,1,37.0,2.3125,17.45
+Canada,CAN,1,38.0,2.375,17.74
+Canada,CAN,1,39.0,2.4375,18.04
+Canada,CAN,1,40.0,2.5,18.35
+Canada,CAN,1,41.0,2.5625,18.64
+Canada,CAN,1,42.0,2.625,18.94
+Canada,CAN,1,43.0,2.6875,19.23
+Canada,CAN,1,44.0,2.75,19.55
+Canada,CAN,1,45.0,2.8125,19.84
+Canada,CAN,1,46.0,2.875,20.14
+Canada,CAN,1,47.0,2.9375,20.44
+Canada,CAN,1,48.0,3.0,20.74
+Canada,CAN,1,49.0,3.0625,21.04
+Canada,CAN,1,50.0,3.125,21.34
+Canada,CAN,1,51.0,3.1875,21.65
+Canada,CAN,1,52.0,3.25,21.94
+Canada,CAN,1,53.0,3.3125,22.25
+Canada,CAN,1,54.0,3.375,22.54
+Canada,CAN,1,55.0,3.4375,22.84
+Canada,CAN,1,56.0,3.5,23.13
+Canada,CAN,1,57.0,3.5625,23.44
+Canada,CAN,1,58.0,3.625,23.75
+Canada,CAN,1,59.0,3.6875,24.04
+Canada,CAN,1,60.0,3.75,24.35
+Canada,CAN,1,61.0,3.8125,24.64
+Canada,CAN,1,62.0,3.875,24.94
+Canada,CAN,1,63.0,3.9375,25.24
+Canada,CAN,1,64.0,4.0,25.54
+Canada,CAN,1,65.0,4.0625,25.83
+Canada,CAN,1,66.0,4.125,26.15
+Canada,CAN,1,67.0,4.1875,26.45
+Canada,CAN,1,68.0,4.25,26.74
+Canada,CAN,1,69.0,4.3125,27.05
+Canada,CAN,1,70.0,4.375,27.34
+Canada,CAN,1,70.4,4.4,27.47
+"Georgia, Republic of",GEO,3,1.0,0.0625,3.94
+"Georgia, Republic of",GEO,3,2.0,0.125,4.76
+"Georgia, Republic of",GEO,3,3.0,0.1875,5.56
+"Georgia, Republic of",GEO,3,4.0,0.25,6.38
+"Georgia, Republic of",GEO,3,5.0,0.3125,7.19
+"Georgia, Republic of",GEO,3,6.0,0.375,8.0
+"Georgia, Republic of",GEO,3,7.0,0.4375,8.82
+"Georgia, Republic of",GEO,3,8.0,0.5,9.63
+"Georgia, Republic of",GEO,3,9.0,0.5625,10.44
+"Georgia, Republic of",GEO,3,10.0,0.625,11.25
+"Georgia, Republic of",GEO,3,11.0,0.6875,12.06
+"Georgia, Republic of",GEO,3,12.0,0.75,12.88
+"Georgia, Republic of",GEO,3,13.0,0.8125,13.69
+"Georgia, Republic of",GEO,3,14.0,0.875,14.5
+"Georgia, Republic of",GEO,3,15.0,0.9375,15.31
+"Georgia, Republic of",GEO,3,16.0,1.0,16.12
+"Georgia, Republic of",GEO,3,17.0,1.0625,16.94
+"Georgia, Republic of",GEO,3,18.0,1.125,17.76
+"Georgia, Republic of",GEO,3,19.0,1.1875,18.56
+"Georgia, Republic of",GEO,3,20.0,1.25,19.37
+"Georgia, Republic of",GEO,3,21.0,1.3125,20.18
+"Georgia, Republic of",GEO,3,22.0,1.375,21.0
+"Georgia, Republic of",GEO,3,23.0,1.4375,21.82
+"Georgia, Republic of",GEO,3,24.0,1.5,22.62
+"Georgia, Republic of",GEO,3,25.0,1.5625,23.43
+"Georgia, Republic of",GEO,3,26.0,1.625,24.24
+"Georgia, Republic of",GEO,3,27.0,1.6875,25.06
+"Georgia, Republic of",GEO,3,28.0,1.75,25.88
+"Georgia, Republic of",GEO,3,29.0,1.8125,26.69
+"Georgia, Republic of",GEO,3,30.0,1.875,27.49
+"Georgia, Republic of",GEO,3,31.0,1.9375,28.3
+"Georgia, Republic of",GEO,3,32.0,2.0,29.12
+"Georgia, Republic of",GEO,3,33.0,2.0625,29.94
+"Georgia, Republic of",GEO,3,34.0,2.125,30.75
+"Georgia, Republic of",GEO,3,35.0,2.1875,31.55
+"Georgia, Republic of",GEO,3,36.0,2.25,32.36
+"Georgia, Republic of",GEO,3,37.0,2.3125,33.19
+"Georgia, Republic of",GEO,3,38.0,2.375,34.0
+"Georgia, Republic of",GEO,3,39.0,2.4375,34.81
+"Georgia, Republic of",GEO,3,40.0,2.5,35.62
+"Georgia, Republic of",GEO,3,41.0,2.5625,36.42
+"Georgia, Republic of",GEO,3,42.0,2.625,37.25
+"Georgia, Republic of",GEO,3,43.0,2.6875,38.06
+"Georgia, Republic of",GEO,3,44.0,2.75,38.87
+"Georgia, Republic of",GEO,3,45.0,2.8125,39.68
+"Georgia, Republic of",GEO,3,46.0,2.875,40.48
+"Georgia, Republic of",GEO,3,47.0,2.9375,41.31
+"Georgia, Republic of",GEO,3,48.0,3.0,42.12
+"Georgia, Republic of",GEO,3,49.0,3.0625,42.93
+"Georgia, Republic of",GEO,3,50.0,3.125,43.74
+"Georgia, Republic of",GEO,3,51.0,3.1875,44.54
+"Georgia, Republic of",GEO,3,52.0,3.25,45.37
+"Georgia, Republic of",GEO,3,53.0,3.3125,46.18
+"Georgia, Republic of",GEO,3,54.0,3.375,46.99
+"Georgia, Republic of",GEO,3,55.0,3.4375,47.8
+"Georgia, Republic of",GEO,3,56.0,3.5,48.62
+"Georgia, Republic of",GEO,3,57.0,3.5625,49.43
+"Georgia, Republic of",GEO,3,58.0,3.625,50.24
+"Georgia, Republic of",GEO,3,59.0,3.6875,51.05
+"Georgia, Republic of",GEO,3,60.0,3.75,51.86
+"Georgia, Republic of",GEO,3,61.0,3.8125,52.69
+"Georgia, Republic of",GEO,3,62.0,3.875,53.49
+"Georgia, Republic of",GEO,3,63.0,3.9375,54.3
+"Georgia, Republic of",GEO,3,64.0,4.0,55.11
+"Georgia, Republic of",GEO,3,65.0,4.0625,55.92
+"Georgia, Republic of",GEO,3,66.0,4.125,56.75
+"Georgia, Republic of",GEO,3,67.0,4.1875,57.55
+"Georgia, Republic of",GEO,3,68.0,4.25,58.36
+"Georgia, Republic of",GEO,3,69.0,4.3125,59.17
+"Georgia, Republic of",GEO,3,70.0,4.375,60.0
+"Georgia, Republic of",GEO,3,70.4,4.4,60.31
+Malta,MLT,3,1.0,0.0625,3.94
+Malta,MLT,3,2.0,0.125,4.76
+Malta,MLT,3,3.0,0.1875,5.56
+Malta,MLT,3,4.0,0.25,6.38
+Malta,MLT,3,5.0,0.3125,7.19
+Malta,MLT,3,6.0,0.375,8.0
+Malta,MLT,3,7.0,0.4375,8.82
+Malta,MLT,3,8.0,0.5,9.63
+Malta,MLT,3,9.0,0.5625,10.44
+Malta,MLT,3,10.0,0.625,11.25
+Malta,MLT,3,11.0,0.6875,12.06
+Malta,MLT,3,12.0,0.75,12.88
+Malta,MLT,3,13.0,0.8125,13.69
+Malta,MLT,3,14.0,0.875,14.5
+Malta,MLT,3,15.0,0.9375,15.31
+Malta,MLT,3,16.0,1.0,16.12
+Malta,MLT,3,17.0,1.0625,16.94
+Malta,MLT,3,18.0,1.125,17.76
+Malta,MLT,3,19.0,1.1875,18.56
+Malta,MLT,3,20.0,1.25,19.37
+Malta,MLT,3,21.0,1.3125,20.18
+Malta,MLT,3,22.0,1.375,21.0
+Malta,MLT,3,23.0,1.4375,21.82
+Malta,MLT,3,24.0,1.5,22.62
+Malta,MLT,3,25.0,1.5625,23.43
+Malta,MLT,3,26.0,1.625,24.24
+Malta,MLT,3,27.0,1.6875,25.06
+Malta,MLT,3,28.0,1.75,25.88
+Malta,MLT,3,29.0,1.8125,26.69
+Malta,MLT,3,30.0,1.875,27.49
+Malta,MLT,3,31.0,1.9375,28.3
+Malta,MLT,3,32.0,2.0,29.12
+Malta,MLT,3,33.0,2.0625,29.94
+Malta,MLT,3,34.0,2.125,30.75
+Malta,MLT,3,35.0,2.1875,31.55
+Malta,MLT,3,36.0,2.25,32.36
+Malta,MLT,3,37.0,2.3125,33.19
+Malta,MLT,3,38.0,2.375,34.0
+Malta,MLT,3,39.0,2.4375,34.81
+Malta,MLT,3,40.0,2.5,35.62
+Malta,MLT,3,41.0,2.5625,36.42
+Malta,MLT,3,42.0,2.625,37.25
+Malta,MLT,3,43.0,2.6875,38.06
+Malta,MLT,3,44.0,2.75,38.87
+Malta,MLT,3,45.0,2.8125,39.68
+Malta,MLT,3,46.0,2.875,40.48
+Malta,MLT,3,47.0,2.9375,41.31
+Malta,MLT,3,48.0,3.0,42.12
+Malta,MLT,3,49.0,3.0625,42.93
+Malta,MLT,3,50.0,3.125,43.74
+Malta,MLT,3,51.0,3.1875,44.54
+Malta,MLT,3,52.0,3.25,45.37
+Malta,MLT,3,53.0,3.3125,46.18
+Malta,MLT,3,54.0,3.375,46.99
+Malta,MLT,3,55.0,3.4375,47.8
+Malta,MLT,3,56.0,3.5,48.62
+Malta,MLT,3,57.0,3.5625,49.43
+Malta,MLT,3,58.0,3.625,50.24
+Malta,MLT,3,59.0,3.6875,51.05
+Malta,MLT,3,60.0,3.75,51.86
+Malta,MLT,3,61.0,3.8125,52.69
+Malta,MLT,3,62.0,3.875,53.49
+Malta,MLT,3,63.0,3.9375,54.3
+Malta,MLT,3,64.0,4.0,55.11
+Malta,MLT,3,65.0,4.0625,55.92
+Malta,MLT,3,66.0,4.125,56.75
+Malta,MLT,3,67.0,4.1875,57.55
+Malta,MLT,3,68.0,4.25,58.36
+Malta,MLT,3,69.0,4.3125,59.17
+Malta,MLT,3,70.0,4.375,60.0
+Malta,MLT,3,70.4,4.4,60.31
+Romania,ROU,3,1.0,0.0625,3.94
+Romania,ROU,3,2.0,0.125,4.76
+Romania,ROU,3,3.0,0.1875,5.56
+Romania,ROU,3,4.0,0.25,6.38
+Romania,ROU,3,5.0,0.3125,7.19
+Romania,ROU,3,6.0,0.375,8.0
+Romania,ROU,3,7.0,0.4375,8.82
+Romania,ROU,3,8.0,0.5,9.63
+Romania,ROU,3,9.0,0.5625,10.44
+Romania,ROU,3,10.0,0.625,11.25
+Romania,ROU,3,11.0,0.6875,12.06
+Romania,ROU,3,12.0,0.75,12.88
+Romania,ROU,3,13.0,0.8125,13.69
+Romania,ROU,3,14.0,0.875,14.5
+Romania,ROU,3,15.0,0.9375,15.31
+Romania,ROU,3,16.0,1.0,16.12
+Romania,ROU,3,17.0,1.0625,16.94
+Romania,ROU,3,18.0,1.125,17.76
+Romania,ROU,3,19.0,1.1875,18.56
+Romania,ROU,3,20.0,1.25,19.37
+Romania,ROU,3,21.0,1.3125,20.18
+Romania,ROU,3,22.0,1.375,21.0
+Romania,ROU,3,23.0,1.4375,21.82
+Romania,ROU,3,24.0,1.5,22.62
+Romania,ROU,3,25.0,1.5625,23.43
+Romania,ROU,3,26.0,1.625,24.24
+Romania,ROU,3,27.0,1.6875,25.06
+Romania,ROU,3,28.0,1.75,25.88
+Romania,ROU,3,29.0,1.8125,26.69
+Romania,ROU,3,30.0,1.875,27.49
+Romania,ROU,3,31.0,1.9375,28.3
+Romania,ROU,3,32.0,2.0,29.12
+Romania,ROU,3,33.0,2.0625,29.94
+Romania,ROU,3,34.0,2.125,30.75
+Romania,ROU,3,35.0,2.1875,31.55
+Romania,ROU,3,36.0,2.25,32.36
+Romania,ROU,3,37.0,2.3125,33.19
+Romania,ROU,3,38.0,2.375,34.0
+Romania,ROU,3,39.0,2.4375,34.81
+Romania,ROU,3,40.0,2.5,35.62
+Romania,ROU,3,41.0,2.5625,36.42
+Romania,ROU,3,42.0,2.625,37.25
+Romania,ROU,3,43.0,2.6875,38.06
+Romania,ROU,3,44.0,2.75,38.87
+Romania,ROU,3,45.0,2.8125,39.68
+Romania,ROU,3,46.0,2.875,40.48
+Romania,ROU,3,47.0,2.9375,41.31
+Romania,ROU,3,48.0,3.0,42.12
+Romania,ROU,3,49.0,3.0625,42.93
+Romania,ROU,3,50.0,3.125,43.74
+Romania,ROU,3,51.0,3.1875,44.54
+Romania,ROU,3,52.0,3.25,45.37
+Romania,ROU,3,53.0,3.3125,46.18
+Romania,ROU,3,54.0,3.375,46.99
+Romania,ROU,3,55.0,3.4375,47.8
+Romania,ROU,3,56.0,3.5,48.62
+Romania,ROU,3,57.0,3.5625,49.43
+Romania,ROU,3,58.0,3.625,50.24
+Romania,ROU,3,59.0,3.6875,51.05
+Romania,ROU,3,60.0,3.75,51.86
+Romania,ROU,3,61.0,3.8125,52.69
+Romania,ROU,3,62.0,3.875,53.49
+Romania,ROU,3,63.0,3.9375,54.3
+Romania,ROU,3,64.0,4.0,55.11
+Romania,ROU,3,65.0,4.0625,55.92
+Romania,ROU,3,66.0,4.125,56.75
+Romania,ROU,3,67.0,4.1875,57.55
+Romania,ROU,3,68.0,4.25,58.36
+Romania,ROU,3,69.0,4.3125,59.17
+Romania,ROU,3,70.0,4.375,60.0
+Romania,ROU,3,70.4,4.4,60.31
+Slovak Republic (Slovakia),SVK,3,1.0,0.0625,3.94
+Slovak Republic (Slovakia),SVK,3,2.0,0.125,4.76
+Slovak Republic (Slovakia),SVK,3,3.0,0.1875,5.56
+Slovak Republic (Slovakia),SVK,3,4.0,0.25,6.38
+Slovak Republic (Slovakia),SVK,3,5.0,0.3125,7.19
+Slovak Republic (Slovakia),SVK,3,6.0,0.375,8.0
+Slovak Republic (Slovakia),SVK,3,7.0,0.4375,8.82
+Slovak Republic (Slovakia),SVK,3,8.0,0.5,9.63
+Slovak Republic (Slovakia),SVK,3,9.0,0.5625,10.44
+Slovak Republic (Slovakia),SVK,3,10.0,0.625,11.25
+Slovak Republic (Slovakia),SVK,3,11.0,0.6875,12.06
+Slovak Republic (Slovakia),SVK,3,12.0,0.75,12.88
+Slovak Republic (Slovakia),SVK,3,13.0,0.8125,13.69
+Slovak Republic (Slovakia),SVK,3,14.0,0.875,14.5
+Slovak Republic (Slovakia),SVK,3,15.0,0.9375,15.31
+Slovak Republic (Slovakia),SVK,3,16.0,1.0,16.12
+Slovak Republic (Slovakia),SVK,3,17.0,1.0625,16.94
+Slovak Republic (Slovakia),SVK,3,18.0,1.125,17.76
+Slovak Republic (Slovakia),SVK,3,19.0,1.1875,18.56
+Slovak Republic (Slovakia),SVK,3,20.0,1.25,19.37
+Slovak Republic (Slovakia),SVK,3,21.0,1.3125,20.18
+Slovak Republic (Slovakia),SVK,3,22.0,1.375,21.0
+Slovak Republic (Slovakia),SVK,3,23.0,1.4375,21.82
+Slovak Republic (Slovakia),SVK,3,24.0,1.5,22.62
+Slovak Republic (Slovakia),SVK,3,25.0,1.5625,23.43
+Slovak Republic (Slovakia),SVK,3,26.0,1.625,24.24
+Slovak Republic (Slovakia),SVK,3,27.0,1.6875,25.06
+Slovak Republic (Slovakia),SVK,3,28.0,1.75,25.88
+Slovak Republic (Slovakia),SVK,3,29.0,1.8125,26.69
+Slovak Republic (Slovakia),SVK,3,30.0,1.875,27.49
+Slovak Republic (Slovakia),SVK,3,31.0,1.9375,28.3
+Slovak Republic (Slovakia),SVK,3,32.0,2.0,29.12
+Slovak Republic (Slovakia),SVK,3,33.0,2.0625,29.94
+Slovak Republic (Slovakia),SVK,3,34.0,2.125,30.75
+Slovak Republic (Slovakia),SVK,3,35.0,2.1875,31.55
+Slovak Republic (Slovakia),SVK,3,36.0,2.25,32.36
+Slovak Republic (Slovakia),SVK,3,37.0,2.3125,33.19
+Slovak Republic (Slovakia),SVK,3,38.0,2.375,34.0
+Slovak Republic (Slovakia),SVK,3,39.0,2.4375,34.81
+Slovak Republic (Slovakia),SVK,3,40.0,2.5,35.62
+Slovak Republic (Slovakia),SVK,3,41.0,2.5625,36.42
+Slovak Republic (Slovakia),SVK,3,42.0,2.625,37.25
+Slovak Republic (Slovakia),SVK,3,43.0,2.6875,38.06
+Slovak Republic (Slovakia),SVK,3,44.0,2.75,38.87
+Slovak Republic (Slovakia),SVK,3,45.0,2.8125,39.68
+Slovak Republic (Slovakia),SVK,3,46.0,2.875,40.48
+Slovak Republic (Slovakia),SVK,3,47.0,2.9375,41.31
+Slovak Republic (Slovakia),SVK,3,48.0,3.0,42.12
+Slovak Republic (Slovakia),SVK,3,49.0,3.0625,42.93
+Slovak Republic (Slovakia),SVK,3,50.0,3.125,43.74
+Slovak Republic (Slovakia),SVK,3,51.0,3.1875,44.54
+Slovak Republic (Slovakia),SVK,3,52.0,3.25,45.37
+Slovak Republic (Slovakia),SVK,3,53.0,3.3125,46.18
+Slovak Republic (Slovakia),SVK,3,54.0,3.375,46.99
+Slovak Republic (Slovakia),SVK,3,55.0,3.4375,47.8
+Slovak Republic (Slovakia),SVK,3,56.0,3.5,48.62
+Slovak Republic (Slovakia),SVK,3,57.0,3.5625,49.43
+Slovak Republic (Slovakia),SVK,3,58.0,3.625,50.24
+Slovak Republic (Slovakia),SVK,3,59.0,3.6875,51.05
+Slovak Republic (Slovakia),SVK,3,60.0,3.75,51.86
+Slovak Republic (Slovakia),SVK,3,61.0,3.8125,52.69
+Slovak Republic (Slovakia),SVK,3,62.0,3.875,53.49
+Slovak Republic (Slovakia),SVK,3,63.0,3.9375,54.3
+Slovak Republic (Slovakia),SVK,3,64.0,4.0,55.11
+Slovak Republic (Slovakia),SVK,3,65.0,4.0625,55.92
+Slovak Republic (Slovakia),SVK,3,66.0,4.125,56.75
+Slovak Republic (Slovakia),SVK,3,67.0,4.1875,57.55
+Slovak Republic (Slovakia),SVK,3,68.0,4.25,58.36
+Slovak Republic (Slovakia),SVK,3,69.0,4.3125,59.17
+Slovak Republic (Slovakia),SVK,3,70.0,4.375,60.0
+Slovak Republic (Slovakia),SVK,3,70.4,4.4,60.31
+Turkey,TUR,3,1.0,0.0625,3.94
+Turkey,TUR,3,2.0,0.125,4.76
+Turkey,TUR,3,3.0,0.1875,5.56
+Turkey,TUR,3,4.0,0.25,6.38
+Turkey,TUR,3,5.0,0.3125,7.19
+Turkey,TUR,3,6.0,0.375,8.0
+Turkey,TUR,3,7.0,0.4375,8.82
+Turkey,TUR,3,8.0,0.5,9.63
+Turkey,TUR,3,9.0,0.5625,10.44
+Turkey,TUR,3,10.0,0.625,11.25
+Turkey,TUR,3,11.0,0.6875,12.06
+Turkey,TUR,3,12.0,0.75,12.88
+Turkey,TUR,3,13.0,0.8125,13.69
+Turkey,TUR,3,14.0,0.875,14.5
+Turkey,TUR,3,15.0,0.9375,15.31
+Turkey,TUR,3,16.0,1.0,16.12
+Turkey,TUR,3,17.0,1.0625,16.94
+Turkey,TUR,3,18.0,1.125,17.76
+Turkey,TUR,3,19.0,1.1875,18.56
+Turkey,TUR,3,20.0,1.25,19.37
+Turkey,TUR,3,21.0,1.3125,20.18
+Turkey,TUR,3,22.0,1.375,21.0
+Turkey,TUR,3,23.0,1.4375,21.82
+Turkey,TUR,3,24.0,1.5,22.62
+Turkey,TUR,3,25.0,1.5625,23.43
+Turkey,TUR,3,26.0,1.625,24.24
+Turkey,TUR,3,27.0,1.6875,25.06
+Turkey,TUR,3,28.0,1.75,25.88
+Turkey,TUR,3,29.0,1.8125,26.69
+Turkey,TUR,3,30.0,1.875,27.49
+Turkey,TUR,3,31.0,1.9375,28.3
+Turkey,TUR,3,32.0,2.0,29.12
+Turkey,TUR,3,33.0,2.0625,29.94
+Turkey,TUR,3,34.0,2.125,30.75
+Turkey,TUR,3,35.0,2.1875,31.55
+Turkey,TUR,3,36.0,2.25,32.36
+Turkey,TUR,3,37.0,2.3125,33.19
+Turkey,TUR,3,38.0,2.375,34.0
+Turkey,TUR,3,39.0,2.4375,34.81
+Turkey,TUR,3,40.0,2.5,35.62
+Turkey,TUR,3,41.0,2.5625,36.42
+Turkey,TUR,3,42.0,2.625,37.25
+Turkey,TUR,3,43.0,2.6875,38.06
+Turkey,TUR,3,44.0,2.75,38.87
+Turkey,TUR,3,45.0,2.8125,39.68
+Turkey,TUR,3,46.0,2.875,40.48
+Turkey,TUR,3,47.0,2.9375,41.31
+Turkey,TUR,3,48.0,3.0,42.12
+Turkey,TUR,3,49.0,3.0625,42.93
+Turkey,TUR,3,50.0,3.125,43.74
+Turkey,TUR,3,51.0,3.1875,44.54
+Turkey,TUR,3,52.0,3.25,45.37
+Turkey,TUR,3,53.0,3.3125,46.18
+Turkey,TUR,3,54.0,3.375,46.99
+Turkey,TUR,3,55.0,3.4375,47.8
+Turkey,TUR,3,56.0,3.5,48.62
+Turkey,TUR,3,57.0,3.5625,49.43
+Turkey,TUR,3,58.0,3.625,50.24
+Turkey,TUR,3,59.0,3.6875,51.05
+Turkey,TUR,3,60.0,3.75,51.86
+Turkey,TUR,3,61.0,3.8125,52.69
+Turkey,TUR,3,62.0,3.875,53.49
+Turkey,TUR,3,63.0,3.9375,54.3
+Turkey,TUR,3,64.0,4.0,55.11
+Turkey,TUR,3,65.0,4.0625,55.92
+Turkey,TUR,3,66.0,4.125,56.75
+Turkey,TUR,3,67.0,4.1875,57.55
+Turkey,TUR,3,68.0,4.25,58.36
+Turkey,TUR,3,69.0,4.3125,59.17
+Turkey,TUR,3,70.0,4.375,60.0
+Turkey,TUR,3,70.4,4.4,60.31
+Cyprus,CYP,4,1.0,0.0625,3.75
+Cyprus,CYP,4,2.0,0.125,4.54
+Cyprus,CYP,4,3.0,0.1875,5.34
+Cyprus,CYP,4,4.0,0.25,6.14
+Cyprus,CYP,4,5.0,0.3125,6.93
+Cyprus,CYP,4,6.0,0.375,7.74
+Cyprus,CYP,4,7.0,0.4375,8.54
+Cyprus,CYP,4,8.0,0.5,9.34
+Cyprus,CYP,4,9.0,0.5625,10.13
+Cyprus,CYP,4,10.0,0.625,10.93
+Cyprus,CYP,4,11.0,0.6875,11.73
+Cyprus,CYP,4,12.0,0.75,12.52
+Cyprus,CYP,4,13.0,0.8125,13.33
+Cyprus,CYP,4,14.0,0.875,14.13
+Cyprus,CYP,4,15.0,0.9375,14.92
+Cyprus,CYP,4,16.0,1.0,15.72
+Cyprus,CYP,4,17.0,1.0625,16.52
+Cyprus,CYP,4,18.0,1.125,17.31
+Cyprus,CYP,4,19.0,1.1875,18.11
+Cyprus,CYP,4,20.0,1.25,18.92
+Cyprus,CYP,4,21.0,1.3125,19.71
+Cyprus,CYP,4,22.0,1.375,20.51
+Cyprus,CYP,4,23.0,1.4375,21.31
+Cyprus,CYP,4,24.0,1.5,22.1
+Cyprus,CYP,4,25.0,1.5625,22.9
+Cyprus,CYP,4,26.0,1.625,23.7
+Cyprus,CYP,4,27.0,1.6875,24.51
+Cyprus,CYP,4,28.0,1.75,25.3
+Cyprus,CYP,4,29.0,1.8125,26.1
+Cyprus,CYP,4,30.0,1.875,26.9
+Cyprus,CYP,4,31.0,1.9375,27.69
+Cyprus,CYP,4,32.0,2.0,28.49
+Cyprus,CYP,4,33.0,2.0625,29.29
+Cyprus,CYP,4,34.0,2.125,30.08
+Cyprus,CYP,4,35.0,2.1875,30.89
+Cyprus,CYP,4,36.0,2.25,31.69
+Cyprus,CYP,4,37.0,2.3125,32.48
+Cyprus,CYP,4,38.0,2.375,33.28
+Cyprus,CYP,4,39.0,2.4375,34.08
+Cyprus,CYP,4,40.0,2.5,34.88
+Cyprus,CYP,4,41.0,2.5625,35.67
+Cyprus,CYP,4,42.0,2.625,36.48
+Cyprus,CYP,4,43.0,2.6875,37.28
+Cyprus,CYP,4,44.0,2.75,38.07
+Cyprus,CYP,4,45.0,2.8125,38.87
+Cyprus,CYP,4,46.0,2.875,39.67
+Cyprus,CYP,4,47.0,2.9375,40.46
+Cyprus,CYP,4,48.0,3.0,41.26
+Cyprus,CYP,4,49.0,3.0625,42.07
+Cyprus,CYP,4,50.0,3.125,42.86
+Cyprus,CYP,4,51.0,3.1875,43.66
+Cyprus,CYP,4,52.0,3.25,44.46
+Cyprus,CYP,4,53.0,3.3125,45.25
+Cyprus,CYP,4,54.0,3.375,46.05
+Cyprus,CYP,4,55.0,3.4375,46.85
+Cyprus,CYP,4,56.0,3.5,47.66
+Cyprus,CYP,4,57.0,3.5625,48.45
+Cyprus,CYP,4,58.0,3.625,49.25
+Cyprus,CYP,4,59.0,3.6875,50.05
+Cyprus,CYP,4,60.0,3.75,50.84
+Cyprus,CYP,4,61.0,3.8125,51.64
+Cyprus,CYP,4,62.0,3.875,52.44
+Cyprus,CYP,4,63.0,3.9375,53.24
+Cyprus,CYP,4,64.0,4.0,54.04
+Cyprus,CYP,4,65.0,4.0625,54.84
+Cyprus,CYP,4,66.0,4.125,55.63
+Cyprus,CYP,4,67.0,4.1875,56.43
+Cyprus,CYP,4,68.0,4.25,57.23
+Cyprus,CYP,4,69.0,4.3125,58.02
+Cyprus,CYP,4,70.0,4.375,58.84
+Cyprus,CYP,4,70.4,4.4,59.15
+Indonesia,IDN,4,1.0,0.0625,3.75
+Indonesia,IDN,4,2.0,0.125,4.54
+Indonesia,IDN,4,3.0,0.1875,5.34
+Indonesia,IDN,4,4.0,0.25,6.14
+Indonesia,IDN,4,5.0,0.3125,6.93
+Indonesia,IDN,4,6.0,0.375,7.74
+Indonesia,IDN,4,7.0,0.4375,8.54
+Indonesia,IDN,4,8.0,0.5,9.34
+Indonesia,IDN,4,9.0,0.5625,10.13
+Indonesia,IDN,4,10.0,0.625,10.93
+Indonesia,IDN,4,11.0,0.6875,11.73
+Indonesia,IDN,4,12.0,0.75,12.52
+Indonesia,IDN,4,13.0,0.8125,13.33
+Indonesia,IDN,4,14.0,0.875,14.13
+Indonesia,IDN,4,15.0,0.9375,14.92
+Indonesia,IDN,4,16.0,1.0,15.72
+Indonesia,IDN,4,17.0,1.0625,16.52
+Indonesia,IDN,4,18.0,1.125,17.31
+Indonesia,IDN,4,19.0,1.1875,18.11
+Indonesia,IDN,4,20.0,1.25,18.92
+Indonesia,IDN,4,21.0,1.3125,19.71
+Indonesia,IDN,4,22.0,1.375,20.51
+Indonesia,IDN,4,23.0,1.4375,21.31
+Indonesia,IDN,4,24.0,1.5,22.1
+Indonesia,IDN,4,25.0,1.5625,22.9
+Indonesia,IDN,4,26.0,1.625,23.7
+Indonesia,IDN,4,27.0,1.6875,24.51
+Indonesia,IDN,4,28.0,1.75,25.3
+Indonesia,IDN,4,29.0,1.8125,26.1
+Indonesia,IDN,4,30.0,1.875,26.9
+Indonesia,IDN,4,31.0,1.9375,27.69
+Indonesia,IDN,4,32.0,2.0,28.49
+Indonesia,IDN,4,33.0,2.0625,29.29
+Indonesia,IDN,4,34.0,2.125,30.08
+Indonesia,IDN,4,35.0,2.1875,30.89
+Indonesia,IDN,4,36.0,2.25,31.69
+Indonesia,IDN,4,37.0,2.3125,32.48
+Indonesia,IDN,4,38.0,2.375,33.28
+Indonesia,IDN,4,39.0,2.4375,34.08
+Indonesia,IDN,4,40.0,2.5,34.88
+Indonesia,IDN,4,41.0,2.5625,35.67
+Indonesia,IDN,4,42.0,2.625,36.48
+Indonesia,IDN,4,43.0,2.6875,37.28
+Indonesia,IDN,4,44.0,2.75,38.07
+Indonesia,IDN,4,45.0,2.8125,38.87
+Indonesia,IDN,4,46.0,2.875,39.67
+Indonesia,IDN,4,47.0,2.9375,40.46
+Indonesia,IDN,4,48.0,3.0,41.26
+Indonesia,IDN,4,49.0,3.0625,42.07
+Indonesia,IDN,4,50.0,3.125,42.86
+Indonesia,IDN,4,51.0,3.1875,43.66
+Indonesia,IDN,4,52.0,3.25,44.46
+Indonesia,IDN,4,53.0,3.3125,45.25
+Indonesia,IDN,4,54.0,3.375,46.05
+Indonesia,IDN,4,55.0,3.4375,46.85
+Indonesia,IDN,4,56.0,3.5,47.66
+Indonesia,IDN,4,57.0,3.5625,48.45
+Indonesia,IDN,4,58.0,3.625,49.25
+Indonesia,IDN,4,59.0,3.6875,50.05
+Indonesia,IDN,4,60.0,3.75,50.84
+Indonesia,IDN,4,61.0,3.8125,51.64
+Indonesia,IDN,4,62.0,3.875,52.44
+Indonesia,IDN,4,63.0,3.9375,53.24
+Indonesia,IDN,4,64.0,4.0,54.04
+Indonesia,IDN,4,65.0,4.0625,54.84
+Indonesia,IDN,4,66.0,4.125,55.63
+Indonesia,IDN,4,67.0,4.1875,56.43
+Indonesia,IDN,4,68.0,4.25,57.23
+Indonesia,IDN,4,69.0,4.3125,58.02
+Indonesia,IDN,4,70.0,4.375,58.84
+Indonesia,IDN,4,70.4,4.4,59.15
+Lebanon,LBN,4,1.0,0.0625,3.75
+Lebanon,LBN,4,2.0,0.125,4.54
+Lebanon,LBN,4,3.0,0.1875,5.34
+Lebanon,LBN,4,4.0,0.25,6.14
+Lebanon,LBN,4,5.0,0.3125,6.93
+Lebanon,LBN,4,6.0,0.375,7.74
+Lebanon,LBN,4,7.0,0.4375,8.54
+Lebanon,LBN,4,8.0,0.5,9.34
+Lebanon,LBN,4,9.0,0.5625,10.13
+Lebanon,LBN,4,10.0,0.625,10.93
+Lebanon,LBN,4,11.0,0.6875,11.73
+Lebanon,LBN,4,12.0,0.75,12.52
+Lebanon,LBN,4,13.0,0.8125,13.33
+Lebanon,LBN,4,14.0,0.875,14.13
+Lebanon,LBN,4,15.0,0.9375,14.92
+Lebanon,LBN,4,16.0,1.0,15.72
+Lebanon,LBN,4,17.0,1.0625,16.52
+Lebanon,LBN,4,18.0,1.125,17.31
+Lebanon,LBN,4,19.0,1.1875,18.11
+Lebanon,LBN,4,20.0,1.25,18.92
+Lebanon,LBN,4,21.0,1.3125,19.71
+Lebanon,LBN,4,22.0,1.375,20.51
+Lebanon,LBN,4,23.0,1.4375,21.31
+Lebanon,LBN,4,24.0,1.5,22.1
+Lebanon,LBN,4,25.0,1.5625,22.9
+Lebanon,LBN,4,26.0,1.625,23.7
+Lebanon,LBN,4,27.0,1.6875,24.51
+Lebanon,LBN,4,28.0,1.75,25.3
+Lebanon,LBN,4,29.0,1.8125,26.1
+Lebanon,LBN,4,30.0,1.875,26.9
+Lebanon,LBN,4,31.0,1.9375,27.69
+Lebanon,LBN,4,32.0,2.0,28.49
+Lebanon,LBN,4,33.0,2.0625,29.29
+Lebanon,LBN,4,34.0,2.125,30.08
+Lebanon,LBN,4,35.0,2.1875,30.89
+Lebanon,LBN,4,36.0,2.25,31.69
+Lebanon,LBN,4,37.0,2.3125,32.48
+Lebanon,LBN,4,38.0,2.375,33.28
+Lebanon,LBN,4,39.0,2.4375,34.08
+Lebanon,LBN,4,40.0,2.5,34.88
+Lebanon,LBN,4,41.0,2.5625,35.67
+Lebanon,LBN,4,42.0,2.625,36.48
+Lebanon,LBN,4,43.0,2.6875,37.28
+Lebanon,LBN,4,44.0,2.75,38.07
+Lebanon,LBN,4,45.0,2.8125,38.87
+Lebanon,LBN,4,46.0,2.875,39.67
+Lebanon,LBN,4,47.0,2.9375,40.46
+Lebanon,LBN,4,48.0,3.0,41.26
+Lebanon,LBN,4,49.0,3.0625,42.07
+Lebanon,LBN,4,50.0,3.125,42.86
+Lebanon,LBN,4,51.0,3.1875,43.66
+Lebanon,LBN,4,52.0,3.25,44.46
+Lebanon,LBN,4,53.0,3.3125,45.25
+Lebanon,LBN,4,54.0,3.375,46.05
+Lebanon,LBN,4,55.0,3.4375,46.85
+Lebanon,LBN,4,56.0,3.5,47.66
+Lebanon,LBN,4,57.0,3.5625,48.45
+Lebanon,LBN,4,58.0,3.625,49.25
+Lebanon,LBN,4,59.0,3.6875,50.05
+Lebanon,LBN,4,60.0,3.75,50.84
+Lebanon,LBN,4,61.0,3.8125,51.64
+Lebanon,LBN,4,62.0,3.875,52.44
+Lebanon,LBN,4,63.0,3.9375,53.24
+Lebanon,LBN,4,64.0,4.0,54.04
+Lebanon,LBN,4,65.0,4.0625,54.84
+Lebanon,LBN,4,66.0,4.125,55.63
+Lebanon,LBN,4,67.0,4.1875,56.43
+Lebanon,LBN,4,68.0,4.25,57.23
+Lebanon,LBN,4,69.0,4.3125,58.02
+Lebanon,LBN,4,70.0,4.375,58.84
+Lebanon,LBN,4,70.4,4.4,59.15
+Hungary,HUN,7,1.0,0.0625,5.19
+Hungary,HUN,7,2.0,0.125,5.65
+Hungary,HUN,7,3.0,0.1875,6.09
+Hungary,HUN,7,4.0,0.25,6.54
+Hungary,HUN,7,5.0,0.3125,6.99
+Hungary,HUN,7,6.0,0.375,7.45
+Hungary,HUN,7,7.0,0.4375,7.89
+Hungary,HUN,7,8.0,0.5,8.35
+Hungary,HUN,7,9.0,0.5625,8.79
+Hungary,HUN,7,10.0,0.625,9.23
+Hungary,HUN,7,11.0,0.6875,9.7
+Hungary,HUN,7,12.0,0.75,10.14
+Hungary,HUN,7,13.0,0.8125,10.59
+Hungary,HUN,7,14.0,0.875,11.04
+Hungary,HUN,7,15.0,0.9375,11.5
+Hungary,HUN,7,16.0,1.0,11.94
+Hungary,HUN,7,17.0,1.0625,12.39
+Hungary,HUN,7,18.0,1.125,12.84
+Hungary,HUN,7,19.0,1.1875,13.28
+Hungary,HUN,7,20.0,1.25,13.75
+Hungary,HUN,7,21.0,1.3125,14.19
+Hungary,HUN,7,22.0,1.375,14.64
+Hungary,HUN,7,23.0,1.4375,15.09
+Hungary,HUN,7,24.0,1.5,15.53
+Hungary,HUN,7,25.0,1.5625,15.98
+Hungary,HUN,7,26.0,1.625,16.44
+Hungary,HUN,7,27.0,1.6875,16.89
+Hungary,HUN,7,28.0,1.75,17.33
+Hungary,HUN,7,29.0,1.8125,17.79
+Hungary,HUN,7,30.0,1.875,18.24
+Hungary,HUN,7,31.0,1.9375,18.69
+Hungary,HUN,7,32.0,2.0,19.14
+Hungary,HUN,7,33.0,2.0625,19.58
+Hungary,HUN,7,34.0,2.125,20.03
+Hungary,HUN,7,35.0,2.1875,20.49
+Hungary,HUN,7,36.0,2.25,20.94
+Hungary,HUN,7,37.0,2.3125,21.38
+Hungary,HUN,7,38.0,2.375,21.84
+Hungary,HUN,7,39.0,2.4375,22.28
+Hungary,HUN,7,40.0,2.5,22.74
+Hungary,HUN,7,41.0,2.5625,23.19
+Hungary,HUN,7,42.0,2.625,23.63
+Hungary,HUN,7,43.0,2.6875,24.08
+Hungary,HUN,7,44.0,2.75,24.53
+Hungary,HUN,7,45.0,2.8125,24.99
+Hungary,HUN,7,46.0,2.875,25.43
+Hungary,HUN,7,47.0,2.9375,25.89
+Hungary,HUN,7,48.0,3.0,26.33
+Hungary,HUN,7,49.0,3.0625,26.77
+Hungary,HUN,7,50.0,3.125,27.24
+Hungary,HUN,7,51.0,3.1875,27.68
+Hungary,HUN,7,52.0,3.25,28.13
+Hungary,HUN,7,53.0,3.3125,28.58
+Hungary,HUN,7,54.0,3.375,29.03
+Hungary,HUN,7,55.0,3.4375,29.48
+Hungary,HUN,7,56.0,3.5,29.93
+Hungary,HUN,7,57.0,3.5625,30.38
+Hungary,HUN,7,58.0,3.625,30.82
+Hungary,HUN,7,59.0,3.6875,31.29
+Hungary,HUN,7,60.0,3.75,31.73
+Hungary,HUN,7,61.0,3.8125,32.18
+Hungary,HUN,7,62.0,3.875,32.63
+Hungary,HUN,7,63.0,3.9375,33.08
+Hungary,HUN,7,64.0,4.0,33.52
+Hungary,HUN,7,65.0,4.0625,33.98
+Hungary,HUN,7,66.0,4.125,34.43
+Hungary,HUN,7,67.0,4.1875,34.87
+Hungary,HUN,7,68.0,4.25,35.33
+Hungary,HUN,7,69.0,4.3125,35.77
+Hungary,HUN,7,70.0,4.375,36.23
+Hungary,HUN,7,70.4,4.4,36.4
+Gibraltar,GIB,7,1.0,0.0625,5.19
+Gibraltar,GIB,7,2.0,0.125,5.65
+Gibraltar,GIB,7,3.0,0.1875,6.09
+Gibraltar,GIB,7,4.0,0.25,6.54
+Gibraltar,GIB,7,5.0,0.3125,6.99
+Gibraltar,GIB,7,6.0,0.375,7.45
+Gibraltar,GIB,7,7.0,0.4375,7.89
+Gibraltar,GIB,7,8.0,0.5,8.35
+Gibraltar,GIB,7,9.0,0.5625,8.79
+Gibraltar,GIB,7,10.0,0.625,9.23
+Gibraltar,GIB,7,11.0,0.6875,9.7
+Gibraltar,GIB,7,12.0,0.75,10.14
+Gibraltar,GIB,7,13.0,0.8125,10.59
+Gibraltar,GIB,7,14.0,0.875,11.04
+Gibraltar,GIB,7,15.0,0.9375,11.5
+Gibraltar,GIB,7,16.0,1.0,11.94
+Gibraltar,GIB,7,17.0,1.0625,12.39
+Gibraltar,GIB,7,18.0,1.125,12.84
+Gibraltar,GIB,7,19.0,1.1875,13.28
+Gibraltar,GIB,7,20.0,1.25,13.75
+Gibraltar,GIB,7,21.0,1.3125,14.19
+Gibraltar,GIB,7,22.0,1.375,14.64
+Gibraltar,GIB,7,23.0,1.4375,15.09
+Gibraltar,GIB,7,24.0,1.5,15.53
+Gibraltar,GIB,7,25.0,1.5625,15.98
+Gibraltar,GIB,7,26.0,1.625,16.44
+Gibraltar,GIB,7,27.0,1.6875,16.89
+Gibraltar,GIB,7,28.0,1.75,17.33
+Gibraltar,GIB,7,29.0,1.8125,17.79
+Gibraltar,GIB,7,30.0,1.875,18.24
+Gibraltar,GIB,7,31.0,1.9375,18.69
+Gibraltar,GIB,7,32.0,2.0,19.14
+Gibraltar,GIB,7,33.0,2.0625,19.58
+Gibraltar,GIB,7,34.0,2.125,20.03
+Gibraltar,GIB,7,35.0,2.1875,20.49
+Gibraltar,GIB,7,36.0,2.25,20.94
+Gibraltar,GIB,7,37.0,2.3125,21.38
+Gibraltar,GIB,7,38.0,2.375,21.84
+Gibraltar,GIB,7,39.0,2.4375,22.28
+Gibraltar,GIB,7,40.0,2.5,22.74
+Gibraltar,GIB,7,41.0,2.5625,23.19
+Gibraltar,GIB,7,42.0,2.625,23.63
+Gibraltar,GIB,7,43.0,2.6875,24.08
+Gibraltar,GIB,7,44.0,2.75,24.53
+Gibraltar,GIB,7,45.0,2.8125,24.99
+Gibraltar,GIB,7,46.0,2.875,25.43
+Gibraltar,GIB,7,47.0,2.9375,25.89
+Gibraltar,GIB,7,48.0,3.0,26.33
+Gibraltar,GIB,7,49.0,3.0625,26.77
+Gibraltar,GIB,7,50.0,3.125,27.24
+Gibraltar,GIB,7,51.0,3.1875,27.68
+Gibraltar,GIB,7,52.0,3.25,28.13
+Gibraltar,GIB,7,53.0,3.3125,28.58
+Gibraltar,GIB,7,54.0,3.375,29.03
+Gibraltar,GIB,7,55.0,3.4375,29.48
+Gibraltar,GIB,7,56.0,3.5,29.93
+Gibraltar,GIB,7,57.0,3.5625,30.38
+Gibraltar,GIB,7,58.0,3.625,30.82
+Gibraltar,GIB,7,59.0,3.6875,31.29
+Gibraltar,GIB,7,60.0,3.75,31.73
+Gibraltar,GIB,7,61.0,3.8125,32.18
+Gibraltar,GIB,7,62.0,3.875,32.63
+Gibraltar,GIB,7,63.0,3.9375,33.08
+Gibraltar,GIB,7,64.0,4.0,33.52
+Gibraltar,GIB,7,65.0,4.0625,33.98
+Gibraltar,GIB,7,66.0,4.125,34.43
+Gibraltar,GIB,7,67.0,4.1875,34.87
+Gibraltar,GIB,7,68.0,4.25,35.33
+Gibraltar,GIB,7,69.0,4.3125,35.77
+Gibraltar,GIB,7,70.0,4.375,36.23
+Gibraltar,GIB,7,70.4,4.4,36.4
+Iceland,ISL,7,1.0,0.0625,5.19
+Iceland,ISL,7,2.0,0.125,5.65
+Iceland,ISL,7,3.0,0.1875,6.09
+Iceland,ISL,7,4.0,0.25,6.54
+Iceland,ISL,7,5.0,0.3125,6.99
+Iceland,ISL,7,6.0,0.375,7.45
+Iceland,ISL,7,7.0,0.4375,7.89
+Iceland,ISL,7,8.0,0.5,8.35
+Iceland,ISL,7,9.0,0.5625,8.79
+Iceland,ISL,7,10.0,0.625,9.23
+Iceland,ISL,7,11.0,0.6875,9.7
+Iceland,ISL,7,12.0,0.75,10.14
+Iceland,ISL,7,13.0,0.8125,10.59
+Iceland,ISL,7,14.0,0.875,11.04
+Iceland,ISL,7,15.0,0.9375,11.5
+Iceland,ISL,7,16.0,1.0,11.94
+Iceland,ISL,7,17.0,1.0625,12.39
+Iceland,ISL,7,18.0,1.125,12.84
+Iceland,ISL,7,19.0,1.1875,13.28
+Iceland,ISL,7,20.0,1.25,13.75
+Iceland,ISL,7,21.0,1.3125,14.19
+Iceland,ISL,7,22.0,1.375,14.64
+Iceland,ISL,7,23.0,1.4375,15.09
+Iceland,ISL,7,24.0,1.5,15.53
+Iceland,ISL,7,25.0,1.5625,15.98
+Iceland,ISL,7,26.0,1.625,16.44
+Iceland,ISL,7,27.0,1.6875,16.89
+Iceland,ISL,7,28.0,1.75,17.33
+Iceland,ISL,7,29.0,1.8125,17.79
+Iceland,ISL,7,30.0,1.875,18.24
+Iceland,ISL,7,31.0,1.9375,18.69
+Iceland,ISL,7,32.0,2.0,19.14
+Iceland,ISL,7,33.0,2.0625,19.58
+Iceland,ISL,7,34.0,2.125,20.03
+Iceland,ISL,7,35.0,2.1875,20.49
+Iceland,ISL,7,36.0,2.25,20.94
+Iceland,ISL,7,37.0,2.3125,21.38
+Iceland,ISL,7,38.0,2.375,21.84
+Iceland,ISL,7,39.0,2.4375,22.28
+Iceland,ISL,7,40.0,2.5,22.74
+Iceland,ISL,7,41.0,2.5625,23.19
+Iceland,ISL,7,42.0,2.625,23.63
+Iceland,ISL,7,43.0,2.6875,24.08
+Iceland,ISL,7,44.0,2.75,24.53
+Iceland,ISL,7,45.0,2.8125,24.99
+Iceland,ISL,7,46.0,2.875,25.43
+Iceland,ISL,7,47.0,2.9375,25.89
+Iceland,ISL,7,48.0,3.0,26.33
+Iceland,ISL,7,49.0,3.0625,26.77
+Iceland,ISL,7,50.0,3.125,27.24
+Iceland,ISL,7,51.0,3.1875,27.68
+Iceland,ISL,7,52.0,3.25,28.13
+Iceland,ISL,7,53.0,3.3125,28.58
+Iceland,ISL,7,54.0,3.375,29.03
+Iceland,ISL,7,55.0,3.4375,29.48
+Iceland,ISL,7,56.0,3.5,29.93
+Iceland,ISL,7,57.0,3.5625,30.38
+Iceland,ISL,7,58.0,3.625,30.82
+Iceland,ISL,7,59.0,3.6875,31.29
+Iceland,ISL,7,60.0,3.75,31.73
+Iceland,ISL,7,61.0,3.8125,32.18
+Iceland,ISL,7,62.0,3.875,32.63
+Iceland,ISL,7,63.0,3.9375,33.08
+Iceland,ISL,7,64.0,4.0,33.52
+Iceland,ISL,7,65.0,4.0625,33.98
+Iceland,ISL,7,66.0,4.125,34.43
+Iceland,ISL,7,67.0,4.1875,34.87
+Iceland,ISL,7,68.0,4.25,35.33
+Iceland,ISL,7,69.0,4.3125,35.77
+Iceland,ISL,7,70.0,4.375,36.23
+Iceland,ISL,7,70.4,4.4,36.4
+Lithuania,LTU,7,1.0,0.0625,5.19
+Lithuania,LTU,7,2.0,0.125,5.65
+Lithuania,LTU,7,3.0,0.1875,6.09
+Lithuania,LTU,7,4.0,0.25,6.54
+Lithuania,LTU,7,5.0,0.3125,6.99
+Lithuania,LTU,7,6.0,0.375,7.45
+Lithuania,LTU,7,7.0,0.4375,7.89
+Lithuania,LTU,7,8.0,0.5,8.35
+Lithuania,LTU,7,9.0,0.5625,8.79
+Lithuania,LTU,7,10.0,0.625,9.23
+Lithuania,LTU,7,11.0,0.6875,9.7
+Lithuania,LTU,7,12.0,0.75,10.14
+Lithuania,LTU,7,13.0,0.8125,10.59
+Lithuania,LTU,7,14.0,0.875,11.04
+Lithuania,LTU,7,15.0,0.9375,11.5
+Lithuania,LTU,7,16.0,1.0,11.94
+Lithuania,LTU,7,17.0,1.0625,12.39
+Lithuania,LTU,7,18.0,1.125,12.84
+Lithuania,LTU,7,19.0,1.1875,13.28
+Lithuania,LTU,7,20.0,1.25,13.75
+Lithuania,LTU,7,21.0,1.3125,14.19
+Lithuania,LTU,7,22.0,1.375,14.64
+Lithuania,LTU,7,23.0,1.4375,15.09
+Lithuania,LTU,7,24.0,1.5,15.53
+Lithuania,LTU,7,25.0,1.5625,15.98
+Lithuania,LTU,7,26.0,1.625,16.44
+Lithuania,LTU,7,27.0,1.6875,16.89
+Lithuania,LTU,7,28.0,1.75,17.33
+Lithuania,LTU,7,29.0,1.8125,17.79
+Lithuania,LTU,7,30.0,1.875,18.24
+Lithuania,LTU,7,31.0,1.9375,18.69
+Lithuania,LTU,7,32.0,2.0,19.14
+Lithuania,LTU,7,33.0,2.0625,19.58
+Lithuania,LTU,7,34.0,2.125,20.03
+Lithuania,LTU,7,35.0,2.1875,20.49
+Lithuania,LTU,7,36.0,2.25,20.94
+Lithuania,LTU,7,37.0,2.3125,21.38
+Lithuania,LTU,7,38.0,2.375,21.84
+Lithuania,LTU,7,39.0,2.4375,22.28
+Lithuania,LTU,7,40.0,2.5,22.74
+Lithuania,LTU,7,41.0,2.5625,23.19
+Lithuania,LTU,7,42.0,2.625,23.63
+Lithuania,LTU,7,43.0,2.6875,24.08
+Lithuania,LTU,7,44.0,2.75,24.53
+Lithuania,LTU,7,45.0,2.8125,24.99
+Lithuania,LTU,7,46.0,2.875,25.43
+Lithuania,LTU,7,47.0,2.9375,25.89
+Lithuania,LTU,7,48.0,3.0,26.33
+Lithuania,LTU,7,49.0,3.0625,26.77
+Lithuania,LTU,7,50.0,3.125,27.24
+Lithuania,LTU,7,51.0,3.1875,27.68
+Lithuania,LTU,7,52.0,3.25,28.13
+Lithuania,LTU,7,53.0,3.3125,28.58
+Lithuania,LTU,7,54.0,3.375,29.03
+Lithuania,LTU,7,55.0,3.4375,29.48
+Lithuania,LTU,7,56.0,3.5,29.93
+Lithuania,LTU,7,57.0,3.5625,30.38
+Lithuania,LTU,7,58.0,3.625,30.82
+Lithuania,LTU,7,59.0,3.6875,31.29
+Lithuania,LTU,7,60.0,3.75,31.73
+Lithuania,LTU,7,61.0,3.8125,32.18
+Lithuania,LTU,7,62.0,3.875,32.63
+Lithuania,LTU,7,63.0,3.9375,33.08
+Lithuania,LTU,7,64.0,4.0,33.52
+Lithuania,LTU,7,65.0,4.0625,33.98
+Lithuania,LTU,7,66.0,4.125,34.43
+Lithuania,LTU,7,67.0,4.1875,34.87
+Lithuania,LTU,7,68.0,4.25,35.33
+Lithuania,LTU,7,69.0,4.3125,35.77
+Lithuania,LTU,7,70.0,4.375,36.23
+Lithuania,LTU,7,70.4,4.4,36.4
+Poland,POL,7,1.0,0.0625,5.19
+Poland,POL,7,2.0,0.125,5.65
+Poland,POL,7,3.0,0.1875,6.09
+Poland,POL,7,4.0,0.25,6.54
+Poland,POL,7,5.0,0.3125,6.99
+Poland,POL,7,6.0,0.375,7.45
+Poland,POL,7,7.0,0.4375,7.89
+Poland,POL,7,8.0,0.5,8.35
+Poland,POL,7,9.0,0.5625,8.79
+Poland,POL,7,10.0,0.625,9.23
+Poland,POL,7,11.0,0.6875,9.7
+Poland,POL,7,12.0,0.75,10.14
+Poland,POL,7,13.0,0.8125,10.59
+Poland,POL,7,14.0,0.875,11.04
+Poland,POL,7,15.0,0.9375,11.5
+Poland,POL,7,16.0,1.0,11.94
+Poland,POL,7,17.0,1.0625,12.39
+Poland,POL,7,18.0,1.125,12.84
+Poland,POL,7,19.0,1.1875,13.28
+Poland,POL,7,20.0,1.25,13.75
+Poland,POL,7,21.0,1.3125,14.19
+Poland,POL,7,22.0,1.375,14.64
+Poland,POL,7,23.0,1.4375,15.09
+Poland,POL,7,24.0,1.5,15.53
+Poland,POL,7,25.0,1.5625,15.98
+Poland,POL,7,26.0,1.625,16.44
+Poland,POL,7,27.0,1.6875,16.89
+Poland,POL,7,28.0,1.75,17.33
+Poland,POL,7,29.0,1.8125,17.79
+Poland,POL,7,30.0,1.875,18.24
+Poland,POL,7,31.0,1.9375,18.69
+Poland,POL,7,32.0,2.0,19.14
+Poland,POL,7,33.0,2.0625,19.58
+Poland,POL,7,34.0,2.125,20.03
+Poland,POL,7,35.0,2.1875,20.49
+Poland,POL,7,36.0,2.25,20.94
+Poland,POL,7,37.0,2.3125,21.38
+Poland,POL,7,38.0,2.375,21.84
+Poland,POL,7,39.0,2.4375,22.28
+Poland,POL,7,40.0,2.5,22.74
+Poland,POL,7,41.0,2.5625,23.19
+Poland,POL,7,42.0,2.625,23.63
+Poland,POL,7,43.0,2.6875,24.08
+Poland,POL,7,44.0,2.75,24.53
+Poland,POL,7,45.0,2.8125,24.99
+Poland,POL,7,46.0,2.875,25.43
+Poland,POL,7,47.0,2.9375,25.89
+Poland,POL,7,48.0,3.0,26.33
+Poland,POL,7,49.0,3.0625,26.77
+Poland,POL,7,50.0,3.125,27.24
+Poland,POL,7,51.0,3.1875,27.68
+Poland,POL,7,52.0,3.25,28.13
+Poland,POL,7,53.0,3.3125,28.58
+Poland,POL,7,54.0,3.375,29.03
+Poland,POL,7,55.0,3.4375,29.48
+Poland,POL,7,56.0,3.5,29.93
+Poland,POL,7,57.0,3.5625,30.38
+Poland,POL,7,58.0,3.625,30.82
+Poland,POL,7,59.0,3.6875,31.29
+Poland,POL,7,60.0,3.75,31.73
+Poland,POL,7,61.0,3.8125,32.18
+Poland,POL,7,62.0,3.875,32.63
+Poland,POL,7,63.0,3.9375,33.08
+Poland,POL,7,64.0,4.0,33.52
+Poland,POL,7,65.0,4.0625,33.98
+Poland,POL,7,66.0,4.125,34.43
+Poland,POL,7,67.0,4.1875,34.87
+Poland,POL,7,68.0,4.25,35.33
+Poland,POL,7,69.0,4.3125,35.77
+Poland,POL,7,70.0,4.375,36.23
+Poland,POL,7,70.4,4.4,36.4
+Portugal,PRT,7,1.0,0.0625,5.19
+Portugal,PRT,7,2.0,0.125,5.65
+Portugal,PRT,7,3.0,0.1875,6.09
+Portugal,PRT,7,4.0,0.25,6.54
+Portugal,PRT,7,5.0,0.3125,6.99
+Portugal,PRT,7,6.0,0.375,7.45
+Portugal,PRT,7,7.0,0.4375,7.89
+Portugal,PRT,7,8.0,0.5,8.35
+Portugal,PRT,7,9.0,0.5625,8.79
+Portugal,PRT,7,10.0,0.625,9.23
+Portugal,PRT,7,11.0,0.6875,9.7
+Portugal,PRT,7,12.0,0.75,10.14
+Portugal,PRT,7,13.0,0.8125,10.59
+Portugal,PRT,7,14.0,0.875,11.04
+Portugal,PRT,7,15.0,0.9375,11.5
+Portugal,PRT,7,16.0,1.0,11.94
+Portugal,PRT,7,17.0,1.0625,12.39
+Portugal,PRT,7,18.0,1.125,12.84
+Portugal,PRT,7,19.0,1.1875,13.28
+Portugal,PRT,7,20.0,1.25,13.75
+Portugal,PRT,7,21.0,1.3125,14.19
+Portugal,PRT,7,22.0,1.375,14.64
+Portugal,PRT,7,23.0,1.4375,15.09
+Portugal,PRT,7,24.0,1.5,15.53
+Portugal,PRT,7,25.0,1.5625,15.98
+Portugal,PRT,7,26.0,1.625,16.44
+Portugal,PRT,7,27.0,1.6875,16.89
+Portugal,PRT,7,28.0,1.75,17.33
+Portugal,PRT,7,29.0,1.8125,17.79
+Portugal,PRT,7,30.0,1.875,18.24
+Portugal,PRT,7,31.0,1.9375,18.69
+Portugal,PRT,7,32.0,2.0,19.14
+Portugal,PRT,7,33.0,2.0625,19.58
+Portugal,PRT,7,34.0,2.125,20.03
+Portugal,PRT,7,35.0,2.1875,20.49
+Portugal,PRT,7,36.0,2.25,20.94
+Portugal,PRT,7,37.0,2.3125,21.38
+Portugal,PRT,7,38.0,2.375,21.84
+Portugal,PRT,7,39.0,2.4375,22.28
+Portugal,PRT,7,40.0,2.5,22.74
+Portugal,PRT,7,41.0,2.5625,23.19
+Portugal,PRT,7,42.0,2.625,23.63
+Portugal,PRT,7,43.0,2.6875,24.08
+Portugal,PRT,7,44.0,2.75,24.53
+Portugal,PRT,7,45.0,2.8125,24.99
+Portugal,PRT,7,46.0,2.875,25.43
+Portugal,PRT,7,47.0,2.9375,25.89
+Portugal,PRT,7,48.0,3.0,26.33
+Portugal,PRT,7,49.0,3.0625,26.77
+Portugal,PRT,7,50.0,3.125,27.24
+Portugal,PRT,7,51.0,3.1875,27.68
+Portugal,PRT,7,52.0,3.25,28.13
+Portugal,PRT,7,53.0,3.3125,28.58
+Portugal,PRT,7,54.0,3.375,29.03
+Portugal,PRT,7,55.0,3.4375,29.48
+Portugal,PRT,7,56.0,3.5,29.93
+Portugal,PRT,7,57.0,3.5625,30.38
+Portugal,PRT,7,58.0,3.625,30.82
+Portugal,PRT,7,59.0,3.6875,31.29
+Portugal,PRT,7,60.0,3.75,31.73
+Portugal,PRT,7,61.0,3.8125,32.18
+Portugal,PRT,7,62.0,3.875,32.63
+Portugal,PRT,7,63.0,3.9375,33.08
+Portugal,PRT,7,64.0,4.0,33.52
+Portugal,PRT,7,65.0,4.0625,33.98
+Portugal,PRT,7,66.0,4.125,34.43
+Portugal,PRT,7,67.0,4.1875,34.87
+Portugal,PRT,7,68.0,4.25,35.33
+Portugal,PRT,7,69.0,4.3125,35.77
+Portugal,PRT,7,70.0,4.375,36.23
+Portugal,PRT,7,70.4,4.4,36.4
+Croatia,HRV,8,1.0,0.0625,5.94
+Croatia,HRV,8,2.0,0.125,6.31
+Croatia,HRV,8,3.0,0.1875,6.69
+Croatia,HRV,8,4.0,0.25,7.06
+Croatia,HRV,8,5.0,0.3125,7.45
+Croatia,HRV,8,6.0,0.375,7.83
+Croatia,HRV,8,7.0,0.4375,8.2
+Croatia,HRV,8,8.0,0.5,8.58
+Croatia,HRV,8,9.0,0.5625,8.97
+Croatia,HRV,8,10.0,0.625,9.34
+Croatia,HRV,8,11.0,0.6875,9.72
+Croatia,HRV,8,12.0,0.75,10.1
+Croatia,HRV,8,13.0,0.8125,10.47
+Croatia,HRV,8,14.0,0.875,10.86
+Croatia,HRV,8,15.0,0.9375,11.23
+Croatia,HRV,8,16.0,1.0,11.61
+Croatia,HRV,8,17.0,1.0625,11.99
+Croatia,HRV,8,18.0,1.125,12.37
+Croatia,HRV,8,19.0,1.1875,12.75
+Croatia,HRV,8,20.0,1.25,13.11
+Croatia,HRV,8,21.0,1.3125,13.49
+Croatia,HRV,8,22.0,1.375,13.87
+Croatia,HRV,8,23.0,1.4375,14.24
+Croatia,HRV,8,24.0,1.5,14.63
+Croatia,HRV,8,25.0,1.5625,15.01
+Croatia,HRV,8,26.0,1.625,15.38
+Croatia,HRV,8,27.0,1.6875,15.76
+Croatia,HRV,8,28.0,1.75,16.15
+Croatia,HRV,8,29.0,1.8125,16.52
+Croatia,HRV,8,30.0,1.875,16.9
+Croatia,HRV,8,31.0,1.9375,17.27
+Croatia,HRV,8,32.0,2.0,17.66
+Croatia,HRV,8,33.0,2.0625,18.04
+Croatia,HRV,8,34.0,2.125,18.41
+Croatia,HRV,8,35.0,2.1875,18.79
+Croatia,HRV,8,36.0,2.25,19.16
+Croatia,HRV,8,37.0,2.3125,19.55
+Croatia,HRV,8,38.0,2.375,19.93
+Croatia,HRV,8,39.0,2.4375,20.3
+Croatia,HRV,8,40.0,2.5,20.68
+Croatia,HRV,8,41.0,2.5625,21.07
+Croatia,HRV,8,42.0,2.625,21.44
+Croatia,HRV,8,43.0,2.6875,21.82
+Croatia,HRV,8,44.0,2.75,22.2
+Croatia,HRV,8,45.0,2.8125,22.56
+Croatia,HRV,8,46.0,2.875,22.94
+Croatia,HRV,8,47.0,2.9375,23.32
+Croatia,HRV,8,48.0,3.0,23.7
+Croatia,HRV,8,49.0,3.0625,24.08
+Croatia,HRV,8,50.0,3.125,24.45
+Croatia,HRV,8,51.0,3.1875,24.84
+Croatia,HRV,8,52.0,3.25,25.21
+Croatia,HRV,8,53.0,3.3125,25.59
+Croatia,HRV,8,54.0,3.375,25.97
+Croatia,HRV,8,55.0,3.4375,26.34
+Croatia,HRV,8,56.0,3.5,26.73
+Croatia,HRV,8,57.0,3.5625,27.11
+Croatia,HRV,8,58.0,3.625,27.48
+Croatia,HRV,8,59.0,3.6875,27.86
+Croatia,HRV,8,60.0,3.75,28.25
+Croatia,HRV,8,61.0,3.8125,28.62
+Croatia,HRV,8,62.0,3.875,29.0
+Croatia,HRV,8,63.0,3.9375,29.37
+Croatia,HRV,8,64.0,4.0,29.75
+Croatia,HRV,8,65.0,4.0625,30.14
+Croatia,HRV,8,66.0,4.125,30.51
+Croatia,HRV,8,67.0,4.1875,30.89
+Croatia,HRV,8,68.0,4.25,31.27
+Croatia,HRV,8,69.0,4.3125,31.64
+Croatia,HRV,8,70.0,4.375,32.03
+Croatia,HRV,8,70.4,4.4,32.17
+Greece,GRC,8,1.0,0.0625,5.94
+Greece,GRC,8,2.0,0.125,6.31
+Greece,GRC,8,3.0,0.1875,6.69
+Greece,GRC,8,4.0,0.25,7.06
+Greece,GRC,8,5.0,0.3125,7.45
+Greece,GRC,8,6.0,0.375,7.83
+Greece,GRC,8,7.0,0.4375,8.2
+Greece,GRC,8,8.0,0.5,8.58
+Greece,GRC,8,9.0,0.5625,8.97
+Greece,GRC,8,10.0,0.625,9.34
+Greece,GRC,8,11.0,0.6875,9.72
+Greece,GRC,8,12.0,0.75,10.1
+Greece,GRC,8,13.0,0.8125,10.47
+Greece,GRC,8,14.0,0.875,10.86
+Greece,GRC,8,15.0,0.9375,11.23
+Greece,GRC,8,16.0,1.0,11.61
+Greece,GRC,8,17.0,1.0625,11.99
+Greece,GRC,8,18.0,1.125,12.37
+Greece,GRC,8,19.0,1.1875,12.75
+Greece,GRC,8,20.0,1.25,13.11
+Greece,GRC,8,21.0,1.3125,13.49
+Greece,GRC,8,22.0,1.375,13.87
+Greece,GRC,8,23.0,1.4375,14.24
+Greece,GRC,8,24.0,1.5,14.63
+Greece,GRC,8,25.0,1.5625,15.01
+Greece,GRC,8,26.0,1.625,15.38
+Greece,GRC,8,27.0,1.6875,15.76
+Greece,GRC,8,28.0,1.75,16.15
+Greece,GRC,8,29.0,1.8125,16.52
+Greece,GRC,8,30.0,1.875,16.9
+Greece,GRC,8,31.0,1.9375,17.27
+Greece,GRC,8,32.0,2.0,17.66
+Greece,GRC,8,33.0,2.0625,18.04
+Greece,GRC,8,34.0,2.125,18.41
+Greece,GRC,8,35.0,2.1875,18.79
+Greece,GRC,8,36.0,2.25,19.16
+Greece,GRC,8,37.0,2.3125,19.55
+Greece,GRC,8,38.0,2.375,19.93
+Greece,GRC,8,39.0,2.4375,20.3
+Greece,GRC,8,40.0,2.5,20.68
+Greece,GRC,8,41.0,2.5625,21.07
+Greece,GRC,8,42.0,2.625,21.44
+Greece,GRC,8,43.0,2.6875,21.82
+Greece,GRC,8,44.0,2.75,22.2
+Greece,GRC,8,45.0,2.8125,22.56
+Greece,GRC,8,46.0,2.875,22.94
+Greece,GRC,8,47.0,2.9375,23.32
+Greece,GRC,8,48.0,3.0,23.7
+Greece,GRC,8,49.0,3.0625,24.08
+Greece,GRC,8,50.0,3.125,24.45
+Greece,GRC,8,51.0,3.1875,24.84
+Greece,GRC,8,52.0,3.25,25.21
+Greece,GRC,8,53.0,3.3125,25.59
+Greece,GRC,8,54.0,3.375,25.97
+Greece,GRC,8,55.0,3.4375,26.34
+Greece,GRC,8,56.0,3.5,26.73
+Greece,GRC,8,57.0,3.5625,27.11
+Greece,GRC,8,58.0,3.625,27.48
+Greece,GRC,8,59.0,3.6875,27.86
+Greece,GRC,8,60.0,3.75,28.25
+Greece,GRC,8,61.0,3.8125,28.62
+Greece,GRC,8,62.0,3.875,29.0
+Greece,GRC,8,63.0,3.9375,29.37
+Greece,GRC,8,64.0,4.0,29.75
+Greece,GRC,8,65.0,4.0625,30.14
+Greece,GRC,8,66.0,4.125,30.51
+Greece,GRC,8,67.0,4.1875,30.89
+Greece,GRC,8,68.0,4.25,31.27
+Greece,GRC,8,69.0,4.3125,31.64
+Greece,GRC,8,70.0,4.375,32.03
+Greece,GRC,8,70.4,4.4,32.17
+Israel,ISR,8,1.0,0.0625,5.94
+Israel,ISR,8,2.0,0.125,6.31
+Israel,ISR,8,3.0,0.1875,6.69
+Israel,ISR,8,4.0,0.25,7.06
+Israel,ISR,8,5.0,0.3125,7.45
+Israel,ISR,8,6.0,0.375,7.83
+Israel,ISR,8,7.0,0.4375,8.2
+Israel,ISR,8,8.0,0.5,8.58
+Israel,ISR,8,9.0,0.5625,8.97
+Israel,ISR,8,10.0,0.625,9.34
+Israel,ISR,8,11.0,0.6875,9.72
+Israel,ISR,8,12.0,0.75,10.1
+Israel,ISR,8,13.0,0.8125,10.47
+Israel,ISR,8,14.0,0.875,10.86
+Israel,ISR,8,15.0,0.9375,11.23
+Israel,ISR,8,16.0,1.0,11.61
+Israel,ISR,8,17.0,1.0625,11.99
+Israel,ISR,8,18.0,1.125,12.37
+Israel,ISR,8,19.0,1.1875,12.75
+Israel,ISR,8,20.0,1.25,13.11
+Israel,ISR,8,21.0,1.3125,13.49
+Israel,ISR,8,22.0,1.375,13.87
+Israel,ISR,8,23.0,1.4375,14.24
+Israel,ISR,8,24.0,1.5,14.63
+Israel,ISR,8,25.0,1.5625,15.01
+Israel,ISR,8,26.0,1.625,15.38
+Israel,ISR,8,27.0,1.6875,15.76
+Israel,ISR,8,28.0,1.75,16.15
+Israel,ISR,8,29.0,1.8125,16.52
+Israel,ISR,8,30.0,1.875,16.9
+Israel,ISR,8,31.0,1.9375,17.27
+Israel,ISR,8,32.0,2.0,17.66
+Israel,ISR,8,33.0,2.0625,18.04
+Israel,ISR,8,34.0,2.125,18.41
+Israel,ISR,8,35.0,2.1875,18.79
+Israel,ISR,8,36.0,2.25,19.16
+Israel,ISR,8,37.0,2.3125,19.55
+Israel,ISR,8,38.0,2.375,19.93
+Israel,ISR,8,39.0,2.4375,20.3
+Israel,ISR,8,40.0,2.5,20.68
+Israel,ISR,8,41.0,2.5625,21.07
+Israel,ISR,8,42.0,2.625,21.44
+Israel,ISR,8,43.0,2.6875,21.82
+Israel,ISR,8,44.0,2.75,22.2
+Israel,ISR,8,45.0,2.8125,22.56
+Israel,ISR,8,46.0,2.875,22.94
+Israel,ISR,8,47.0,2.9375,23.32
+Israel,ISR,8,48.0,3.0,23.7
+Israel,ISR,8,49.0,3.0625,24.08
+Israel,ISR,8,50.0,3.125,24.45
+Israel,ISR,8,51.0,3.1875,24.84
+Israel,ISR,8,52.0,3.25,25.21
+Israel,ISR,8,53.0,3.3125,25.59
+Israel,ISR,8,54.0,3.375,25.97
+Israel,ISR,8,55.0,3.4375,26.34
+Israel,ISR,8,56.0,3.5,26.73
+Israel,ISR,8,57.0,3.5625,27.11
+Israel,ISR,8,58.0,3.625,27.48
+Israel,ISR,8,59.0,3.6875,27.86
+Israel,ISR,8,60.0,3.75,28.25
+Israel,ISR,8,61.0,3.8125,28.62
+Israel,ISR,8,62.0,3.875,29.0
+Israel,ISR,8,63.0,3.9375,29.37
+Israel,ISR,8,64.0,4.0,29.75
+Israel,ISR,8,65.0,4.0625,30.14
+Israel,ISR,8,66.0,4.125,30.51
+Israel,ISR,8,67.0,4.1875,30.89
+Israel,ISR,8,68.0,4.25,31.27
+Israel,ISR,8,69.0,4.3125,31.64
+Israel,ISR,8,70.0,4.375,32.03
+Israel,ISR,8,70.4,4.4,32.17
+Luxembourg,LUX,8,1.0,0.0625,5.94
+Luxembourg,LUX,8,2.0,0.125,6.31
+Luxembourg,LUX,8,3.0,0.1875,6.69
+Luxembourg,LUX,8,4.0,0.25,7.06
+Luxembourg,LUX,8,5.0,0.3125,7.45
+Luxembourg,LUX,8,6.0,0.375,7.83
+Luxembourg,LUX,8,7.0,0.4375,8.2
+Luxembourg,LUX,8,8.0,0.5,8.58
+Luxembourg,LUX,8,9.0,0.5625,8.97
+Luxembourg,LUX,8,10.0,0.625,9.34
+Luxembourg,LUX,8,11.0,0.6875,9.72
+Luxembourg,LUX,8,12.0,0.75,10.1
+Luxembourg,LUX,8,13.0,0.8125,10.47
+Luxembourg,LUX,8,14.0,0.875,10.86
+Luxembourg,LUX,8,15.0,0.9375,11.23
+Luxembourg,LUX,8,16.0,1.0,11.61
+Luxembourg,LUX,8,17.0,1.0625,11.99
+Luxembourg,LUX,8,18.0,1.125,12.37
+Luxembourg,LUX,8,19.0,1.1875,12.75
+Luxembourg,LUX,8,20.0,1.25,13.11
+Luxembourg,LUX,8,21.0,1.3125,13.49
+Luxembourg,LUX,8,22.0,1.375,13.87
+Luxembourg,LUX,8,23.0,1.4375,14.24
+Luxembourg,LUX,8,24.0,1.5,14.63
+Luxembourg,LUX,8,25.0,1.5625,15.01
+Luxembourg,LUX,8,26.0,1.625,15.38
+Luxembourg,LUX,8,27.0,1.6875,15.76
+Luxembourg,LUX,8,28.0,1.75,16.15
+Luxembourg,LUX,8,29.0,1.8125,16.52
+Luxembourg,LUX,8,30.0,1.875,16.9
+Luxembourg,LUX,8,31.0,1.9375,17.27
+Luxembourg,LUX,8,32.0,2.0,17.66
+Luxembourg,LUX,8,33.0,2.0625,18.04
+Luxembourg,LUX,8,34.0,2.125,18.41
+Luxembourg,LUX,8,35.0,2.1875,18.79
+Luxembourg,LUX,8,36.0,2.25,19.16
+Luxembourg,LUX,8,37.0,2.3125,19.55
+Luxembourg,LUX,8,38.0,2.375,19.93
+Luxembourg,LUX,8,39.0,2.4375,20.3
+Luxembourg,LUX,8,40.0,2.5,20.68
+Luxembourg,LUX,8,41.0,2.5625,21.07
+Luxembourg,LUX,8,42.0,2.625,21.44
+Luxembourg,LUX,8,43.0,2.6875,21.82
+Luxembourg,LUX,8,44.0,2.75,22.2
+Luxembourg,LUX,8,45.0,2.8125,22.56
+Luxembourg,LUX,8,46.0,2.875,22.94
+Luxembourg,LUX,8,47.0,2.9375,23.32
+Luxembourg,LUX,8,48.0,3.0,23.7
+Luxembourg,LUX,8,49.0,3.0625,24.08
+Luxembourg,LUX,8,50.0,3.125,24.45
+Luxembourg,LUX,8,51.0,3.1875,24.84
+Luxembourg,LUX,8,52.0,3.25,25.21
+Luxembourg,LUX,8,53.0,3.3125,25.59
+Luxembourg,LUX,8,54.0,3.375,25.97
+Luxembourg,LUX,8,55.0,3.4375,26.34
+Luxembourg,LUX,8,56.0,3.5,26.73
+Luxembourg,LUX,8,57.0,3.5625,27.11
+Luxembourg,LUX,8,58.0,3.625,27.48
+Luxembourg,LUX,8,59.0,3.6875,27.86
+Luxembourg,LUX,8,60.0,3.75,28.25
+Luxembourg,LUX,8,61.0,3.8125,28.62
+Luxembourg,LUX,8,62.0,3.875,29.0
+Luxembourg,LUX,8,63.0,3.9375,29.37
+Luxembourg,LUX,8,64.0,4.0,29.75
+Luxembourg,LUX,8,65.0,4.0625,30.14
+Luxembourg,LUX,8,66.0,4.125,30.51
+Luxembourg,LUX,8,67.0,4.1875,30.89
+Luxembourg,LUX,8,68.0,4.25,31.27
+Luxembourg,LUX,8,69.0,4.3125,31.64
+Luxembourg,LUX,8,70.0,4.375,32.03
+Luxembourg,LUX,8,70.4,4.4,32.17
+Sweden,SWE,8,1.0,0.0625,5.94
+Sweden,SWE,8,2.0,0.125,6.31
+Sweden,SWE,8,3.0,0.1875,6.69
+Sweden,SWE,8,4.0,0.25,7.06
+Sweden,SWE,8,5.0,0.3125,7.45
+Sweden,SWE,8,6.0,0.375,7.83
+Sweden,SWE,8,7.0,0.4375,8.2
+Sweden,SWE,8,8.0,0.5,8.58
+Sweden,SWE,8,9.0,0.5625,8.97
+Sweden,SWE,8,10.0,0.625,9.34
+Sweden,SWE,8,11.0,0.6875,9.72
+Sweden,SWE,8,12.0,0.75,10.1
+Sweden,SWE,8,13.0,0.8125,10.47
+Sweden,SWE,8,14.0,0.875,10.86
+Sweden,SWE,8,15.0,0.9375,11.23
+Sweden,SWE,8,16.0,1.0,11.61
+Sweden,SWE,8,17.0,1.0625,11.99
+Sweden,SWE,8,18.0,1.125,12.37
+Sweden,SWE,8,19.0,1.1875,12.75
+Sweden,SWE,8,20.0,1.25,13.11
+Sweden,SWE,8,21.0,1.3125,13.49
+Sweden,SWE,8,22.0,1.375,13.87
+Sweden,SWE,8,23.0,1.4375,14.24
+Sweden,SWE,8,24.0,1.5,14.63
+Sweden,SWE,8,25.0,1.5625,15.01
+Sweden,SWE,8,26.0,1.625,15.38
+Sweden,SWE,8,27.0,1.6875,15.76
+Sweden,SWE,8,28.0,1.75,16.15
+Sweden,SWE,8,29.0,1.8125,16.52
+Sweden,SWE,8,30.0,1.875,16.9
+Sweden,SWE,8,31.0,1.9375,17.27
+Sweden,SWE,8,32.0,2.0,17.66
+Sweden,SWE,8,33.0,2.0625,18.04
+Sweden,SWE,8,34.0,2.125,18.41
+Sweden,SWE,8,35.0,2.1875,18.79
+Sweden,SWE,8,36.0,2.25,19.16
+Sweden,SWE,8,37.0,2.3125,19.55
+Sweden,SWE,8,38.0,2.375,19.93
+Sweden,SWE,8,39.0,2.4375,20.3
+Sweden,SWE,8,40.0,2.5,20.68
+Sweden,SWE,8,41.0,2.5625,21.07
+Sweden,SWE,8,42.0,2.625,21.44
+Sweden,SWE,8,43.0,2.6875,21.82
+Sweden,SWE,8,44.0,2.75,22.2
+Sweden,SWE,8,45.0,2.8125,22.56
+Sweden,SWE,8,46.0,2.875,22.94
+Sweden,SWE,8,47.0,2.9375,23.32
+Sweden,SWE,8,48.0,3.0,23.7
+Sweden,SWE,8,49.0,3.0625,24.08
+Sweden,SWE,8,50.0,3.125,24.45
+Sweden,SWE,8,51.0,3.1875,24.84
+Sweden,SWE,8,52.0,3.25,25.21
+Sweden,SWE,8,53.0,3.3125,25.59
+Sweden,SWE,8,54.0,3.375,25.97
+Sweden,SWE,8,55.0,3.4375,26.34
+Sweden,SWE,8,56.0,3.5,26.73
+Sweden,SWE,8,57.0,3.5625,27.11
+Sweden,SWE,8,58.0,3.625,27.48
+Sweden,SWE,8,59.0,3.6875,27.86
+Sweden,SWE,8,60.0,3.75,28.25
+Sweden,SWE,8,61.0,3.8125,28.62
+Sweden,SWE,8,62.0,3.875,29.0
+Sweden,SWE,8,63.0,3.9375,29.37
+Sweden,SWE,8,64.0,4.0,29.75
+Sweden,SWE,8,65.0,4.0625,30.14
+Sweden,SWE,8,66.0,4.125,30.51
+Sweden,SWE,8,67.0,4.1875,30.89
+Sweden,SWE,8,68.0,4.25,31.27
+Sweden,SWE,8,69.0,4.3125,31.64
+Sweden,SWE,8,70.0,4.375,32.03
+Sweden,SWE,8,70.4,4.4,32.17
+Belgium,BEL,9,1.0,0.0625,8.03
+Belgium,BEL,9,2.0,0.125,8.51
+Belgium,BEL,9,3.0,0.1875,8.99
+Belgium,BEL,9,4.0,0.25,9.48
+Belgium,BEL,9,5.0,0.3125,9.95
+Belgium,BEL,9,6.0,0.375,10.44
+Belgium,BEL,9,7.0,0.4375,10.92
+Belgium,BEL,9,8.0,0.5,11.4
+Belgium,BEL,9,9.0,0.5625,11.87
+Belgium,BEL,9,10.0,0.625,12.34
+Belgium,BEL,9,11.0,0.6875,12.83
+Belgium,BEL,9,12.0,0.75,13.31
+Belgium,BEL,9,13.0,0.8125,13.79
+Belgium,BEL,9,14.0,0.875,14.27
+Belgium,BEL,9,15.0,0.9375,14.76
+Belgium,BEL,9,16.0,1.0,15.23
+Belgium,BEL,9,17.0,1.0625,15.72
+Belgium,BEL,9,18.0,1.125,16.19
+Belgium,BEL,9,19.0,1.1875,16.68
+Belgium,BEL,9,20.0,1.25,17.16
+Belgium,BEL,9,21.0,1.3125,17.64
+Belgium,BEL,9,22.0,1.375,18.12
+Belgium,BEL,9,23.0,1.4375,18.61
+Belgium,BEL,9,24.0,1.5,19.08
+Belgium,BEL,9,25.0,1.5625,19.56
+Belgium,BEL,9,26.0,1.625,20.03
+Belgium,BEL,9,27.0,1.6875,20.52
+Belgium,BEL,9,28.0,1.75,21.0
+Belgium,BEL,9,29.0,1.8125,21.48
+Belgium,BEL,9,30.0,1.875,21.96
+Belgium,BEL,9,31.0,1.9375,22.45
+Belgium,BEL,9,32.0,2.0,22.92
+Belgium,BEL,9,33.0,2.0625,23.41
+Belgium,BEL,9,34.0,2.125,23.88
+Belgium,BEL,9,35.0,2.1875,24.37
+Belgium,BEL,9,36.0,2.25,24.85
+Belgium,BEL,9,37.0,2.3125,25.33
+Belgium,BEL,9,38.0,2.375,25.81
+Belgium,BEL,9,39.0,2.4375,26.3
+Belgium,BEL,9,40.0,2.5,26.76
+Belgium,BEL,9,41.0,2.5625,27.25
+Belgium,BEL,9,42.0,2.625,27.72
+Belgium,BEL,9,43.0,2.6875,28.21
+Belgium,BEL,9,44.0,2.75,28.69
+Belgium,BEL,9,45.0,2.8125,29.17
+Belgium,BEL,9,46.0,2.875,29.65
+Belgium,BEL,9,47.0,2.9375,30.14
+Belgium,BEL,9,48.0,3.0,30.61
+Belgium,BEL,9,49.0,3.0625,31.1
+Belgium,BEL,9,50.0,3.125,31.58
+Belgium,BEL,9,51.0,3.1875,32.06
+Belgium,BEL,9,52.0,3.25,32.54
+Belgium,BEL,9,53.0,3.3125,33.03
+Belgium,BEL,9,54.0,3.375,33.5
+Belgium,BEL,9,55.0,3.4375,33.99
+Belgium,BEL,9,56.0,3.5,34.46
+Belgium,BEL,9,57.0,3.5625,34.94
+Belgium,BEL,9,58.0,3.625,35.41
+Belgium,BEL,9,59.0,3.6875,35.9
+Belgium,BEL,9,60.0,3.75,36.38
+Belgium,BEL,9,61.0,3.8125,36.86
+Belgium,BEL,9,62.0,3.875,37.34
+Belgium,BEL,9,63.0,3.9375,37.83
+Belgium,BEL,9,64.0,4.0,38.3
+Belgium,BEL,9,65.0,4.0625,38.79
+Belgium,BEL,9,66.0,4.125,39.27
+Belgium,BEL,9,67.0,4.1875,39.75
+Belgium,BEL,9,68.0,4.25,40.23
+Belgium,BEL,9,69.0,4.3125,40.72
+Belgium,BEL,9,70.0,4.375,41.19
+Belgium,BEL,9,70.4,4.4,41.38
+Denmark,DNK,9,1.0,0.0625,8.03
+Denmark,DNK,9,2.0,0.125,8.51
+Denmark,DNK,9,3.0,0.1875,8.99
+Denmark,DNK,9,4.0,0.25,9.48
+Denmark,DNK,9,5.0,0.3125,9.95
+Denmark,DNK,9,6.0,0.375,10.44
+Denmark,DNK,9,7.0,0.4375,10.92
+Denmark,DNK,9,8.0,0.5,11.4
+Denmark,DNK,9,9.0,0.5625,11.87
+Denmark,DNK,9,10.0,0.625,12.34
+Denmark,DNK,9,11.0,0.6875,12.83
+Denmark,DNK,9,12.0,0.75,13.31
+Denmark,DNK,9,13.0,0.8125,13.79
+Denmark,DNK,9,14.0,0.875,14.27
+Denmark,DNK,9,15.0,0.9375,14.76
+Denmark,DNK,9,16.0,1.0,15.23
+Denmark,DNK,9,17.0,1.0625,15.72
+Denmark,DNK,9,18.0,1.125,16.19
+Denmark,DNK,9,19.0,1.1875,16.68
+Denmark,DNK,9,20.0,1.25,17.16
+Denmark,DNK,9,21.0,1.3125,17.64
+Denmark,DNK,9,22.0,1.375,18.12
+Denmark,DNK,9,23.0,1.4375,18.61
+Denmark,DNK,9,24.0,1.5,19.08
+Denmark,DNK,9,25.0,1.5625,19.56
+Denmark,DNK,9,26.0,1.625,20.03
+Denmark,DNK,9,27.0,1.6875,20.52
+Denmark,DNK,9,28.0,1.75,21.0
+Denmark,DNK,9,29.0,1.8125,21.48
+Denmark,DNK,9,30.0,1.875,21.96
+Denmark,DNK,9,31.0,1.9375,22.45
+Denmark,DNK,9,32.0,2.0,22.92
+Denmark,DNK,9,33.0,2.0625,23.41
+Denmark,DNK,9,34.0,2.125,23.88
+Denmark,DNK,9,35.0,2.1875,24.37
+Denmark,DNK,9,36.0,2.25,24.85
+Denmark,DNK,9,37.0,2.3125,25.33
+Denmark,DNK,9,38.0,2.375,25.81
+Denmark,DNK,9,39.0,2.4375,26.3
+Denmark,DNK,9,40.0,2.5,26.76
+Denmark,DNK,9,41.0,2.5625,27.25
+Denmark,DNK,9,42.0,2.625,27.72
+Denmark,DNK,9,43.0,2.6875,28.21
+Denmark,DNK,9,44.0,2.75,28.69
+Denmark,DNK,9,45.0,2.8125,29.17
+Denmark,DNK,9,46.0,2.875,29.65
+Denmark,DNK,9,47.0,2.9375,30.14
+Denmark,DNK,9,48.0,3.0,30.61
+Denmark,DNK,9,49.0,3.0625,31.1
+Denmark,DNK,9,50.0,3.125,31.58
+Denmark,DNK,9,51.0,3.1875,32.06
+Denmark,DNK,9,52.0,3.25,32.54
+Denmark,DNK,9,53.0,3.3125,33.03
+Denmark,DNK,9,54.0,3.375,33.5
+Denmark,DNK,9,55.0,3.4375,33.99
+Denmark,DNK,9,56.0,3.5,34.46
+Denmark,DNK,9,57.0,3.5625,34.94
+Denmark,DNK,9,58.0,3.625,35.41
+Denmark,DNK,9,59.0,3.6875,35.9
+Denmark,DNK,9,60.0,3.75,36.38
+Denmark,DNK,9,61.0,3.8125,36.86
+Denmark,DNK,9,62.0,3.875,37.34
+Denmark,DNK,9,63.0,3.9375,37.83
+Denmark,DNK,9,64.0,4.0,38.3
+Denmark,DNK,9,65.0,4.0625,38.79
+Denmark,DNK,9,66.0,4.125,39.27
+Denmark,DNK,9,67.0,4.1875,39.75
+Denmark,DNK,9,68.0,4.25,40.23
+Denmark,DNK,9,69.0,4.3125,40.72
+Denmark,DNK,9,70.0,4.375,41.19
+Denmark,DNK,9,70.4,4.4,41.38
+Estonia,EST,9,1.0,0.0625,8.03
+Estonia,EST,9,2.0,0.125,8.51
+Estonia,EST,9,3.0,0.1875,8.99
+Estonia,EST,9,4.0,0.25,9.48
+Estonia,EST,9,5.0,0.3125,9.95
+Estonia,EST,9,6.0,0.375,10.44
+Estonia,EST,9,7.0,0.4375,10.92
+Estonia,EST,9,8.0,0.5,11.4
+Estonia,EST,9,9.0,0.5625,11.87
+Estonia,EST,9,10.0,0.625,12.34
+Estonia,EST,9,11.0,0.6875,12.83
+Estonia,EST,9,12.0,0.75,13.31
+Estonia,EST,9,13.0,0.8125,13.79
+Estonia,EST,9,14.0,0.875,14.27
+Estonia,EST,9,15.0,0.9375,14.76
+Estonia,EST,9,16.0,1.0,15.23
+Estonia,EST,9,17.0,1.0625,15.72
+Estonia,EST,9,18.0,1.125,16.19
+Estonia,EST,9,19.0,1.1875,16.68
+Estonia,EST,9,20.0,1.25,17.16
+Estonia,EST,9,21.0,1.3125,17.64
+Estonia,EST,9,22.0,1.375,18.12
+Estonia,EST,9,23.0,1.4375,18.61
+Estonia,EST,9,24.0,1.5,19.08
+Estonia,EST,9,25.0,1.5625,19.56
+Estonia,EST,9,26.0,1.625,20.03
+Estonia,EST,9,27.0,1.6875,20.52
+Estonia,EST,9,28.0,1.75,21.0
+Estonia,EST,9,29.0,1.8125,21.48
+Estonia,EST,9,30.0,1.875,21.96
+Estonia,EST,9,31.0,1.9375,22.45
+Estonia,EST,9,32.0,2.0,22.92
+Estonia,EST,9,33.0,2.0625,23.41
+Estonia,EST,9,34.0,2.125,23.88
+Estonia,EST,9,35.0,2.1875,24.37
+Estonia,EST,9,36.0,2.25,24.85
+Estonia,EST,9,37.0,2.3125,25.33
+Estonia,EST,9,38.0,2.375,25.81
+Estonia,EST,9,39.0,2.4375,26.3
+Estonia,EST,9,40.0,2.5,26.76
+Estonia,EST,9,41.0,2.5625,27.25
+Estonia,EST,9,42.0,2.625,27.72
+Estonia,EST,9,43.0,2.6875,28.21
+Estonia,EST,9,44.0,2.75,28.69
+Estonia,EST,9,45.0,2.8125,29.17
+Estonia,EST,9,46.0,2.875,29.65
+Estonia,EST,9,47.0,2.9375,30.14
+Estonia,EST,9,48.0,3.0,30.61
+Estonia,EST,9,49.0,3.0625,31.1
+Estonia,EST,9,50.0,3.125,31.58
+Estonia,EST,9,51.0,3.1875,32.06
+Estonia,EST,9,52.0,3.25,32.54
+Estonia,EST,9,53.0,3.3125,33.03
+Estonia,EST,9,54.0,3.375,33.5
+Estonia,EST,9,55.0,3.4375,33.99
+Estonia,EST,9,56.0,3.5,34.46
+Estonia,EST,9,57.0,3.5625,34.94
+Estonia,EST,9,58.0,3.625,35.41
+Estonia,EST,9,59.0,3.6875,35.9
+Estonia,EST,9,60.0,3.75,36.38
+Estonia,EST,9,61.0,3.8125,36.86
+Estonia,EST,9,62.0,3.875,37.34
+Estonia,EST,9,63.0,3.9375,37.83
+Estonia,EST,9,64.0,4.0,38.3
+Estonia,EST,9,65.0,4.0625,38.79
+Estonia,EST,9,66.0,4.125,39.27
+Estonia,EST,9,67.0,4.1875,39.75
+Estonia,EST,9,68.0,4.25,40.23
+Estonia,EST,9,69.0,4.3125,40.72
+Estonia,EST,9,70.0,4.375,41.19
+Estonia,EST,9,70.4,4.4,41.38
+Finland,FIN,9,1.0,0.0625,8.03
+Finland,FIN,9,2.0,0.125,8.51
+Finland,FIN,9,3.0,0.1875,8.99
+Finland,FIN,9,4.0,0.25,9.48
+Finland,FIN,9,5.0,0.3125,9.95
+Finland,FIN,9,6.0,0.375,10.44
+Finland,FIN,9,7.0,0.4375,10.92
+Finland,FIN,9,8.0,0.5,11.4
+Finland,FIN,9,9.0,0.5625,11.87
+Finland,FIN,9,10.0,0.625,12.34
+Finland,FIN,9,11.0,0.6875,12.83
+Finland,FIN,9,12.0,0.75,13.31
+Finland,FIN,9,13.0,0.8125,13.79
+Finland,FIN,9,14.0,0.875,14.27
+Finland,FIN,9,15.0,0.9375,14.76
+Finland,FIN,9,16.0,1.0,15.23
+Finland,FIN,9,17.0,1.0625,15.72
+Finland,FIN,9,18.0,1.125,16.19
+Finland,FIN,9,19.0,1.1875,16.68
+Finland,FIN,9,20.0,1.25,17.16
+Finland,FIN,9,21.0,1.3125,17.64
+Finland,FIN,9,22.0,1.375,18.12
+Finland,FIN,9,23.0,1.4375,18.61
+Finland,FIN,9,24.0,1.5,19.08
+Finland,FIN,9,25.0,1.5625,19.56
+Finland,FIN,9,26.0,1.625,20.03
+Finland,FIN,9,27.0,1.6875,20.52
+Finland,FIN,9,28.0,1.75,21.0
+Finland,FIN,9,29.0,1.8125,21.48
+Finland,FIN,9,30.0,1.875,21.96
+Finland,FIN,9,31.0,1.9375,22.45
+Finland,FIN,9,32.0,2.0,22.92
+Finland,FIN,9,33.0,2.0625,23.41
+Finland,FIN,9,34.0,2.125,23.88
+Finland,FIN,9,35.0,2.1875,24.37
+Finland,FIN,9,36.0,2.25,24.85
+Finland,FIN,9,37.0,2.3125,25.33
+Finland,FIN,9,38.0,2.375,25.81
+Finland,FIN,9,39.0,2.4375,26.3
+Finland,FIN,9,40.0,2.5,26.76
+Finland,FIN,9,41.0,2.5625,27.25
+Finland,FIN,9,42.0,2.625,27.72
+Finland,FIN,9,43.0,2.6875,28.21
+Finland,FIN,9,44.0,2.75,28.69
+Finland,FIN,9,45.0,2.8125,29.17
+Finland,FIN,9,46.0,2.875,29.65
+Finland,FIN,9,47.0,2.9375,30.14
+Finland,FIN,9,48.0,3.0,30.61
+Finland,FIN,9,49.0,3.0625,31.1
+Finland,FIN,9,50.0,3.125,31.58
+Finland,FIN,9,51.0,3.1875,32.06
+Finland,FIN,9,52.0,3.25,32.54
+Finland,FIN,9,53.0,3.3125,33.03
+Finland,FIN,9,54.0,3.375,33.5
+Finland,FIN,9,55.0,3.4375,33.99
+Finland,FIN,9,56.0,3.5,34.46
+Finland,FIN,9,57.0,3.5625,34.94
+Finland,FIN,9,58.0,3.625,35.41
+Finland,FIN,9,59.0,3.6875,35.9
+Finland,FIN,9,60.0,3.75,36.38
+Finland,FIN,9,61.0,3.8125,36.86
+Finland,FIN,9,62.0,3.875,37.34
+Finland,FIN,9,63.0,3.9375,37.83
+Finland,FIN,9,64.0,4.0,38.3
+Finland,FIN,9,65.0,4.0625,38.79
+Finland,FIN,9,66.0,4.125,39.27
+Finland,FIN,9,67.0,4.1875,39.75
+Finland,FIN,9,68.0,4.25,40.23
+Finland,FIN,9,69.0,4.3125,40.72
+Finland,FIN,9,70.0,4.375,41.19
+Finland,FIN,9,70.4,4.4,41.38
+Ireland,IRL,9,1.0,0.0625,8.03
+Ireland,IRL,9,2.0,0.125,8.51
+Ireland,IRL,9,3.0,0.1875,8.99
+Ireland,IRL,9,4.0,0.25,9.48
+Ireland,IRL,9,5.0,0.3125,9.95
+Ireland,IRL,9,6.0,0.375,10.44
+Ireland,IRL,9,7.0,0.4375,10.92
+Ireland,IRL,9,8.0,0.5,11.4
+Ireland,IRL,9,9.0,0.5625,11.87
+Ireland,IRL,9,10.0,0.625,12.34
+Ireland,IRL,9,11.0,0.6875,12.83
+Ireland,IRL,9,12.0,0.75,13.31
+Ireland,IRL,9,13.0,0.8125,13.79
+Ireland,IRL,9,14.0,0.875,14.27
+Ireland,IRL,9,15.0,0.9375,14.76
+Ireland,IRL,9,16.0,1.0,15.23
+Ireland,IRL,9,17.0,1.0625,15.72
+Ireland,IRL,9,18.0,1.125,16.19
+Ireland,IRL,9,19.0,1.1875,16.68
+Ireland,IRL,9,20.0,1.25,17.16
+Ireland,IRL,9,21.0,1.3125,17.64
+Ireland,IRL,9,22.0,1.375,18.12
+Ireland,IRL,9,23.0,1.4375,18.61
+Ireland,IRL,9,24.0,1.5,19.08
+Ireland,IRL,9,25.0,1.5625,19.56
+Ireland,IRL,9,26.0,1.625,20.03
+Ireland,IRL,9,27.0,1.6875,20.52
+Ireland,IRL,9,28.0,1.75,21.0
+Ireland,IRL,9,29.0,1.8125,21.48
+Ireland,IRL,9,30.0,1.875,21.96
+Ireland,IRL,9,31.0,1.9375,22.45
+Ireland,IRL,9,32.0,2.0,22.92
+Ireland,IRL,9,33.0,2.0625,23.41
+Ireland,IRL,9,34.0,2.125,23.88
+Ireland,IRL,9,35.0,2.1875,24.37
+Ireland,IRL,9,36.0,2.25,24.85
+Ireland,IRL,9,37.0,2.3125,25.33
+Ireland,IRL,9,38.0,2.375,25.81
+Ireland,IRL,9,39.0,2.4375,26.3
+Ireland,IRL,9,40.0,2.5,26.76
+Ireland,IRL,9,41.0,2.5625,27.25
+Ireland,IRL,9,42.0,2.625,27.72
+Ireland,IRL,9,43.0,2.6875,28.21
+Ireland,IRL,9,44.0,2.75,28.69
+Ireland,IRL,9,45.0,2.8125,29.17
+Ireland,IRL,9,46.0,2.875,29.65
+Ireland,IRL,9,47.0,2.9375,30.14
+Ireland,IRL,9,48.0,3.0,30.61
+Ireland,IRL,9,49.0,3.0625,31.1
+Ireland,IRL,9,50.0,3.125,31.58
+Ireland,IRL,9,51.0,3.1875,32.06
+Ireland,IRL,9,52.0,3.25,32.54
+Ireland,IRL,9,53.0,3.3125,33.03
+Ireland,IRL,9,54.0,3.375,33.5
+Ireland,IRL,9,55.0,3.4375,33.99
+Ireland,IRL,9,56.0,3.5,34.46
+Ireland,IRL,9,57.0,3.5625,34.94
+Ireland,IRL,9,58.0,3.625,35.41
+Ireland,IRL,9,59.0,3.6875,35.9
+Ireland,IRL,9,60.0,3.75,36.38
+Ireland,IRL,9,61.0,3.8125,36.86
+Ireland,IRL,9,62.0,3.875,37.34
+Ireland,IRL,9,63.0,3.9375,37.83
+Ireland,IRL,9,64.0,4.0,38.3
+Ireland,IRL,9,65.0,4.0625,38.79
+Ireland,IRL,9,66.0,4.125,39.27
+Ireland,IRL,9,67.0,4.1875,39.75
+Ireland,IRL,9,68.0,4.25,40.23
+Ireland,IRL,9,69.0,4.3125,40.72
+Ireland,IRL,9,70.0,4.375,41.19
+Ireland,IRL,9,70.4,4.4,41.38
+Italy,ITA,9,1.0,0.0625,8.03
+Italy,ITA,9,2.0,0.125,8.51
+Italy,ITA,9,3.0,0.1875,8.99
+Italy,ITA,9,4.0,0.25,9.48
+Italy,ITA,9,5.0,0.3125,9.95
+Italy,ITA,9,6.0,0.375,10.44
+Italy,ITA,9,7.0,0.4375,10.92
+Italy,ITA,9,8.0,0.5,11.4
+Italy,ITA,9,9.0,0.5625,11.87
+Italy,ITA,9,10.0,0.625,12.34
+Italy,ITA,9,11.0,0.6875,12.83
+Italy,ITA,9,12.0,0.75,13.31
+Italy,ITA,9,13.0,0.8125,13.79
+Italy,ITA,9,14.0,0.875,14.27
+Italy,ITA,9,15.0,0.9375,14.76
+Italy,ITA,9,16.0,1.0,15.23
+Italy,ITA,9,17.0,1.0625,15.72
+Italy,ITA,9,18.0,1.125,16.19
+Italy,ITA,9,19.0,1.1875,16.68
+Italy,ITA,9,20.0,1.25,17.16
+Italy,ITA,9,21.0,1.3125,17.64
+Italy,ITA,9,22.0,1.375,18.12
+Italy,ITA,9,23.0,1.4375,18.61
+Italy,ITA,9,24.0,1.5,19.08
+Italy,ITA,9,25.0,1.5625,19.56
+Italy,ITA,9,26.0,1.625,20.03
+Italy,ITA,9,27.0,1.6875,20.52
+Italy,ITA,9,28.0,1.75,21.0
+Italy,ITA,9,29.0,1.8125,21.48
+Italy,ITA,9,30.0,1.875,21.96
+Italy,ITA,9,31.0,1.9375,22.45
+Italy,ITA,9,32.0,2.0,22.92
+Italy,ITA,9,33.0,2.0625,23.41
+Italy,ITA,9,34.0,2.125,23.88
+Italy,ITA,9,35.0,2.1875,24.37
+Italy,ITA,9,36.0,2.25,24.85
+Italy,ITA,9,37.0,2.3125,25.33
+Italy,ITA,9,38.0,2.375,25.81
+Italy,ITA,9,39.0,2.4375,26.3
+Italy,ITA,9,40.0,2.5,26.76
+Italy,ITA,9,41.0,2.5625,27.25
+Italy,ITA,9,42.0,2.625,27.72
+Italy,ITA,9,43.0,2.6875,28.21
+Italy,ITA,9,44.0,2.75,28.69
+Italy,ITA,9,45.0,2.8125,29.17
+Italy,ITA,9,46.0,2.875,29.65
+Italy,ITA,9,47.0,2.9375,30.14
+Italy,ITA,9,48.0,3.0,30.61
+Italy,ITA,9,49.0,3.0625,31.1
+Italy,ITA,9,50.0,3.125,31.58
+Italy,ITA,9,51.0,3.1875,32.06
+Italy,ITA,9,52.0,3.25,32.54
+Italy,ITA,9,53.0,3.3125,33.03
+Italy,ITA,9,54.0,3.375,33.5
+Italy,ITA,9,55.0,3.4375,33.99
+Italy,ITA,9,56.0,3.5,34.46
+Italy,ITA,9,57.0,3.5625,34.94
+Italy,ITA,9,58.0,3.625,35.41
+Italy,ITA,9,59.0,3.6875,35.9
+Italy,ITA,9,60.0,3.75,36.38
+Italy,ITA,9,61.0,3.8125,36.86
+Italy,ITA,9,62.0,3.875,37.34
+Italy,ITA,9,63.0,3.9375,37.83
+Italy,ITA,9,64.0,4.0,38.3
+Italy,ITA,9,65.0,4.0625,38.79
+Italy,ITA,9,66.0,4.125,39.27
+Italy,ITA,9,67.0,4.1875,39.75
+Italy,ITA,9,68.0,4.25,40.23
+Italy,ITA,9,69.0,4.3125,40.72
+Italy,ITA,9,70.0,4.375,41.19
+Italy,ITA,9,70.4,4.4,41.38
+Netherlands,NLD,9,1.0,0.0625,8.03
+Netherlands,NLD,9,2.0,0.125,8.51
+Netherlands,NLD,9,3.0,0.1875,8.99
+Netherlands,NLD,9,4.0,0.25,9.48
+Netherlands,NLD,9,5.0,0.3125,9.95
+Netherlands,NLD,9,6.0,0.375,10.44
+Netherlands,NLD,9,7.0,0.4375,10.92
+Netherlands,NLD,9,8.0,0.5,11.4
+Netherlands,NLD,9,9.0,0.5625,11.87
+Netherlands,NLD,9,10.0,0.625,12.34
+Netherlands,NLD,9,11.0,0.6875,12.83
+Netherlands,NLD,9,12.0,0.75,13.31
+Netherlands,NLD,9,13.0,0.8125,13.79
+Netherlands,NLD,9,14.0,0.875,14.27
+Netherlands,NLD,9,15.0,0.9375,14.76
+Netherlands,NLD,9,16.0,1.0,15.23
+Netherlands,NLD,9,17.0,1.0625,15.72
+Netherlands,NLD,9,18.0,1.125,16.19
+Netherlands,NLD,9,19.0,1.1875,16.68
+Netherlands,NLD,9,20.0,1.25,17.16
+Netherlands,NLD,9,21.0,1.3125,17.64
+Netherlands,NLD,9,22.0,1.375,18.12
+Netherlands,NLD,9,23.0,1.4375,18.61
+Netherlands,NLD,9,24.0,1.5,19.08
+Netherlands,NLD,9,25.0,1.5625,19.56
+Netherlands,NLD,9,26.0,1.625,20.03
+Netherlands,NLD,9,27.0,1.6875,20.52
+Netherlands,NLD,9,28.0,1.75,21.0
+Netherlands,NLD,9,29.0,1.8125,21.48
+Netherlands,NLD,9,30.0,1.875,21.96
+Netherlands,NLD,9,31.0,1.9375,22.45
+Netherlands,NLD,9,32.0,2.0,22.92
+Netherlands,NLD,9,33.0,2.0625,23.41
+Netherlands,NLD,9,34.0,2.125,23.88
+Netherlands,NLD,9,35.0,2.1875,24.37
+Netherlands,NLD,9,36.0,2.25,24.85
+Netherlands,NLD,9,37.0,2.3125,25.33
+Netherlands,NLD,9,38.0,2.375,25.81
+Netherlands,NLD,9,39.0,2.4375,26.3
+Netherlands,NLD,9,40.0,2.5,26.76
+Netherlands,NLD,9,41.0,2.5625,27.25
+Netherlands,NLD,9,42.0,2.625,27.72
+Netherlands,NLD,9,43.0,2.6875,28.21
+Netherlands,NLD,9,44.0,2.75,28.69
+Netherlands,NLD,9,45.0,2.8125,29.17
+Netherlands,NLD,9,46.0,2.875,29.65
+Netherlands,NLD,9,47.0,2.9375,30.14
+Netherlands,NLD,9,48.0,3.0,30.61
+Netherlands,NLD,9,49.0,3.0625,31.1
+Netherlands,NLD,9,50.0,3.125,31.58
+Netherlands,NLD,9,51.0,3.1875,32.06
+Netherlands,NLD,9,52.0,3.25,32.54
+Netherlands,NLD,9,53.0,3.3125,33.03
+Netherlands,NLD,9,54.0,3.375,33.5
+Netherlands,NLD,9,55.0,3.4375,33.99
+Netherlands,NLD,9,56.0,3.5,34.46
+Netherlands,NLD,9,57.0,3.5625,34.94
+Netherlands,NLD,9,58.0,3.625,35.41
+Netherlands,NLD,9,59.0,3.6875,35.9
+Netherlands,NLD,9,60.0,3.75,36.38
+Netherlands,NLD,9,61.0,3.8125,36.86
+Netherlands,NLD,9,62.0,3.875,37.34
+Netherlands,NLD,9,63.0,3.9375,37.83
+Netherlands,NLD,9,64.0,4.0,38.3
+Netherlands,NLD,9,65.0,4.0625,38.79
+Netherlands,NLD,9,66.0,4.125,39.27
+Netherlands,NLD,9,67.0,4.1875,39.75
+Netherlands,NLD,9,68.0,4.25,40.23
+Netherlands,NLD,9,69.0,4.3125,40.72
+Netherlands,NLD,9,70.0,4.375,41.19
+Netherlands,NLD,9,70.4,4.4,41.38
+Switzerland,CHE,9,1.0,0.0625,8.03
+Switzerland,CHE,9,2.0,0.125,8.51
+Switzerland,CHE,9,3.0,0.1875,8.99
+Switzerland,CHE,9,4.0,0.25,9.48
+Switzerland,CHE,9,5.0,0.3125,9.95
+Switzerland,CHE,9,6.0,0.375,10.44
+Switzerland,CHE,9,7.0,0.4375,10.92
+Switzerland,CHE,9,8.0,0.5,11.4
+Switzerland,CHE,9,9.0,0.5625,11.87
+Switzerland,CHE,9,10.0,0.625,12.34
+Switzerland,CHE,9,11.0,0.6875,12.83
+Switzerland,CHE,9,12.0,0.75,13.31
+Switzerland,CHE,9,13.0,0.8125,13.79
+Switzerland,CHE,9,14.0,0.875,14.27
+Switzerland,CHE,9,15.0,0.9375,14.76
+Switzerland,CHE,9,16.0,1.0,15.23
+Switzerland,CHE,9,17.0,1.0625,15.72
+Switzerland,CHE,9,18.0,1.125,16.19
+Switzerland,CHE,9,19.0,1.1875,16.68
+Switzerland,CHE,9,20.0,1.25,17.16
+Switzerland,CHE,9,21.0,1.3125,17.64
+Switzerland,CHE,9,22.0,1.375,18.12
+Switzerland,CHE,9,23.0,1.4375,18.61
+Switzerland,CHE,9,24.0,1.5,19.08
+Switzerland,CHE,9,25.0,1.5625,19.56
+Switzerland,CHE,9,26.0,1.625,20.03
+Switzerland,CHE,9,27.0,1.6875,20.52
+Switzerland,CHE,9,28.0,1.75,21.0
+Switzerland,CHE,9,29.0,1.8125,21.48
+Switzerland,CHE,9,30.0,1.875,21.96
+Switzerland,CHE,9,31.0,1.9375,22.45
+Switzerland,CHE,9,32.0,2.0,22.92
+Switzerland,CHE,9,33.0,2.0625,23.41
+Switzerland,CHE,9,34.0,2.125,23.88
+Switzerland,CHE,9,35.0,2.1875,24.37
+Switzerland,CHE,9,36.0,2.25,24.85
+Switzerland,CHE,9,37.0,2.3125,25.33
+Switzerland,CHE,9,38.0,2.375,25.81
+Switzerland,CHE,9,39.0,2.4375,26.3
+Switzerland,CHE,9,40.0,2.5,26.76
+Switzerland,CHE,9,41.0,2.5625,27.25
+Switzerland,CHE,9,42.0,2.625,27.72
+Switzerland,CHE,9,43.0,2.6875,28.21
+Switzerland,CHE,9,44.0,2.75,28.69
+Switzerland,CHE,9,45.0,2.8125,29.17
+Switzerland,CHE,9,46.0,2.875,29.65
+Switzerland,CHE,9,47.0,2.9375,30.14
+Switzerland,CHE,9,48.0,3.0,30.61
+Switzerland,CHE,9,49.0,3.0625,31.1
+Switzerland,CHE,9,50.0,3.125,31.58
+Switzerland,CHE,9,51.0,3.1875,32.06
+Switzerland,CHE,9,52.0,3.25,32.54
+Switzerland,CHE,9,53.0,3.3125,33.03
+Switzerland,CHE,9,54.0,3.375,33.5
+Switzerland,CHE,9,55.0,3.4375,33.99
+Switzerland,CHE,9,56.0,3.5,34.46
+Switzerland,CHE,9,57.0,3.5625,34.94
+Switzerland,CHE,9,58.0,3.625,35.41
+Switzerland,CHE,9,59.0,3.6875,35.9
+Switzerland,CHE,9,60.0,3.75,36.38
+Switzerland,CHE,9,61.0,3.8125,36.86
+Switzerland,CHE,9,62.0,3.875,37.34
+Switzerland,CHE,9,63.0,3.9375,37.83
+Switzerland,CHE,9,64.0,4.0,38.3
+Switzerland,CHE,9,65.0,4.0625,38.79
+Switzerland,CHE,9,66.0,4.125,39.27
+Switzerland,CHE,9,67.0,4.1875,39.75
+Switzerland,CHE,9,68.0,4.25,40.23
+Switzerland,CHE,9,69.0,4.3125,40.72
+Switzerland,CHE,9,70.0,4.375,41.19
+Switzerland,CHE,9,70.4,4.4,41.38
+India,IND,10,1.0,0.0625,5.23
+India,IND,10,2.0,0.125,5.61
+India,IND,10,3.0,0.1875,6.01
+India,IND,10,4.0,0.25,6.39
+India,IND,10,5.0,0.3125,6.77
+India,IND,10,6.0,0.375,7.17
+India,IND,10,7.0,0.4375,7.55
+India,IND,10,8.0,0.5,7.93
+India,IND,10,9.0,0.5625,8.32
+India,IND,10,10.0,0.625,8.7
+India,IND,10,11.0,0.6875,9.09
+India,IND,10,12.0,0.75,9.48
+India,IND,10,13.0,0.8125,9.86
+India,IND,10,14.0,0.875,10.25
+India,IND,10,15.0,0.9375,10.64
+India,IND,10,16.0,1.0,11.02
+India,IND,10,17.0,1.0625,11.4
+India,IND,10,18.0,1.125,11.79
+India,IND,10,19.0,1.1875,12.18
+India,IND,10,20.0,1.25,12.56
+India,IND,10,21.0,1.3125,12.95
+India,IND,10,22.0,1.375,13.34
+India,IND,10,23.0,1.4375,13.72
+India,IND,10,24.0,1.5,14.11
+India,IND,10,25.0,1.5625,14.49
+India,IND,10,26.0,1.625,14.87
+India,IND,10,27.0,1.6875,15.27
+India,IND,10,28.0,1.75,15.65
+India,IND,10,29.0,1.8125,16.03
+India,IND,10,30.0,1.875,16.43
+India,IND,10,31.0,1.9375,16.81
+India,IND,10,32.0,2.0,17.19
+India,IND,10,33.0,2.0625,17.57
+India,IND,10,34.0,2.125,17.96
+India,IND,10,35.0,2.1875,18.35
+India,IND,10,36.0,2.25,18.73
+India,IND,10,37.0,2.3125,19.12
+India,IND,10,38.0,2.375,19.51
+India,IND,10,39.0,2.4375,19.89
+India,IND,10,40.0,2.5,20.28
+India,IND,10,41.0,2.5625,20.66
+India,IND,10,42.0,2.625,21.05
+India,IND,10,43.0,2.6875,21.44
+India,IND,10,44.0,2.75,21.82
+India,IND,10,45.0,2.8125,22.2
+India,IND,10,46.0,2.875,22.6
+India,IND,10,47.0,2.9375,22.98
+India,IND,10,48.0,3.0,23.36
+India,IND,10,49.0,3.0625,23.75
+India,IND,10,50.0,3.125,24.14
+India,IND,10,51.0,3.1875,24.52
+India,IND,10,52.0,3.25,24.91
+India,IND,10,53.0,3.3125,25.29
+India,IND,10,54.0,3.375,25.68
+India,IND,10,55.0,3.4375,26.07
+India,IND,10,56.0,3.5,26.45
+India,IND,10,57.0,3.5625,26.83
+India,IND,10,58.0,3.625,27.21
+India,IND,10,59.0,3.6875,27.61
+India,IND,10,60.0,3.75,27.99
+India,IND,10,61.0,3.8125,28.37
+India,IND,10,62.0,3.875,28.77
+India,IND,10,63.0,3.9375,29.15
+India,IND,10,64.0,4.0,29.53
+India,IND,10,65.0,4.0625,29.92
+India,IND,10,66.0,4.125,30.3
+India,IND,10,67.0,4.1875,30.69
+India,IND,10,68.0,4.25,31.08
+India,IND,10,69.0,4.3125,31.46
+India,IND,10,70.0,4.375,31.85
+India,IND,10,70.4,4.4,31.99
+Malaysia,MYS,10,1.0,0.0625,5.23
+Malaysia,MYS,10,2.0,0.125,5.61
+Malaysia,MYS,10,3.0,0.1875,6.01
+Malaysia,MYS,10,4.0,0.25,6.39
+Malaysia,MYS,10,5.0,0.3125,6.77
+Malaysia,MYS,10,6.0,0.375,7.17
+Malaysia,MYS,10,7.0,0.4375,7.55
+Malaysia,MYS,10,8.0,0.5,7.93
+Malaysia,MYS,10,9.0,0.5625,8.32
+Malaysia,MYS,10,10.0,0.625,8.7
+Malaysia,MYS,10,11.0,0.6875,9.09
+Malaysia,MYS,10,12.0,0.75,9.48
+Malaysia,MYS,10,13.0,0.8125,9.86
+Malaysia,MYS,10,14.0,0.875,10.25
+Malaysia,MYS,10,15.0,0.9375,10.64
+Malaysia,MYS,10,16.0,1.0,11.02
+Malaysia,MYS,10,17.0,1.0625,11.4
+Malaysia,MYS,10,18.0,1.125,11.79
+Malaysia,MYS,10,19.0,1.1875,12.18
+Malaysia,MYS,10,20.0,1.25,12.56
+Malaysia,MYS,10,21.0,1.3125,12.95
+Malaysia,MYS,10,22.0,1.375,13.34
+Malaysia,MYS,10,23.0,1.4375,13.72
+Malaysia,MYS,10,24.0,1.5,14.11
+Malaysia,MYS,10,25.0,1.5625,14.49
+Malaysia,MYS,10,26.0,1.625,14.87
+Malaysia,MYS,10,27.0,1.6875,15.27
+Malaysia,MYS,10,28.0,1.75,15.65
+Malaysia,MYS,10,29.0,1.8125,16.03
+Malaysia,MYS,10,30.0,1.875,16.43
+Malaysia,MYS,10,31.0,1.9375,16.81
+Malaysia,MYS,10,32.0,2.0,17.19
+Malaysia,MYS,10,33.0,2.0625,17.57
+Malaysia,MYS,10,34.0,2.125,17.96
+Malaysia,MYS,10,35.0,2.1875,18.35
+Malaysia,MYS,10,36.0,2.25,18.73
+Malaysia,MYS,10,37.0,2.3125,19.12
+Malaysia,MYS,10,38.0,2.375,19.51
+Malaysia,MYS,10,39.0,2.4375,19.89
+Malaysia,MYS,10,40.0,2.5,20.28
+Malaysia,MYS,10,41.0,2.5625,20.66
+Malaysia,MYS,10,42.0,2.625,21.05
+Malaysia,MYS,10,43.0,2.6875,21.44
+Malaysia,MYS,10,44.0,2.75,21.82
+Malaysia,MYS,10,45.0,2.8125,22.2
+Malaysia,MYS,10,46.0,2.875,22.6
+Malaysia,MYS,10,47.0,2.9375,22.98
+Malaysia,MYS,10,48.0,3.0,23.36
+Malaysia,MYS,10,49.0,3.0625,23.75
+Malaysia,MYS,10,50.0,3.125,24.14
+Malaysia,MYS,10,51.0,3.1875,24.52
+Malaysia,MYS,10,52.0,3.25,24.91
+Malaysia,MYS,10,53.0,3.3125,25.29
+Malaysia,MYS,10,54.0,3.375,25.68
+Malaysia,MYS,10,55.0,3.4375,26.07
+Malaysia,MYS,10,56.0,3.5,26.45
+Malaysia,MYS,10,57.0,3.5625,26.83
+Malaysia,MYS,10,58.0,3.625,27.21
+Malaysia,MYS,10,59.0,3.6875,27.61
+Malaysia,MYS,10,60.0,3.75,27.99
+Malaysia,MYS,10,61.0,3.8125,28.37
+Malaysia,MYS,10,62.0,3.875,28.77
+Malaysia,MYS,10,63.0,3.9375,29.15
+Malaysia,MYS,10,64.0,4.0,29.53
+Malaysia,MYS,10,65.0,4.0625,29.92
+Malaysia,MYS,10,66.0,4.125,30.3
+Malaysia,MYS,10,67.0,4.1875,30.69
+Malaysia,MYS,10,68.0,4.25,31.08
+Malaysia,MYS,10,69.0,4.3125,31.46
+Malaysia,MYS,10,70.0,4.375,31.85
+Malaysia,MYS,10,70.4,4.4,31.99
+Singapore,SGP,10,1.0,0.0625,5.23
+Singapore,SGP,10,2.0,0.125,5.61
+Singapore,SGP,10,3.0,0.1875,6.01
+Singapore,SGP,10,4.0,0.25,6.39
+Singapore,SGP,10,5.0,0.3125,6.77
+Singapore,SGP,10,6.0,0.375,7.17
+Singapore,SGP,10,7.0,0.4375,7.55
+Singapore,SGP,10,8.0,0.5,7.93
+Singapore,SGP,10,9.0,0.5625,8.32
+Singapore,SGP,10,10.0,0.625,8.7
+Singapore,SGP,10,11.0,0.6875,9.09
+Singapore,SGP,10,12.0,0.75,9.48
+Singapore,SGP,10,13.0,0.8125,9.86
+Singapore,SGP,10,14.0,0.875,10.25
+Singapore,SGP,10,15.0,0.9375,10.64
+Singapore,SGP,10,16.0,1.0,11.02
+Singapore,SGP,10,17.0,1.0625,11.4
+Singapore,SGP,10,18.0,1.125,11.79
+Singapore,SGP,10,19.0,1.1875,12.18
+Singapore,SGP,10,20.0,1.25,12.56
+Singapore,SGP,10,21.0,1.3125,12.95
+Singapore,SGP,10,22.0,1.375,13.34
+Singapore,SGP,10,23.0,1.4375,13.72
+Singapore,SGP,10,24.0,1.5,14.11
+Singapore,SGP,10,25.0,1.5625,14.49
+Singapore,SGP,10,26.0,1.625,14.87
+Singapore,SGP,10,27.0,1.6875,15.27
+Singapore,SGP,10,28.0,1.75,15.65
+Singapore,SGP,10,29.0,1.8125,16.03
+Singapore,SGP,10,30.0,1.875,16.43
+Singapore,SGP,10,31.0,1.9375,16.81
+Singapore,SGP,10,32.0,2.0,17.19
+Singapore,SGP,10,33.0,2.0625,17.57
+Singapore,SGP,10,34.0,2.125,17.96
+Singapore,SGP,10,35.0,2.1875,18.35
+Singapore,SGP,10,36.0,2.25,18.73
+Singapore,SGP,10,37.0,2.3125,19.12
+Singapore,SGP,10,38.0,2.375,19.51
+Singapore,SGP,10,39.0,2.4375,19.89
+Singapore,SGP,10,40.0,2.5,20.28
+Singapore,SGP,10,41.0,2.5625,20.66
+Singapore,SGP,10,42.0,2.625,21.05
+Singapore,SGP,10,43.0,2.6875,21.44
+Singapore,SGP,10,44.0,2.75,21.82
+Singapore,SGP,10,45.0,2.8125,22.2
+Singapore,SGP,10,46.0,2.875,22.6
+Singapore,SGP,10,47.0,2.9375,22.98
+Singapore,SGP,10,48.0,3.0,23.36
+Singapore,SGP,10,49.0,3.0625,23.75
+Singapore,SGP,10,50.0,3.125,24.14
+Singapore,SGP,10,51.0,3.1875,24.52
+Singapore,SGP,10,52.0,3.25,24.91
+Singapore,SGP,10,53.0,3.3125,25.29
+Singapore,SGP,10,54.0,3.375,25.68
+Singapore,SGP,10,55.0,3.4375,26.07
+Singapore,SGP,10,56.0,3.5,26.45
+Singapore,SGP,10,57.0,3.5625,26.83
+Singapore,SGP,10,58.0,3.625,27.21
+Singapore,SGP,10,59.0,3.6875,27.61
+Singapore,SGP,10,60.0,3.75,27.99
+Singapore,SGP,10,61.0,3.8125,28.37
+Singapore,SGP,10,62.0,3.875,28.77
+Singapore,SGP,10,63.0,3.9375,29.15
+Singapore,SGP,10,64.0,4.0,29.53
+Singapore,SGP,10,65.0,4.0625,29.92
+Singapore,SGP,10,66.0,4.125,30.3
+Singapore,SGP,10,67.0,4.1875,30.69
+Singapore,SGP,10,68.0,4.25,31.08
+Singapore,SGP,10,69.0,4.3125,31.46
+Singapore,SGP,10,70.0,4.375,31.85
+Singapore,SGP,10,70.4,4.4,31.99
+Thailand,THA,10,1.0,0.0625,5.23
+Thailand,THA,10,2.0,0.125,5.61
+Thailand,THA,10,3.0,0.1875,6.01
+Thailand,THA,10,4.0,0.25,6.39
+Thailand,THA,10,5.0,0.3125,6.77
+Thailand,THA,10,6.0,0.375,7.17
+Thailand,THA,10,7.0,0.4375,7.55
+Thailand,THA,10,8.0,0.5,7.93
+Thailand,THA,10,9.0,0.5625,8.32
+Thailand,THA,10,10.0,0.625,8.7
+Thailand,THA,10,11.0,0.6875,9.09
+Thailand,THA,10,12.0,0.75,9.48
+Thailand,THA,10,13.0,0.8125,9.86
+Thailand,THA,10,14.0,0.875,10.25
+Thailand,THA,10,15.0,0.9375,10.64
+Thailand,THA,10,16.0,1.0,11.02
+Thailand,THA,10,17.0,1.0625,11.4
+Thailand,THA,10,18.0,1.125,11.79
+Thailand,THA,10,19.0,1.1875,12.18
+Thailand,THA,10,20.0,1.25,12.56
+Thailand,THA,10,21.0,1.3125,12.95
+Thailand,THA,10,22.0,1.375,13.34
+Thailand,THA,10,23.0,1.4375,13.72
+Thailand,THA,10,24.0,1.5,14.11
+Thailand,THA,10,25.0,1.5625,14.49
+Thailand,THA,10,26.0,1.625,14.87
+Thailand,THA,10,27.0,1.6875,15.27
+Thailand,THA,10,28.0,1.75,15.65
+Thailand,THA,10,29.0,1.8125,16.03
+Thailand,THA,10,30.0,1.875,16.43
+Thailand,THA,10,31.0,1.9375,16.81
+Thailand,THA,10,32.0,2.0,17.19
+Thailand,THA,10,33.0,2.0625,17.57
+Thailand,THA,10,34.0,2.125,17.96
+Thailand,THA,10,35.0,2.1875,18.35
+Thailand,THA,10,36.0,2.25,18.73
+Thailand,THA,10,37.0,2.3125,19.12
+Thailand,THA,10,38.0,2.375,19.51
+Thailand,THA,10,39.0,2.4375,19.89
+Thailand,THA,10,40.0,2.5,20.28
+Thailand,THA,10,41.0,2.5625,20.66
+Thailand,THA,10,42.0,2.625,21.05
+Thailand,THA,10,43.0,2.6875,21.44
+Thailand,THA,10,44.0,2.75,21.82
+Thailand,THA,10,45.0,2.8125,22.2
+Thailand,THA,10,46.0,2.875,22.6
+Thailand,THA,10,47.0,2.9375,22.98
+Thailand,THA,10,48.0,3.0,23.36
+Thailand,THA,10,49.0,3.0625,23.75
+Thailand,THA,10,50.0,3.125,24.14
+Thailand,THA,10,51.0,3.1875,24.52
+Thailand,THA,10,52.0,3.25,24.91
+Thailand,THA,10,53.0,3.3125,25.29
+Thailand,THA,10,54.0,3.375,25.68
+Thailand,THA,10,55.0,3.4375,26.07
+Thailand,THA,10,56.0,3.5,26.45
+Thailand,THA,10,57.0,3.5625,26.83
+Thailand,THA,10,58.0,3.625,27.21
+Thailand,THA,10,59.0,3.6875,27.61
+Thailand,THA,10,60.0,3.75,27.99
+Thailand,THA,10,61.0,3.8125,28.37
+Thailand,THA,10,62.0,3.875,28.77
+Thailand,THA,10,63.0,3.9375,29.15
+Thailand,THA,10,64.0,4.0,29.53
+Thailand,THA,10,65.0,4.0625,29.92
+Thailand,THA,10,66.0,4.125,30.3
+Thailand,THA,10,67.0,4.1875,30.69
+Thailand,THA,10,68.0,4.25,31.08
+Thailand,THA,10,69.0,4.3125,31.46
+Thailand,THA,10,70.0,4.375,31.85
+Thailand,THA,10,70.4,4.4,31.99
+Australia,AUS,12,1.0,0.0625,7.04
+Australia,AUS,12,2.0,0.125,7.74
+Australia,AUS,12,3.0,0.1875,8.41
+Australia,AUS,12,4.0,0.25,9.09
+Australia,AUS,12,5.0,0.3125,9.78
+Australia,AUS,12,6.0,0.375,10.46
+Australia,AUS,12,7.0,0.4375,11.15
+Australia,AUS,12,8.0,0.5,11.83
+Australia,AUS,12,9.0,0.5625,12.5
+Australia,AUS,12,10.0,0.625,13.2
+Australia,AUS,12,11.0,0.6875,13.87
+Australia,AUS,12,12.0,0.75,14.57
+Australia,AUS,12,13.0,0.8125,15.25
+Australia,AUS,12,14.0,0.875,15.93
+Australia,AUS,12,15.0,0.9375,16.62
+Australia,AUS,12,16.0,1.0,17.3
+Australia,AUS,12,17.0,1.0625,17.98
+Australia,AUS,12,18.0,1.125,18.66
+Australia,AUS,12,19.0,1.1875,19.35
+Australia,AUS,12,20.0,1.25,20.03
+Australia,AUS,12,21.0,1.3125,20.72
+Australia,AUS,12,22.0,1.375,21.39
+Australia,AUS,12,23.0,1.4375,22.09
+Australia,AUS,12,24.0,1.5,22.77
+Australia,AUS,12,25.0,1.5625,23.44
+Australia,AUS,12,26.0,1.625,24.14
+Australia,AUS,12,27.0,1.6875,24.81
+Australia,AUS,12,28.0,1.75,25.51
+Australia,AUS,12,29.0,1.8125,26.18
+Australia,AUS,12,30.0,1.875,26.87
+Australia,AUS,12,31.0,1.9375,27.55
+Australia,AUS,12,32.0,2.0,28.23
+Australia,AUS,12,33.0,2.0625,28.91
+Australia,AUS,12,34.0,2.125,29.6
+Australia,AUS,12,35.0,2.1875,30.28
+Australia,AUS,12,36.0,2.25,30.96
+Australia,AUS,12,37.0,2.3125,31.66
+Australia,AUS,12,38.0,2.375,32.33
+Australia,AUS,12,39.0,2.4375,33.03
+Australia,AUS,12,40.0,2.5,33.7
+Australia,AUS,12,41.0,2.5625,34.38
+Australia,AUS,12,42.0,2.625,35.07
+Australia,AUS,12,43.0,2.6875,35.75
+Australia,AUS,12,44.0,2.75,36.44
+Australia,AUS,12,45.0,2.8125,37.12
+Australia,AUS,12,46.0,2.875,37.79
+Australia,AUS,12,47.0,2.9375,38.49
+Australia,AUS,12,48.0,3.0,39.17
+Australia,AUS,12,49.0,3.0625,39.85
+Australia,AUS,12,50.0,3.125,40.54
+Australia,AUS,12,51.0,3.1875,41.21
+Australia,AUS,12,52.0,3.25,41.9
+Australia,AUS,12,53.0,3.3125,42.58
+Australia,AUS,12,54.0,3.375,43.27
+Australia,AUS,12,55.0,3.4375,43.95
+Australia,AUS,12,56.0,3.5,44.64
+Australia,AUS,12,57.0,3.5625,45.31
+Australia,AUS,12,58.0,3.625,46.01
+Australia,AUS,12,59.0,3.6875,46.69
+Australia,AUS,12,60.0,3.75,47.36
+Australia,AUS,12,61.0,3.8125,48.06
+Australia,AUS,12,62.0,3.875,48.73
+Australia,AUS,12,63.0,3.9375,49.43
+Australia,AUS,12,64.0,4.0,50.1
+Australia,AUS,12,65.0,4.0625,50.78
+Australia,AUS,12,66.0,4.125,51.47
+Australia,AUS,12,67.0,4.1875,52.15
+Australia,AUS,12,68.0,4.25,52.83
+Australia,AUS,12,69.0,4.3125,53.52
+Australia,AUS,12,70.0,4.375,54.21
+Australia,AUS,12,70.4,4.4,54.47
+New Zealand,NZL,12,1.0,0.0625,7.04
+New Zealand,NZL,12,2.0,0.125,7.74
+New Zealand,NZL,12,3.0,0.1875,8.41
+New Zealand,NZL,12,4.0,0.25,9.09
+New Zealand,NZL,12,5.0,0.3125,9.78
+New Zealand,NZL,12,6.0,0.375,10.46
+New Zealand,NZL,12,7.0,0.4375,11.15
+New Zealand,NZL,12,8.0,0.5,11.83
+New Zealand,NZL,12,9.0,0.5625,12.5
+New Zealand,NZL,12,10.0,0.625,13.2
+New Zealand,NZL,12,11.0,0.6875,13.87
+New Zealand,NZL,12,12.0,0.75,14.57
+New Zealand,NZL,12,13.0,0.8125,15.25
+New Zealand,NZL,12,14.0,0.875,15.93
+New Zealand,NZL,12,15.0,0.9375,16.62
+New Zealand,NZL,12,16.0,1.0,17.3
+New Zealand,NZL,12,17.0,1.0625,17.98
+New Zealand,NZL,12,18.0,1.125,18.66
+New Zealand,NZL,12,19.0,1.1875,19.35
+New Zealand,NZL,12,20.0,1.25,20.03
+New Zealand,NZL,12,21.0,1.3125,20.72
+New Zealand,NZL,12,22.0,1.375,21.39
+New Zealand,NZL,12,23.0,1.4375,22.09
+New Zealand,NZL,12,24.0,1.5,22.77
+New Zealand,NZL,12,25.0,1.5625,23.44
+New Zealand,NZL,12,26.0,1.625,24.14
+New Zealand,NZL,12,27.0,1.6875,24.81
+New Zealand,NZL,12,28.0,1.75,25.51
+New Zealand,NZL,12,29.0,1.8125,26.18
+New Zealand,NZL,12,30.0,1.875,26.87
+New Zealand,NZL,12,31.0,1.9375,27.55
+New Zealand,NZL,12,32.0,2.0,28.23
+New Zealand,NZL,12,33.0,2.0625,28.91
+New Zealand,NZL,12,34.0,2.125,29.6
+New Zealand,NZL,12,35.0,2.1875,30.28
+New Zealand,NZL,12,36.0,2.25,30.96
+New Zealand,NZL,12,37.0,2.3125,31.66
+New Zealand,NZL,12,38.0,2.375,32.33
+New Zealand,NZL,12,39.0,2.4375,33.03
+New Zealand,NZL,12,40.0,2.5,33.7
+New Zealand,NZL,12,41.0,2.5625,34.38
+New Zealand,NZL,12,42.0,2.625,35.07
+New Zealand,NZL,12,43.0,2.6875,35.75
+New Zealand,NZL,12,44.0,2.75,36.44
+New Zealand,NZL,12,45.0,2.8125,37.12
+New Zealand,NZL,12,46.0,2.875,37.79
+New Zealand,NZL,12,47.0,2.9375,38.49
+New Zealand,NZL,12,48.0,3.0,39.17
+New Zealand,NZL,12,49.0,3.0625,39.85
+New Zealand,NZL,12,50.0,3.125,40.54
+New Zealand,NZL,12,51.0,3.1875,41.21
+New Zealand,NZL,12,52.0,3.25,41.9
+New Zealand,NZL,12,53.0,3.3125,42.58
+New Zealand,NZL,12,54.0,3.375,43.27
+New Zealand,NZL,12,55.0,3.4375,43.95
+New Zealand,NZL,12,56.0,3.5,44.64
+New Zealand,NZL,12,57.0,3.5625,45.31
+New Zealand,NZL,12,58.0,3.625,46.01
+New Zealand,NZL,12,59.0,3.6875,46.69
+New Zealand,NZL,12,60.0,3.75,47.36
+New Zealand,NZL,12,61.0,3.8125,48.06
+New Zealand,NZL,12,62.0,3.875,48.73
+New Zealand,NZL,12,63.0,3.9375,49.43
+New Zealand,NZL,12,64.0,4.0,50.1
+New Zealand,NZL,12,65.0,4.0625,50.78
+New Zealand,NZL,12,66.0,4.125,51.47
+New Zealand,NZL,12,67.0,4.1875,52.15
+New Zealand,NZL,12,68.0,4.25,52.83
+New Zealand,NZL,12,69.0,4.3125,53.52
+New Zealand,NZL,12,70.0,4.375,54.21
+New Zealand,NZL,12,70.4,4.4,54.47
+Brazil,BRA,13,1.0,0.0625,9.14
+Brazil,BRA,13,2.0,0.125,9.41
+Brazil,BRA,13,3.0,0.1875,9.67
+Brazil,BRA,13,4.0,0.25,9.94
+Brazil,BRA,13,5.0,0.3125,10.21
+Brazil,BRA,13,6.0,0.375,10.49
+Brazil,BRA,13,7.0,0.4375,10.75
+Brazil,BRA,13,8.0,0.5,11.02
+Brazil,BRA,13,9.0,0.5625,11.29
+Brazil,BRA,13,10.0,0.625,11.55
+Brazil,BRA,13,11.0,0.6875,11.82
+Brazil,BRA,13,12.0,0.75,12.09
+Brazil,BRA,13,13.0,0.8125,12.37
+Brazil,BRA,13,14.0,0.875,12.63
+Brazil,BRA,13,15.0,0.9375,12.9
+Brazil,BRA,13,16.0,1.0,13.17
+Brazil,BRA,13,17.0,1.0625,13.43
+Brazil,BRA,13,18.0,1.125,13.7
+Brazil,BRA,13,19.0,1.1875,13.98
+Brazil,BRA,13,20.0,1.25,14.24
+Brazil,BRA,13,21.0,1.3125,14.51
+Brazil,BRA,13,22.0,1.375,14.78
+Brazil,BRA,13,23.0,1.4375,15.05
+Brazil,BRA,13,24.0,1.5,15.31
+Brazil,BRA,13,25.0,1.5625,15.58
+Brazil,BRA,13,26.0,1.625,15.86
+Brazil,BRA,13,27.0,1.6875,16.12
+Brazil,BRA,13,28.0,1.75,16.39
+Brazil,BRA,13,29.0,1.8125,16.66
+Brazil,BRA,13,30.0,1.875,16.92
+Brazil,BRA,13,31.0,1.9375,17.19
+Brazil,BRA,13,32.0,2.0,17.46
+Brazil,BRA,13,33.0,2.0625,17.74
+Brazil,BRA,13,34.0,2.125,18.0
+Brazil,BRA,13,35.0,2.1875,18.27
+Brazil,BRA,13,36.0,2.25,18.54
+Brazil,BRA,13,37.0,2.3125,18.8
+Brazil,BRA,13,38.0,2.375,19.07
+Brazil,BRA,13,39.0,2.4375,19.34
+Brazil,BRA,13,40.0,2.5,19.62
+Brazil,BRA,13,41.0,2.5625,19.88
+Brazil,BRA,13,42.0,2.625,20.15
+Brazil,BRA,13,43.0,2.6875,20.42
+Brazil,BRA,13,44.0,2.75,20.68
+Brazil,BRA,13,45.0,2.8125,20.95
+Brazil,BRA,13,46.0,2.875,21.23
+Brazil,BRA,13,47.0,2.9375,21.49
+Brazil,BRA,13,48.0,3.0,21.76
+Brazil,BRA,13,49.0,3.0625,22.03
+Brazil,BRA,13,50.0,3.125,22.3
+Brazil,BRA,13,51.0,3.1875,22.56
+Brazil,BRA,13,52.0,3.25,22.83
+Brazil,BRA,13,53.0,3.3125,23.11
+Brazil,BRA,13,54.0,3.375,23.37
+Brazil,BRA,13,55.0,3.4375,23.64
+Brazil,BRA,13,56.0,3.5,23.91
+Brazil,BRA,13,57.0,3.5625,24.17
+Brazil,BRA,13,58.0,3.625,24.44
+Brazil,BRA,13,59.0,3.6875,24.71
+Brazil,BRA,13,60.0,3.75,24.99
+Brazil,BRA,13,61.0,3.8125,25.25
+Brazil,BRA,13,62.0,3.875,25.52
+Brazil,BRA,13,63.0,3.9375,25.79
+Brazil,BRA,13,64.0,4.0,26.05
+Brazil,BRA,13,65.0,4.0625,26.32
+Brazil,BRA,13,66.0,4.125,26.59
+Brazil,BRA,13,67.0,4.1875,26.87
+Brazil,BRA,13,68.0,4.25,27.13
+Brazil,BRA,13,69.0,4.3125,27.4
+Brazil,BRA,13,70.0,4.375,27.67
+Brazil,BRA,13,70.4,4.4,27.77
+France,FRA,15,1.0,0.0625,7.63
+France,FRA,15,2.0,0.125,7.9
+France,FRA,15,3.0,0.1875,8.19
+France,FRA,15,4.0,0.25,8.46
+France,FRA,15,5.0,0.3125,8.73
+France,FRA,15,6.0,0.375,9.01
+France,FRA,15,7.0,0.4375,9.29
+France,FRA,15,8.0,0.5,9.56
+France,FRA,15,9.0,0.5625,9.83
+France,FRA,15,10.0,0.625,10.1
+France,FRA,15,11.0,0.6875,10.38
+France,FRA,15,12.0,0.75,10.66
+France,FRA,15,13.0,0.8125,10.93
+France,FRA,15,14.0,0.875,11.21
+France,FRA,15,15.0,0.9375,11.48
+France,FRA,15,16.0,1.0,11.75
+France,FRA,15,17.0,1.0625,12.03
+France,FRA,15,18.0,1.125,12.3
+France,FRA,15,19.0,1.1875,12.59
+France,FRA,15,20.0,1.25,12.85
+France,FRA,15,21.0,1.3125,13.13
+France,FRA,15,22.0,1.375,13.41
+France,FRA,15,23.0,1.4375,13.68
+France,FRA,15,24.0,1.5,13.95
+France,FRA,15,25.0,1.5625,14.22
+France,FRA,15,26.0,1.625,14.5
+France,FRA,15,27.0,1.6875,14.78
+France,FRA,15,28.0,1.75,15.06
+France,FRA,15,29.0,1.8125,15.32
+France,FRA,15,30.0,1.875,15.6
+France,FRA,15,31.0,1.9375,15.88
+France,FRA,15,32.0,2.0,16.15
+France,FRA,15,33.0,2.0625,16.43
+France,FRA,15,34.0,2.125,16.69
+France,FRA,15,35.0,2.1875,16.97
+France,FRA,15,36.0,2.25,17.25
+France,FRA,15,37.0,2.3125,17.52
+France,FRA,15,38.0,2.375,17.81
+France,FRA,15,39.0,2.4375,18.07
+France,FRA,15,40.0,2.5,18.35
+France,FRA,15,41.0,2.5625,18.62
+France,FRA,15,42.0,2.625,18.88
+France,FRA,15,43.0,2.6875,19.17
+France,FRA,15,44.0,2.75,19.44
+France,FRA,15,45.0,2.8125,19.72
+France,FRA,15,46.0,2.875,20.0
+France,FRA,15,47.0,2.9375,20.28
+France,FRA,15,48.0,3.0,20.54
+France,FRA,15,49.0,3.0625,20.81
+France,FRA,15,50.0,3.125,21.09
+France,FRA,15,51.0,3.1875,21.37
+France,FRA,15,52.0,3.25,21.65
+France,FRA,15,53.0,3.3125,21.91
+France,FRA,15,54.0,3.375,22.2
+France,FRA,15,55.0,3.4375,22.47
+France,FRA,15,56.0,3.5,22.74
+France,FRA,15,57.0,3.5625,23.01
+France,FRA,15,58.0,3.625,23.28
+France,FRA,15,59.0,3.6875,23.57
+France,FRA,15,60.0,3.75,23.84
+France,FRA,15,61.0,3.8125,24.1
+France,FRA,15,62.0,3.875,24.39
+France,FRA,15,63.0,3.9375,24.66
+France,FRA,15,64.0,4.0,24.94
+France,FRA,15,65.0,4.0625,25.21
+France,FRA,15,66.0,4.125,25.49
+France,FRA,15,67.0,4.1875,25.76
+France,FRA,15,68.0,4.25,26.03
+France,FRA,15,69.0,4.3125,26.31
+France,FRA,15,70.0,4.375,26.59
+France,FRA,15,70.4,4.4,26.69
+Germany,DEU,16,1.0,0.0625,7.3
+Germany,DEU,16,2.0,0.125,7.62
+Germany,DEU,16,3.0,0.1875,7.96
+Germany,DEU,16,4.0,0.25,8.27
+Germany,DEU,16,5.0,0.3125,8.6
+Germany,DEU,16,6.0,0.375,8.92
+Germany,DEU,16,7.0,0.4375,9.23
+Germany,DEU,16,8.0,0.5,9.57
+Germany,DEU,16,9.0,0.5625,9.89
+Germany,DEU,16,10.0,0.625,10.21
+Germany,DEU,16,11.0,0.6875,10.53
+Germany,DEU,16,12.0,0.75,10.86
+Germany,DEU,16,13.0,0.8125,11.17
+Germany,DEU,16,14.0,0.875,11.51
+Germany,DEU,16,15.0,0.9375,11.83
+Germany,DEU,16,16.0,1.0,12.15
+Germany,DEU,16,17.0,1.0625,12.47
+Germany,DEU,16,18.0,1.125,12.79
+Germany,DEU,16,19.0,1.1875,13.13
+Germany,DEU,16,20.0,1.25,13.44
+Germany,DEU,16,21.0,1.3125,13.77
+Germany,DEU,16,22.0,1.375,14.09
+Germany,DEU,16,23.0,1.4375,14.41
+Germany,DEU,16,24.0,1.5,14.74
+Germany,DEU,16,25.0,1.5625,15.07
+Germany,DEU,16,26.0,1.625,15.38
+Germany,DEU,16,27.0,1.6875,15.71
+Germany,DEU,16,28.0,1.75,16.03
+Germany,DEU,16,29.0,1.8125,16.34
+Germany,DEU,16,30.0,1.875,16.68
+Germany,DEU,16,31.0,1.9375,17.01
+Germany,DEU,16,32.0,2.0,17.32
+Germany,DEU,16,33.0,2.0625,17.64
+Germany,DEU,16,34.0,2.125,17.97
+Germany,DEU,16,35.0,2.1875,18.29
+Germany,DEU,16,36.0,2.25,18.62
+Germany,DEU,16,37.0,2.3125,18.94
+Germany,DEU,16,38.0,2.375,19.26
+Germany,DEU,16,39.0,2.4375,19.58
+Germany,DEU,16,40.0,2.5,19.91
+Germany,DEU,16,41.0,2.5625,20.23
+Germany,DEU,16,42.0,2.625,20.56
+Germany,DEU,16,43.0,2.6875,20.88
+Germany,DEU,16,44.0,2.75,21.19
+Germany,DEU,16,45.0,2.8125,21.52
+Germany,DEU,16,46.0,2.875,21.85
+Germany,DEU,16,47.0,2.9375,22.17
+Germany,DEU,16,48.0,3.0,22.49
+Germany,DEU,16,49.0,3.0625,22.82
+Germany,DEU,16,50.0,3.125,23.13
+Germany,DEU,16,51.0,3.1875,23.47
+Germany,DEU,16,52.0,3.25,23.79
+Germany,DEU,16,53.0,3.3125,24.1
+Germany,DEU,16,54.0,3.375,24.43
+Germany,DEU,16,55.0,3.4375,24.75
+Germany,DEU,16,56.0,3.5,25.09
+Germany,DEU,16,57.0,3.5625,25.4
+Germany,DEU,16,58.0,3.625,25.73
+Germany,DEU,16,59.0,3.6875,26.05
+Germany,DEU,16,60.0,3.75,26.37
+Germany,DEU,16,61.0,3.8125,26.69
+Germany,DEU,16,62.0,3.875,27.03
+Germany,DEU,16,63.0,3.9375,27.34
+Germany,DEU,16,64.0,4.0,27.67
+Germany,DEU,16,65.0,4.0625,27.99
+Germany,DEU,16,66.0,4.125,28.3
+Germany,DEU,16,67.0,4.1875,28.64
+Germany,DEU,16,68.0,4.25,28.97
+Germany,DEU,16,69.0,4.3125,29.28
+Germany,DEU,16,70.0,4.375,29.6
+Germany,DEU,16,70.4,4.4,29.74
+Japan,JPN,17,1.0,0.0625,4.56
+Japan,JPN,17,2.0,0.125,5.12
+Japan,JPN,17,3.0,0.1875,5.67
+Japan,JPN,17,4.0,0.25,6.23
+Japan,JPN,17,5.0,0.3125,6.79
+Japan,JPN,17,6.0,0.375,7.34
+Japan,JPN,17,7.0,0.4375,7.89
+Japan,JPN,17,8.0,0.5,8.44
+Japan,JPN,17,9.0,0.5625,8.99
+Japan,JPN,17,10.0,0.625,9.55
+Japan,JPN,17,11.0,0.6875,10.1
+Japan,JPN,17,12.0,0.75,10.66
+Japan,JPN,17,13.0,0.8125,11.22
+Japan,JPN,17,14.0,0.875,11.76
+Japan,JPN,17,15.0,0.9375,12.32
+Japan,JPN,17,16.0,1.0,12.88
+Japan,JPN,17,17.0,1.0625,13.43
+Japan,JPN,17,18.0,1.125,13.99
+Japan,JPN,17,19.0,1.1875,14.55
+Japan,JPN,17,20.0,1.25,15.1
+Japan,JPN,17,21.0,1.3125,15.66
+Japan,JPN,17,22.0,1.375,16.22
+Japan,JPN,17,23.0,1.4375,16.76
+Japan,JPN,17,24.0,1.5,17.31
+Japan,JPN,17,25.0,1.5625,17.86
+Japan,JPN,17,26.0,1.625,18.42
+Japan,JPN,17,27.0,1.6875,18.98
+Japan,JPN,17,28.0,1.75,19.53
+Japan,JPN,17,29.0,1.8125,20.09
+Japan,JPN,17,30.0,1.875,20.65
+Japan,JPN,17,31.0,1.9375,21.19
+Japan,JPN,17,32.0,2.0,21.75
+Japan,JPN,17,33.0,2.0625,22.31
+Japan,JPN,17,34.0,2.125,22.86
+Japan,JPN,17,35.0,2.1875,23.42
+Japan,JPN,17,36.0,2.25,23.98
+Japan,JPN,17,37.0,2.3125,24.53
+Japan,JPN,17,38.0,2.375,25.09
+Japan,JPN,17,39.0,2.4375,25.64
+Japan,JPN,17,40.0,2.5,26.19
+Japan,JPN,17,41.0,2.5625,26.74
+Japan,JPN,17,42.0,2.625,27.29
+Japan,JPN,17,43.0,2.6875,27.85
+Japan,JPN,17,44.0,2.75,28.41
+Japan,JPN,17,45.0,2.8125,28.97
+Japan,JPN,17,46.0,2.875,29.52
+Japan,JPN,17,47.0,2.9375,30.07
+Japan,JPN,17,48.0,3.0,30.62
+Japan,JPN,17,49.0,3.0625,31.18
+Japan,JPN,17,50.0,3.125,31.74
+Japan,JPN,17,51.0,3.1875,32.29
+Japan,JPN,17,52.0,3.25,32.85
+Japan,JPN,17,53.0,3.3125,33.41
+Japan,JPN,17,54.0,3.375,33.96
+Japan,JPN,17,55.0,3.4375,34.51
+Japan,JPN,17,56.0,3.5,35.06
+Japan,JPN,17,57.0,3.5625,35.61
+Japan,JPN,17,58.0,3.625,36.17
+Japan,JPN,17,59.0,3.6875,36.73
+Japan,JPN,17,60.0,3.75,37.28
+Japan,JPN,17,61.0,3.8125,37.84
+Japan,JPN,17,62.0,3.875,38.4
+Japan,JPN,17,63.0,3.9375,38.94
+Japan,JPN,17,64.0,4.0,39.5
+Japan,JPN,17,65.0,4.0625,40.05
+Japan,JPN,17,66.0,4.125,40.61
+Japan,JPN,17,67.0,4.1875,41.17
+Japan,JPN,17,68.0,4.25,41.73
+Japan,JPN,17,69.0,4.3125,42.28
+Japan,JPN,17,70.0,4.375,42.84
+Japan,JPN,17,70.4,4.4,43.06
+Hong Kong,HKG,18,1.0,0.0625,5.46
+Hong Kong,HKG,18,2.0,0.125,5.81
+Hong Kong,HKG,18,3.0,0.1875,6.14
+Hong Kong,HKG,18,4.0,0.25,6.47
+Hong Kong,HKG,18,5.0,0.3125,6.82
+Hong Kong,HKG,18,6.0,0.375,7.16
+Hong Kong,HKG,18,7.0,0.4375,7.49
+Hong Kong,HKG,18,8.0,0.5,7.83
+Hong Kong,HKG,18,9.0,0.5625,8.17
+Hong Kong,HKG,18,10.0,0.625,8.51
+Hong Kong,HKG,18,11.0,0.6875,8.84
+Hong Kong,HKG,18,12.0,0.75,9.19
+Hong Kong,HKG,18,13.0,0.8125,9.52
+Hong Kong,HKG,18,14.0,0.875,9.86
+Hong Kong,HKG,18,15.0,0.9375,10.2
+Hong Kong,HKG,18,16.0,1.0,10.53
+Hong Kong,HKG,18,17.0,1.0625,10.87
+Hong Kong,HKG,18,18.0,1.125,11.22
+Hong Kong,HKG,18,19.0,1.1875,11.54
+Hong Kong,HKG,18,20.0,1.25,11.88
+Hong Kong,HKG,18,21.0,1.3125,12.23
+Hong Kong,HKG,18,22.0,1.375,12.56
+Hong Kong,HKG,18,23.0,1.4375,12.9
+Hong Kong,HKG,18,24.0,1.5,13.24
+Hong Kong,HKG,18,25.0,1.5625,13.57
+Hong Kong,HKG,18,26.0,1.625,13.92
+Hong Kong,HKG,18,27.0,1.6875,14.24
+Hong Kong,HKG,18,28.0,1.75,14.59
+Hong Kong,HKG,18,29.0,1.8125,14.93
+Hong Kong,HKG,18,30.0,1.875,15.27
+Hong Kong,HKG,18,31.0,1.9375,15.6
+Hong Kong,HKG,18,32.0,2.0,15.94
+Hong Kong,HKG,18,33.0,2.0625,16.27
+Hong Kong,HKG,18,34.0,2.125,16.62
+Hong Kong,HKG,18,35.0,2.1875,16.95
+Hong Kong,HKG,18,36.0,2.25,17.28
+Hong Kong,HKG,18,37.0,2.3125,17.63
+Hong Kong,HKG,18,38.0,2.375,17.97
+Hong Kong,HKG,18,39.0,2.4375,18.3
+Hong Kong,HKG,18,40.0,2.5,18.64
+Hong Kong,HKG,18,41.0,2.5625,18.98
+Hong Kong,HKG,18,42.0,2.625,19.33
+Hong Kong,HKG,18,43.0,2.6875,19.65
+Hong Kong,HKG,18,44.0,2.75,20.0
+Hong Kong,HKG,18,45.0,2.8125,20.33
+Hong Kong,HKG,18,46.0,2.875,20.67
+Hong Kong,HKG,18,47.0,2.9375,21.01
+Hong Kong,HKG,18,48.0,3.0,21.34
+Hong Kong,HKG,18,49.0,3.0625,21.68
+Hong Kong,HKG,18,50.0,3.125,22.03
+Hong Kong,HKG,18,51.0,3.1875,22.35
+Hong Kong,HKG,18,52.0,3.25,22.69
+Hong Kong,HKG,18,53.0,3.3125,23.04
+Hong Kong,HKG,18,54.0,3.375,23.37
+Hong Kong,HKG,18,55.0,3.4375,23.71
+Hong Kong,HKG,18,56.0,3.5,24.05
+Hong Kong,HKG,18,57.0,3.5625,24.38
+Hong Kong,HKG,18,58.0,3.625,24.73
+Hong Kong,HKG,18,59.0,3.6875,25.06
+Hong Kong,HKG,18,60.0,3.75,25.4
+Hong Kong,HKG,18,61.0,3.8125,25.74
+Hong Kong,HKG,18,62.0,3.875,26.08
+Hong Kong,HKG,18,63.0,3.9375,26.41
+Hong Kong,HKG,18,64.0,4.0,26.75
+Hong Kong,HKG,18,65.0,4.0625,27.09
+Hong Kong,HKG,18,66.0,4.125,27.43
+Hong Kong,HKG,18,67.0,4.1875,27.76
+Hong Kong,HKG,18,68.0,4.25,28.1
+Hong Kong,HKG,18,69.0,4.3125,28.44
+Hong Kong,HKG,18,70.0,4.375,28.78
+Hong Kong,HKG,18,70.4,4.4,28.91
+"Korea, Republic of (South Korea)",KOR,18,1.0,0.0625,5.46
+"Korea, Republic of (South Korea)",KOR,18,2.0,0.125,5.81
+"Korea, Republic of (South Korea)",KOR,18,3.0,0.1875,6.14
+"Korea, Republic of (South Korea)",KOR,18,4.0,0.25,6.47
+"Korea, Republic of (South Korea)",KOR,18,5.0,0.3125,6.82
+"Korea, Republic of (South Korea)",KOR,18,6.0,0.375,7.16
+"Korea, Republic of (South Korea)",KOR,18,7.0,0.4375,7.49
+"Korea, Republic of (South Korea)",KOR,18,8.0,0.5,7.83
+"Korea, Republic of (South Korea)",KOR,18,9.0,0.5625,8.17
+"Korea, Republic of (South Korea)",KOR,18,10.0,0.625,8.51
+"Korea, Republic of (South Korea)",KOR,18,11.0,0.6875,8.84
+"Korea, Republic of (South Korea)",KOR,18,12.0,0.75,9.19
+"Korea, Republic of (South Korea)",KOR,18,13.0,0.8125,9.52
+"Korea, Republic of (South Korea)",KOR,18,14.0,0.875,9.86
+"Korea, Republic of (South Korea)",KOR,18,15.0,0.9375,10.2
+"Korea, Republic of (South Korea)",KOR,18,16.0,1.0,10.53
+"Korea, Republic of (South Korea)",KOR,18,17.0,1.0625,10.87
+"Korea, Republic of (South Korea)",KOR,18,18.0,1.125,11.22
+"Korea, Republic of (South Korea)",KOR,18,19.0,1.1875,11.54
+"Korea, Republic of (South Korea)",KOR,18,20.0,1.25,11.88
+"Korea, Republic of (South Korea)",KOR,18,21.0,1.3125,12.23
+"Korea, Republic of (South Korea)",KOR,18,22.0,1.375,12.56
+"Korea, Republic of (South Korea)",KOR,18,23.0,1.4375,12.9
+"Korea, Republic of (South Korea)",KOR,18,24.0,1.5,13.24
+"Korea, Republic of (South Korea)",KOR,18,25.0,1.5625,13.57
+"Korea, Republic of (South Korea)",KOR,18,26.0,1.625,13.92
+"Korea, Republic of (South Korea)",KOR,18,27.0,1.6875,14.24
+"Korea, Republic of (South Korea)",KOR,18,28.0,1.75,14.59
+"Korea, Republic of (South Korea)",KOR,18,29.0,1.8125,14.93
+"Korea, Republic of (South Korea)",KOR,18,30.0,1.875,15.27
+"Korea, Republic of (South Korea)",KOR,18,31.0,1.9375,15.6
+"Korea, Republic of (South Korea)",KOR,18,32.0,2.0,15.94
+"Korea, Republic of (South Korea)",KOR,18,33.0,2.0625,16.27
+"Korea, Republic of (South Korea)",KOR,18,34.0,2.125,16.62
+"Korea, Republic of (South Korea)",KOR,18,35.0,2.1875,16.95
+"Korea, Republic of (South Korea)",KOR,18,36.0,2.25,17.28
+"Korea, Republic of (South Korea)",KOR,18,37.0,2.3125,17.63
+"Korea, Republic of (South Korea)",KOR,18,38.0,2.375,17.97
+"Korea, Republic of (South Korea)",KOR,18,39.0,2.4375,18.3
+"Korea, Republic of (South Korea)",KOR,18,40.0,2.5,18.64
+"Korea, Republic of (South Korea)",KOR,18,41.0,2.5625,18.98
+"Korea, Republic of (South Korea)",KOR,18,42.0,2.625,19.33
+"Korea, Republic of (South Korea)",KOR,18,43.0,2.6875,19.65
+"Korea, Republic of (South Korea)",KOR,18,44.0,2.75,20.0
+"Korea, Republic of (South Korea)",KOR,18,45.0,2.8125,20.33
+"Korea, Republic of (South Korea)",KOR,18,46.0,2.875,20.67
+"Korea, Republic of (South Korea)",KOR,18,47.0,2.9375,21.01
+"Korea, Republic of (South Korea)",KOR,18,48.0,3.0,21.34
+"Korea, Republic of (South Korea)",KOR,18,49.0,3.0625,21.68
+"Korea, Republic of (South Korea)",KOR,18,50.0,3.125,22.03
+"Korea, Republic of (South Korea)",KOR,18,51.0,3.1875,22.35
+"Korea, Republic of (South Korea)",KOR,18,52.0,3.25,22.69
+"Korea, Republic of (South Korea)",KOR,18,53.0,3.3125,23.04
+"Korea, Republic of (South Korea)",KOR,18,54.0,3.375,23.37
+"Korea, Republic of (South Korea)",KOR,18,55.0,3.4375,23.71
+"Korea, Republic of (South Korea)",KOR,18,56.0,3.5,24.05
+"Korea, Republic of (South Korea)",KOR,18,57.0,3.5625,24.38
+"Korea, Republic of (South Korea)",KOR,18,58.0,3.625,24.73
+"Korea, Republic of (South Korea)",KOR,18,59.0,3.6875,25.06
+"Korea, Republic of (South Korea)",KOR,18,60.0,3.75,25.4
+"Korea, Republic of (South Korea)",KOR,18,61.0,3.8125,25.74
+"Korea, Republic of (South Korea)",KOR,18,62.0,3.875,26.08
+"Korea, Republic of (South Korea)",KOR,18,63.0,3.9375,26.41
+"Korea, Republic of (South Korea)",KOR,18,64.0,4.0,26.75
+"Korea, Republic of (South Korea)",KOR,18,65.0,4.0625,27.09
+"Korea, Republic of (South Korea)",KOR,18,66.0,4.125,27.43
+"Korea, Republic of (South Korea)",KOR,18,67.0,4.1875,27.76
+"Korea, Republic of (South Korea)",KOR,18,68.0,4.25,28.1
+"Korea, Republic of (South Korea)",KOR,18,69.0,4.3125,28.44
+"Korea, Republic of (South Korea)",KOR,18,70.0,4.375,28.78
+"Korea, Republic of (South Korea)",KOR,18,70.4,4.4,28.91
+United Kingdom of Great Britain and Northern Ireland,GBR,20,1.0,0.0625,7.81
+United Kingdom of Great Britain and Northern Ireland,GBR,20,2.0,0.125,8.14
+United Kingdom of Great Britain and Northern Ireland,GBR,20,3.0,0.1875,8.48
+United Kingdom of Great Britain and Northern Ireland,GBR,20,4.0,0.25,8.82
+United Kingdom of Great Britain and Northern Ireland,GBR,20,5.0,0.3125,9.15
+United Kingdom of Great Britain and Northern Ireland,GBR,20,6.0,0.375,9.49
+United Kingdom of Great Britain and Northern Ireland,GBR,20,7.0,0.4375,9.81
+United Kingdom of Great Britain and Northern Ireland,GBR,20,8.0,0.5,10.15
+United Kingdom of Great Britain and Northern Ireland,GBR,20,9.0,0.5625,10.5
+United Kingdom of Great Britain and Northern Ireland,GBR,20,10.0,0.625,10.83
+United Kingdom of Great Britain and Northern Ireland,GBR,20,11.0,0.6875,11.16
+United Kingdom of Great Britain and Northern Ireland,GBR,20,12.0,0.75,11.5
+United Kingdom of Great Britain and Northern Ireland,GBR,20,13.0,0.8125,11.83
+United Kingdom of Great Britain and Northern Ireland,GBR,20,14.0,0.875,12.18
+United Kingdom of Great Britain and Northern Ireland,GBR,20,15.0,0.9375,12.5
+United Kingdom of Great Britain and Northern Ireland,GBR,20,16.0,1.0,12.84
+United Kingdom of Great Britain and Northern Ireland,GBR,20,17.0,1.0625,13.18
+United Kingdom of Great Britain and Northern Ireland,GBR,20,18.0,1.125,13.51
+United Kingdom of Great Britain and Northern Ireland,GBR,20,19.0,1.1875,13.85
+United Kingdom of Great Britain and Northern Ireland,GBR,20,20.0,1.25,14.19
+United Kingdom of Great Britain and Northern Ireland,GBR,20,21.0,1.3125,14.52
+United Kingdom of Great Britain and Northern Ireland,GBR,20,22.0,1.375,14.85
+United Kingdom of Great Britain and Northern Ireland,GBR,20,23.0,1.4375,15.18
+United Kingdom of Great Britain and Northern Ireland,GBR,20,24.0,1.5,15.53
+United Kingdom of Great Britain and Northern Ireland,GBR,20,25.0,1.5625,15.87
+United Kingdom of Great Britain and Northern Ireland,GBR,20,26.0,1.625,16.19
+United Kingdom of Great Britain and Northern Ireland,GBR,20,27.0,1.6875,16.53
+United Kingdom of Great Britain and Northern Ireland,GBR,20,28.0,1.75,16.87
+United Kingdom of Great Britain and Northern Ireland,GBR,20,29.0,1.8125,17.2
+United Kingdom of Great Britain and Northern Ireland,GBR,20,30.0,1.875,17.54
+United Kingdom of Great Britain and Northern Ireland,GBR,20,31.0,1.9375,17.88
+United Kingdom of Great Britain and Northern Ireland,GBR,20,32.0,2.0,18.21
+United Kingdom of Great Britain and Northern Ireland,GBR,20,33.0,2.0625,18.55
+United Kingdom of Great Britain and Northern Ireland,GBR,20,34.0,2.125,18.87
+United Kingdom of Great Britain and Northern Ireland,GBR,20,35.0,2.1875,19.22
+United Kingdom of Great Britain and Northern Ireland,GBR,20,36.0,2.25,19.56
+United Kingdom of Great Britain and Northern Ireland,GBR,20,37.0,2.3125,19.89
+United Kingdom of Great Britain and Northern Ireland,GBR,20,38.0,2.375,20.22
+United Kingdom of Great Britain and Northern Ireland,GBR,20,39.0,2.4375,20.56
+United Kingdom of Great Britain and Northern Ireland,GBR,20,40.0,2.5,20.89
+United Kingdom of Great Britain and Northern Ireland,GBR,20,41.0,2.5625,21.24
+United Kingdom of Great Britain and Northern Ireland,GBR,20,42.0,2.625,21.56
+United Kingdom of Great Britain and Northern Ireland,GBR,20,43.0,2.6875,21.9
+United Kingdom of Great Britain and Northern Ireland,GBR,20,44.0,2.75,22.24
+United Kingdom of Great Britain and Northern Ireland,GBR,20,45.0,2.8125,22.56
+United Kingdom of Great Britain and Northern Ireland,GBR,20,46.0,2.875,22.91
+United Kingdom of Great Britain and Northern Ireland,GBR,20,47.0,2.9375,23.25
+United Kingdom of Great Britain and Northern Ireland,GBR,20,48.0,3.0,23.58
+United Kingdom of Great Britain and Northern Ireland,GBR,20,49.0,3.0625,23.91
+United Kingdom of Great Britain and Northern Ireland,GBR,20,50.0,3.125,24.24
+United Kingdom of Great Britain and Northern Ireland,GBR,20,51.0,3.1875,24.59
+United Kingdom of Great Britain and Northern Ireland,GBR,20,52.0,3.25,24.93
+United Kingdom of Great Britain and Northern Ireland,GBR,20,53.0,3.3125,25.25
+United Kingdom of Great Britain and Northern Ireland,GBR,20,54.0,3.375,25.59
+United Kingdom of Great Britain and Northern Ireland,GBR,20,55.0,3.4375,25.93
+United Kingdom of Great Britain and Northern Ireland,GBR,20,56.0,3.5,26.27
+United Kingdom of Great Britain and Northern Ireland,GBR,20,57.0,3.5625,26.6
+United Kingdom of Great Britain and Northern Ireland,GBR,20,58.0,3.625,26.94
+United Kingdom of Great Britain and Northern Ireland,GBR,20,59.0,3.6875,27.27
+United Kingdom of Great Britain and Northern Ireland,GBR,20,60.0,3.75,27.61
+United Kingdom of Great Britain and Northern Ireland,GBR,20,61.0,3.8125,27.93
+United Kingdom of Great Britain and Northern Ireland,GBR,20,62.0,3.875,28.28
+United Kingdom of Great Britain and Northern Ireland,GBR,20,63.0,3.9375,28.62
+United Kingdom of Great Britain and Northern Ireland,GBR,20,64.0,4.0,28.95
+United Kingdom of Great Britain and Northern Ireland,GBR,20,65.0,4.0625,29.28
+United Kingdom of Great Britain and Northern Ireland,GBR,20,66.0,4.125,29.61
+United Kingdom of Great Britain and Northern Ireland,GBR,20,67.0,4.1875,29.96
+United Kingdom of Great Britain and Northern Ireland,GBR,20,68.0,4.25,30.3
+United Kingdom of Great Britain and Northern Ireland,GBR,20,69.0,4.3125,30.62
+United Kingdom of Great Britain and Northern Ireland,GBR,20,70.0,4.375,30.96
+United Kingdom of Great Britain and Northern Ireland,GBR,20,70.4,4.4,31.1

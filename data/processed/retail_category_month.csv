@@ -1,0 +1,121 @@
+category,month,revenue_gbp,seasonal_index
+Bags & Accessories,1,56639.47,74.4
+Bags & Accessories,2,45715.16,60.1
+Bags & Accessories,3,68963.33,90.6
+Bags & Accessories,4,51734.595,68.0
+Bags & Accessories,5,68830.005,90.4
+Bags & Accessories,6,72673.155,95.5
+Bags & Accessories,7,65144.405,85.6
+Bags & Accessories,8,80825.48,106.2
+Bags & Accessories,9,101027.695,132.7
+Bags & Accessories,10,98585.70000000001,129.5
+Bags & Accessories,11,134432.77000000002,176.6
+Bags & Accessories,12,68842.345,90.4
+Cards & Stationery,1,56906.79,59.3
+Cards & Stationery,2,59242.97,61.8
+Cards & Stationery,3,87829.19,91.6
+Cards & Stationery,4,79609.47,83.0
+Cards & Stationery,5,84940.41500000001,88.5
+Cards & Stationery,6,90360.62,94.2
+Cards & Stationery,7,74023.875,77.2
+Cards & Stationery,8,78816.305,82.2
+Cards & Stationery,9,111897.025,116.6
+Cards & Stationery,10,151063.055,157.5
+Cards & Stationery,11,197792.16499999998,206.2
+Cards & Stationery,12,78711.895,82.0
+Christmas & Seasonal,1,9300.724999999999,36.7
+Christmas & Seasonal,2,9446.029999999999,37.3
+Christmas & Seasonal,3,11653.02,46.0
+Christmas & Seasonal,4,2425.54,9.6
+Christmas & Seasonal,5,1560.58,6.2
+Christmas & Seasonal,6,1901.13,7.5
+Christmas & Seasonal,7,7754.9400000000005,30.6
+Christmas & Seasonal,8,17189.36,67.9
+Christmas & Seasonal,9,51414.715,203.0
+Christmas & Seasonal,10,73685.82999999999,291.0
+Christmas & Seasonal,11,96267.86,380.2
+Christmas & Seasonal,12,21266.144999999997,84.0
+Garden & Outdoor,1,17821.8,86.1
+Garden & Outdoor,2,13159.71,63.6
+Garden & Outdoor,3,22232.050000000003,107.4
+Garden & Outdoor,4,22981.27,111.0
+Garden & Outdoor,5,26473.035,127.9
+Garden & Outdoor,6,23079.345,111.5
+Garden & Outdoor,7,21252.835,102.7
+Garden & Outdoor,8,16154.010000000002,78.1
+Garden & Outdoor,9,15602.98,75.4
+Garden & Outdoor,10,20232.675000000003,97.8
+Garden & Outdoor,11,25072.940000000002,121.2
+Garden & Outdoor,12,24272.505,117.3
+Home Decor,1,132725.195,73.9
+Home Decor,2,127688.28,71.1
+Home Decor,3,167017.7,93.0
+Home Decor,4,127324.475,70.9
+Home Decor,5,155734.665,86.7
+Home Decor,6,154164.445,85.9
+Home Decor,7,159653.49,88.9
+Home Decor,8,168294.075,93.7
+Home Decor,9,222782.07,124.1
+Home Decor,10,263031.03500000003,146.5
+Home Decor,11,311616.95,173.6
+Home Decor,12,164345.86,91.5
+Jewellery & Wearables,1,6997.129999999999,98.9
+Jewellery & Wearables,2,3924.4799999999996,55.4
+Jewellery & Wearables,3,5213.895,73.7
+Jewellery & Wearables,4,4792.485000000001,67.7
+Jewellery & Wearables,5,6048.8150000000005,85.5
+Jewellery & Wearables,6,7211.11,101.9
+Jewellery & Wearables,7,6404.015,90.5
+Jewellery & Wearables,8,6566.9400000000005,92.8
+Jewellery & Wearables,9,8305.035,117.3
+Jewellery & Wearables,10,8441.81,119.3
+Jewellery & Wearables,11,10678.035,150.9
+Jewellery & Wearables,12,10357.73,146.3
+Kitchen & Dining,1,174056.33000000002,87.1
+Kitchen & Dining,2,139910.32,70.0
+Kitchen & Dining,3,180238.09999999998,90.2
+Kitchen & Dining,4,144771.28999999998,72.4
+Kitchen & Dining,5,174503.97999999998,87.3
+Kitchen & Dining,6,187386.95500000002,93.8
+Kitchen & Dining,7,188510.975,94.3
+Kitchen & Dining,8,182611.005,91.4
+Kitchen & Dining,9,246621.94999999998,123.4
+Kitchen & Dining,10,240838.72,120.5
+Kitchen & Dining,11,327638.375,164.0
+Kitchen & Dining,12,210837.36000000002,105.5
+Lighting,1,65141.994999999995,94.9
+Lighting,2,40989.79,59.7
+Lighting,3,61156.845,89.1
+Lighting,4,50049.229999999996,72.9
+Lighting,5,59853.285,87.2
+Lighting,6,52793.275,76.9
+Lighting,7,48092.615000000005,70.1
+Lighting,8,49937.685,72.7
+Lighting,9,66371.515,96.7
+Lighting,10,90193.45999999999,131.4
+Lighting,11,142439.245,207.5
+Lighting,12,96715.465,140.9
+Other Gift & Everyday,1,58895.29,79.3
+Other Gift & Everyday,2,56597.125,76.2
+Other Gift & Everyday,3,78648.9,105.9
+Other Gift & Everyday,4,58646.235,79.0
+Other Gift & Everyday,5,73456.485,98.9
+Other Gift & Everyday,6,71961.045,96.9
+Other Gift & Everyday,7,58562.065,78.8
+Other Gift & Everyday,8,63139.68,85.0
+Other Gift & Everyday,9,76588.15,103.1
+Other Gift & Everyday,10,94249.34,126.9
+Other Gift & Everyday,11,120321.725,162.0
+Other Gift & Everyday,12,80324.295,108.1
+Toys & Games,1,24482.305,60.1
+Toys & Games,2,25412.68,62.4
+Toys & Games,3,40337.695,99.0
+Toys & Games,4,38907.83,95.5
+Toys & Games,5,40067.58,98.3
+Toys & Games,6,36168.97,88.8
+Toys & Games,7,31823.660000000003,78.1
+Toys & Games,8,36062.26,88.5
+Toys & Games,9,48840.2,119.9
+Toys & Games,10,59315.08500000001,145.6
+Toys & Games,11,75848.72,186.1
+Toys & Games,12,31702.485,77.8

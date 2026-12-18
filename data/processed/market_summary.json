@@ -1,0 +1,200 @@
+{
+  "n_economies": 217,
+  "n_scored": 150,
+  "pillar_weights": {
+    "market_size_score": 0.18,
+    "purchasing_power_score": 0.25,
+    "digital_readiness_score": 0.2,
+    "logistics_score": 0.27,
+    "trade_openness_score": 0.1
+  },
+  "priority_weights": {
+    "opportunity": 0.6,
+    "retail_signal": 0.25,
+    "shipping_cost": 0.15
+  },
+  "top_10_priority_markets": [
+    {
+      "priority_rank": 1,
+      "country": "Singapore",
+      "iso3": "SGP",
+      "priority_score": 84.7,
+      "market_opportunity_score": 94.4,
+      "retail_revenue_gbp": 13158.16,
+      "rate_8oz_usd": 7.93,
+      "tier": "Tier 1"
+    },
+    {
+      "priority_rank": 2,
+      "country": "Hong Kong SAR, China",
+      "iso3": "HKG",
+      "priority_score": 83.3,
+      "market_opportunity_score": 89.2,
+      "retail_revenue_gbp": 13666.45,
+      "rate_8oz_usd": 7.83,
+      "tier": "Tier 1"
+    },
+    {
+      "priority_rank": 3,
+      "country": "Sweden",
+      "iso3": "SWE",
+      "priority_score": 83.1,
+      "market_opportunity_score": 87.8,
+      "retail_revenue_gbp": 86081.14,
+      "rate_8oz_usd": 8.58,
+      "tier": "Tier 1"
+    },
+    {
+      "priority_rank": 4,
+      "country": "Germany",
+      "iso3": "DEU",
+      "priority_score": 82.4,
+      "market_opportunity_score": 87.5,
+      "retail_revenue_gbp": 376264.83,
+      "rate_8oz_usd": 9.57,
+      "tier": "Tier 1"
+    },
+    {
+      "priority_rank": 5,
+      "country": "Netherlands",
+      "iso3": "NLD",
+      "priority_score": 81.3,
+      "market_opportunity_score": 91.9,
+      "retail_revenue_gbp": 538045.39,
+      "rate_8oz_usd": 11.4,
+      "tier": "Tier 1"
+    },
+    {
+      "priority_rank": 6,
+      "country": "Switzerland",
+      "iso3": "CHE",
+      "priority_score": 79.2,
+      "market_opportunity_score": 92.6,
+      "retail_revenue_gbp": 94024.59,
+      "rate_8oz_usd": 11.4,
+      "tier": "Tier 2"
+    },
+    {
+      "priority_rank": 7,
+      "country": "United Kingdom",
+      "iso3": "GBR",
+      "priority_score": 78.6,
+      "market_opportunity_score": 81.8,
+      "retail_revenue_gbp": 16113343.35,
+      "rate_8oz_usd": 10.15,
+      "tier": "Tier 2"
+    },
+    {
+      "priority_rank": 8,
+      "country": "Ireland",
+      "iso3": "IRL",
+      "priority_score": 78.5,
+      "market_opportunity_score": 86.2,
+      "retail_revenue_gbp": 625928.27,
+      "rate_8oz_usd": 11.4,
+      "tier": "Tier 2"
+    },
+    {
+      "priority_rank": 9,
+      "country": "France",
+      "iso3": "FRA",
+      "priority_score": 76.9,
+      "market_opportunity_score": 78.8,
+      "retail_revenue_gbp": 304947.37,
+      "rate_8oz_usd": 9.56,
+      "tier": "Tier 2"
+    },
+    {
+      "priority_rank": 10,
+      "country": "Japan",
+      "iso3": "JPN",
+      "priority_score": 76.4,
+      "market_opportunity_score": 79.0,
+      "retail_revenue_gbp": 43023.909999999996,
+      "rate_8oz_usd": 8.44,
+      "tier": "Tier 2"
+    }
+  ],
+  "top_10_opportunity_markets": [
+    {
+      "country": "Singapore",
+      "iso3": "SGP",
+      "market_opportunity_score": 94.4,
+      "gdp_per_capita_usd": 98813.9788172877,
+      "internet_users_pct": 97.36776388,
+      "logistics_lpi_score": 4.3
+    },
+    {
+      "country": "Switzerland",
+      "iso3": "CHE",
+      "market_opportunity_score": 92.6,
+      "gdp_per_capita_usd": 114829.341555501,
+      "internet_users_pct": 97.32103855,
+      "logistics_lpi_score": 4.1
+    },
+    {
+      "country": "Netherlands",
+      "iso3": "NLD",
+      "market_opportunity_score": 91.9,
+      "gdp_per_capita_usd": 73131.3043252498,
+      "internet_users_pct": 97.00679779,
+      "logistics_lpi_score": 4.1
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso3": "ARE",
+      "market_opportunity_score": 91.3,
+      "gdp_per_capita_usd": 53364.9276893252,
+      "internet_users_pct": 100.0,
+      "logistics_lpi_score": 4.0
+    },
+    {
+      "country": "Denmark",
+      "iso3": "DNK",
+      "market_opportunity_score": 89.2,
+      "gdp_per_capita_usd": 78371.628367809,
+      "internet_users_pct": 99.76915157,
+      "logistics_lpi_score": 4.1
+    },
+    {
+      "country": "Hong Kong SAR, China",
+      "iso3": "HKG",
+      "market_opportunity_score": 89.2,
+      "gdp_per_capita_usd": 56950.0405662385,
+      "internet_users_pct": 95.75536971,
+      "logistics_lpi_score": 4.0
+    },
+    {
+      "country": "Sweden",
+      "iso3": "SWE",
+      "market_opportunity_score": 87.8,
+      "gdp_per_capita_usd": 63844.9321215908,
+      "internet_users_pct": 95.76629783,
+      "logistics_lpi_score": 4.0
+    },
+    {
+      "country": "Germany",
+      "iso3": "DEU",
+      "market_opportunity_score": 87.5,
+      "gdp_per_capita_usd": 61283.111169914,
+      "internet_users_pct": 94.58132765,
+      "logistics_lpi_score": 4.1
+    },
+    {
+      "country": "Ireland",
+      "iso3": "IRL",
+      "market_opportunity_score": 86.2,
+      "gdp_per_capita_usd": 124327.966098746,
+      "internet_users_pct": 97.18769836,
+      "logistics_lpi_score": 3.6
+    },
+    {
+      "country": "Belgium",
+      "iso3": "BEL",
+      "market_opportunity_score": 85.7,
+      "gdp_per_capita_usd": 60864.3338700755,
+      "internet_users_pct": 96.46077578,
+      "logistics_lpi_score": 4.0
+    }
+  ]
+}

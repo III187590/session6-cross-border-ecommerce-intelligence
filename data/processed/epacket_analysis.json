@@ -1,0 +1,18 @@
+{
+  "pooled_linear_fit": {
+    "slope_usd_per_lb": 8.012,
+    "slope_usd_per_oz": 0.5008,
+    "intercept_usd": 5.476,
+    "r2": 0.7198
+  },
+  "weight_range_oz": [
+    1.0,
+    70.4
+  ],
+  "destinations": 41,
+  "zones": 14,
+  "median_rate_1oz_usd": 5.46,
+  "median_rate_8oz_usd": 9.34,
+  "median_rate_16oz_usd": 12.84,
+  "median_rate_70_4oz_usd": 36.4
+}

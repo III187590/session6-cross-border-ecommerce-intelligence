@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-18T10:40:27",
+  "retail_cleaning": {
+    "raw_rows": 1067371,
+    "raw_profile": {
+      "raw_missing_description_rows": 4382,
+      "raw_missing_customer_id_rows": 243007,
+      "raw_cancellation_invoices": 19494,
+      "raw_nonpositive_quantity_rows": 22950,
+      "raw_nonpositive_price_rows": 6207,
+      "raw_duplicate_rows": 34335,
+      "raw_sheets": 2,
+      "raw_countries": 43,
+      "raw_unique_stockcodes": 5305
+    },
+    "duplicate_rows_removed": 34335,
+    "cancellation_rows_removed": 19104,
+    "nonpositive_quantity_rows_removed": 3393,
+    "nonpositive_price_rows_removed": 2626,
+    "missing_description_rows_removed": 0,
+    "missing_customer_id_rows_retained": 228488,
+    "non_product_rows_removed": 4354,
+    "partial_final_month_rows_excluded": 24756,
+    "extreme_outlier_rows_excluded": 10,
+    "extreme_outlier_revenue_excluded_gbp": 125857.64,
+    "analysis_rows": 978793,
+    "analysis_revenue_gbp": 18916296.41,
+    "analysis_period": "2009-12 to 2011-11",
+    "analysis_customers_known": 5825,
+    "analysis_countries": 43,
+    "total_rows_accounted": 1067371
+  },
+  "sources": {
+    "collected_at_utc": "2026-12-18T02:14:26+00:00",
+    "project": "Cross-Border E-commerce Intelligence Platform",
+    "world_bank_countries": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "records": 296
+    },
+    "world_bank_SP.POP.TOTL": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_NY.GDP.PCAP.CD": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_IT.NET.USER.ZS": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_IT.CEL.SETS.P2": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/IT.CEL.SETS.P2?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_SP.URB.TOTL.IN.ZS": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_LP.LPI.OVRL.XQ": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_PA.NUS.FCRF": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_PA.NUS.PPP": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PPP?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_FP.CPI.TOTL.ZG": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "world_bank_NE.EXP.GNFS.ZS": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=2018:2025",
+      "observations": 2128
+    },
+    "exchange_rates": {
+      "url": "https://open.er-api.com/v6/latest/USD",
+      "base": "USD",
+      "currencies": 166,
+      "time_last_update_utc": "Fri, 18 Dec 2026 00:02:31 +0000"
+    },
+    "dummyjson": {
+      "url": "https://dummyjson.com/products?limit=0",
+      "records": 194,
+      "snapshot": 0
+    },
+    "epacket_rates": {
+      "url": "https://www.efulfillmentservice.com/team-resources/2025-standard-plus/2025-standard-plus-shipping-rates/2025-standard-plus-epost-global-epacket-rates/",
+      "weights_oz": 71,
+      "rate_columns": 41
+    },
+    "online_retail_ii": {
+      "url": "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip",
+      "file": "data/raw/online_retail_II.xlsx",
+      "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+      "size_mb": 45.62
+    }
+  },
+  "notes": [
+    "Online Retail II is a UK-based online giftware retailer (2009-12 to 2011-12). 2011-12 is a partial month (ends 9 Dec 2011) and is excluded from analysis.",
+    "Extreme outliers (Quantity > 10,000 or Price > 500 GBP) are excluded from KPI tables; see extreme_outlier_rows_excluded.",
+    "Rows without Customer ID are retained in sales totals (13% of revenue) but excluded from customer counts.",
+    "DummyJSON 'weight' field ranges 1-10 and has no documented unit, so it is NOT used as physical weight; shipping burden is shown by parcel weight scenarios (4/8/16 oz).",
+    "ePacket rates are 2025 public rates from a US fulfillment provider. They are a proxy for weight-based international small-parcel pricing, not China Post quotes."
+  ]
+}

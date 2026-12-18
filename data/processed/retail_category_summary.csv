@@ -1,0 +1,11 @@
+category,line_items,orders,units,revenue_gbp,median_unit_price_gbp,avg_unit_price_gbp,unique_products,countries_sold,revenue_share_pct,top_country,top_country_share_pct,yoy_growth_pct
+Kitchen & Dining,231487,29755,2217319,4795850.72,2.55,2.16,748,43,25.35,United Kingdom,81.0,14.3
+Home Decor,198429,29418,1853179,4308756.48,2.51,2.33,873,41,22.78,United Kingdom,89.3,7.2
+Cards & Stationery,150513,24974,2011686,2302387.55,1.25,1.14,626,42,12.17,United Kingdom,84.7,-8.9
+Bags & Accessories,84448,19070,1077678,1826828.22,2.08,1.7,229,40,9.66,United Kingdom,87.3,10.9
+Other Gift & Everyday,112803,24640,1285677,1782780.67,1.95,1.39,812,43,9.42,United Kingdom,80.3,-15.6
+Lighting,68021,20372,933688,1647468.81,2.46,1.76,459,40,8.71,United Kingdom,89.8,-12.4
+Toys & Games,52799,18123,557438,977938.9400000001,2.55,1.75,189,42,5.17,United Kingdom,82.2,1.7
+Christmas & Seasonal,36238,9948,431070,607731.75,1.63,1.41,229,38,3.21,United Kingdom,86.4,16.3
+Garden & Outdoor,26497,12009,241519,496670.31,2.1,2.06,180,36,2.63,United Kingdom,88.5,-25.8
+Jewellery & Wearables,17558,5645,121686,169882.96,2.54,1.4,453,35,0.9,United Kingdom,90.2,-20.0

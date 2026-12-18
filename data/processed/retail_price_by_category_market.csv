@@ -1,0 +1,121 @@
+Country,category,line_items,orders,median_unit_price_gbp,p25_unit_price_gbp,p75_unit_price_gbp,revenue_gbp,uk_median_price,price_index_vs_uk,iso3
+Australia,Bags & Accessories,141,39,2.08,1.79,2.95,6979.72,2.08,100.0,AUS
+Australia,Cards & Stationery,350,59,1.06,0.42,2.3925,22087.62,1.25,84.8,AUS
+Australia,Christmas & Seasonal,55,24,1.95,1.25,3.12,7757.43,1.63,119.6,AUS
+Australia,Garden & Outdoor,42,20,1.95,1.7,3.55,1964.24,2.46,79.3,AUS
+Australia,Home Decor,249,60,3.75,1.65,6.75,21071.95,2.51,149.4,AUS
+Australia,Kitchen & Dining,559,66,1.65,1.45,3.75,66216.0,2.89,57.1,AUS
+Australia,Lighting,74,38,1.65,1.25,2.535,10390.57,2.46,67.1,AUS
+Australia,Other Gift & Everyday,172,42,1.65,0.85,4.15,16275.01,1.95,84.6,AUS
+Australia,Toys & Games,137,39,2.1,1.08,3.39,14852.21,2.95,71.2,AUS
+Belgium,Bags & Accessories,344,86,1.95,0.85,2.95,6729.22,2.08,93.8,BEL
+Belgium,Cards & Stationery,387,97,0.85,0.42,1.25,5667.87,1.25,68.0,BEL
+Belgium,Christmas & Seasonal,54,23,1.65,0.85,2.95,954.39,1.63,101.2,BEL
+Belgium,Garden & Outdoor,47,29,1.95,1.75,4.0,937.88,2.46,79.3,BEL
+Belgium,Home Decor,307,89,3.75,1.8199999999999998,5.2,6520.11,2.51,149.4,BEL
+Belgium,Kitchen & Dining,1028,129,1.95,1.65,4.15,21545.63,2.89,67.5,BEL
+Belgium,Lighting,92,47,1.65,1.25,2.95,2132.7799999999997,2.46,67.1,BEL
+Belgium,Other Gift & Everyday,338,109,2.95,1.45,4.95,7154.83,1.95,151.3,BEL
+Belgium,Toys & Games,194,83,1.95,0.85,2.85,3577.39,2.95,66.1,BEL
+Channel Islands,Bags & Accessories,113,27,2.08,1.95,2.95,6095.57,2.08,100.0,
+Channel Islands,Cards & Stationery,281,34,1.25,0.65,2.55,6333.71,1.25,100.0,
+Channel Islands,Christmas & Seasonal,66,16,1.45,0.85,2.1,1464.11,1.63,89.0,
+Channel Islands,Home Decor,403,39,7.49,2.1,8.25,9926.72,2.51,298.4,
+Channel Islands,Kitchen & Dining,358,38,2.08,1.5,4.95,8498.9,2.89,72.0,
+Channel Islands,Lighting,74,25,1.65,0.95,2.95,2020.57,2.46,67.1,
+Channel Islands,Other Gift & Everyday,110,42,2.55,1.65,4.95,4847.04,1.95,130.8,
+Channel Islands,Toys & Games,111,28,3.39,1.65,5.95,4354.0,2.95,114.9,
+Denmark,Cards & Stationery,135,28,0.42,0.42,1.25,6566.4400000000005,1.25,33.6,DNK
+Denmark,Home Decor,122,27,2.95,1.25,3.75,8137.3,2.51,117.5,DNK
+Denmark,Kitchen & Dining,241,38,1.95,1.65,3.75,20970.989999999998,2.89,67.5,DNK
+Denmark,Other Gift & Everyday,99,28,1.45,0.435,2.95,11819.18,1.95,74.4,DNK
+Denmark,Toys & Games,51,26,1.25,0.42,2.325,3589.8,2.95,42.4,DNK
+EIRE,Bags & Accessories,919,291,2.1,1.65,2.95,33485.78,2.08,101.0,IRL
+EIRE,Cards & Stationery,2272,425,1.25,0.65,2.08,59817.11,1.25,100.0,IRL
+EIRE,Christmas & Seasonal,741,183,1.25,0.85,2.95,23150.23,1.63,76.7,IRL
+EIRE,Garden & Outdoor,588,236,2.95,1.65,5.95,17818.260000000002,2.46,119.9,IRL
+EIRE,Home Decor,3240,491,2.95,1.45,6.75,146728.59,2.51,117.5,IRL
+EIRE,Jewellery & Wearables,247,96,2.95,1.65,4.25,5298.34,2.55,115.7,IRL
+EIRE,Kitchen & Dining,4679,501,2.95,1.45,4.95,202118.56,2.89,102.1,IRL
+EIRE,Lighting,1046,355,2.1,1.25,2.95,41249.35,2.46,85.4,IRL
+EIRE,Other Gift & Everyday,2093,488,2.55,1.25,4.95,65921.83,1.95,130.8,IRL
+EIRE,Toys & Games,954,355,2.1,1.25,3.75,30340.22,2.95,71.2,IRL
+France,Bags & Accessories,1256,333,2.08,0.85,2.95,28168.12,2.08,100.0,FRA
+France,Cards & Stationery,2438,462,0.85,0.42,1.45,49404.56,1.25,68.0,FRA
+France,Christmas & Seasonal,281,105,1.45,0.85,2.95,5389.139999999999,1.63,89.0,FRA
+France,Garden & Outdoor,352,173,1.95,1.45,5.95,7961.42,2.46,79.3,FRA
+France,Home Decor,1361,366,2.95,1.25,4.25,33088.68,2.51,117.5,FRA
+France,Jewellery & Wearables,98,58,1.65,0.85,2.55,1586.3999999999999,2.55,64.7,FRA
+France,Kitchen & Dining,3841,516,1.69,1.65,2.95,93460.95999999999,2.89,58.5,FRA
+France,Lighting,474,279,1.69,1.65,2.55,18225.64,2.46,68.7,FRA
+France,Other Gift & Everyday,1788,454,1.95,1.25,4.95,44775.56,1.95,100.0,FRA
+France,Toys & Games,967,336,1.95,0.85,2.55,22886.89,2.95,66.1,FRA
+Germany,Bags & Accessories,1565,433,2.08,0.85,2.55,38106.0,2.08,100.0,DEU
+Germany,Cards & Stationery,2928,538,0.85,0.42,1.65,53567.12,1.25,68.0,DEU
+Germany,Christmas & Seasonal,345,143,1.65,0.85,2.55,8490.36,1.63,101.2,DEU
+Germany,Garden & Outdoor,363,206,1.95,1.65,5.95,10848.05,2.46,79.3,DEU
+Germany,Home Decor,1967,502,2.1,1.25,4.25,50851.57,2.51,83.7,DEU
+Germany,Jewellery & Wearables,112,73,1.65,1.45,3.3600000000000003,2496.68,2.55,64.7,DEU
+Germany,Kitchen & Dining,4689,643,2.08,1.45,4.15,122304.5,2.89,72.0,DEU
+Germany,Lighting,495,278,1.65,1.45,2.95,13992.38,2.46,67.1,DEU
+Germany,Other Gift & Everyday,2175,545,2.1,1.25,4.15,56445.54,1.95,107.7,DEU
+Germany,Toys & Games,848,368,1.95,1.25,2.95,19162.63,2.95,66.1,DEU
+Japan,Bags & Accessories,50,16,2.25,1.35,2.95,2925.0699999999997,2.08,108.2,JPN
+Japan,Cards & Stationery,133,21,1.25,0.42,2.1,8295.63,1.25,100.0,JPN
+Japan,Kitchen & Dining,75,14,1.95,1.45,3.3200000000000003,6423.98,2.89,67.5,JPN
+Japan,Other Gift & Everyday,91,26,1.45,0.85,2.95,11233.47,1.95,74.4,JPN
+Japan,Toys & Games,50,18,1.25,0.5750000000000001,1.65,3763.9,2.95,42.4,JPN
+Netherlands,Bags & Accessories,525,114,1.65,0.85,2.08,62673.07,2.08,79.3,NLD
+Netherlands,Cards & Stationery,914,135,0.85,0.42,1.45,61530.01,1.25,68.0,NLD
+Netherlands,Christmas & Seasonal,163,61,0.85,0.72,1.79,16831.71,1.63,52.1,NLD
+Netherlands,Garden & Outdoor,45,27,1.95,1.65,2.1,4151.11,2.46,79.3,NLD
+Netherlands,Home Decor,723,138,1.45,1.06,2.55,88909.37,2.51,57.8,NLD
+Netherlands,Kitchen & Dining,1404,163,1.65,1.25,3.25,164107.3,2.89,57.1,NLD
+Netherlands,Lighting,208,95,1.65,0.9249999999999999,2.55,39014.76,2.46,67.1,NLD
+Netherlands,Other Gift & Everyday,600,145,1.95,1.25,3.75,66037.03,1.95,100.0,NLD
+Netherlands,Toys & Games,280,104,1.65,1.25,2.55,32546.51,2.95,55.9,NLD
+Portugal,Bags & Accessories,386,59,2.08,1.65,2.55,9114.25,2.08,100.0,PRT
+Portugal,Cards & Stationery,402,64,0.85,0.42,1.45,5481.23,1.25,68.0,PRT
+Portugal,Christmas & Seasonal,84,18,0.85,0.85,2.08,1226.3899999999999,1.63,52.1,PRT
+Portugal,Garden & Outdoor,47,25,2.1,1.25,5.45,736.22,2.46,85.4,PRT
+Portugal,Home Decor,249,61,2.25,1.25,3.75,4739.7,2.51,89.6,PRT
+Portugal,Kitchen & Dining,684,74,2.55,1.65,4.95,16367.08,2.89,88.2,PRT
+Portugal,Lighting,55,26,1.95,1.45,2.95,995.04,2.46,79.3,PRT
+Portugal,Other Gift & Everyday,252,63,2.55,1.25,4.25,3751.47,1.95,130.8,PRT
+Portugal,Toys & Games,139,47,2.1,1.25,3.75,2313.75,2.95,71.2,PRT
+Spain,Bags & Accessories,246,68,2.1,1.25,3.25,5215.16,2.08,101.0,ESP
+Spain,Cards & Stationery,676,104,1.25,0.42,1.65,14485.95,1.25,100.0,ESP
+Spain,Christmas & Seasonal,146,34,0.85,0.85,2.55,2005.26,1.63,52.1,ESP
+Spain,Garden & Outdoor,57,41,1.45,1.25,3.75,834.92,2.46,58.9,ESP
+Spain,Home Decor,524,107,2.25,1.25,4.95,14040.12,2.51,89.6,ESP
+Spain,Kitchen & Dining,1016,122,2.55,1.45,4.95,37875.98,2.89,88.2,ESP
+Spain,Lighting,190,62,2.95,1.25,4.15,5744.66,2.46,119.9,ESP
+Spain,Other Gift & Everyday,405,95,2.1,1.25,4.25,11415.78,1.95,107.7,ESP
+Spain,Toys & Games,216,81,2.1,1.25,2.95,5576.14,2.95,71.2,ESP
+Sweden,Bags & Accessories,90,31,1.85,0.85,2.4749999999999996,5523.71,2.08,88.9,SWE
+Sweden,Cards & Stationery,292,67,1.25,0.65,1.65,18422.55,1.25,100.0,SWE
+Sweden,Christmas & Seasonal,75,24,1.25,0.85,2.95,3990.38,1.63,76.7,SWE
+Sweden,Home Decor,101,48,2.1,1.25,2.95,5186.35,2.51,83.7,SWE
+Sweden,Kitchen & Dining,337,73,1.65,0.55,2.55,28700.55,2.89,57.1,SWE
+Sweden,Lighting,63,25,1.65,1.1,2.55,2607.91,2.46,67.1,SWE
+Sweden,Other Gift & Everyday,151,56,1.65,1.25,3.35,8628.8,1.95,84.6,SWE
+Sweden,Toys & Games,149,55,1.45,0.65,2.55,12158.23,2.95,49.2,SWE
+Switzerland,Bags & Accessories,249,54,2.1,1.25,3.35,10053.19,2.08,101.0,CHE
+Switzerland,Cards & Stationery,583,65,0.85,0.42,1.65,12089.75,1.25,68.0,CHE
+Switzerland,Christmas & Seasonal,82,30,1.65,0.85,2.95,2236.56,1.63,101.2,CHE
+Switzerland,Garden & Outdoor,62,26,1.95,1.7249999999999999,3.9000000000000004,1571.51,2.46,79.3,CHE
+Switzerland,Home Decor,509,70,2.95,1.45,6.75,19948.3,2.51,117.5,CHE
+Switzerland,Kitchen & Dining,858,74,1.95,1.45,4.15,27883.12,2.89,67.5,CHE
+Switzerland,Lighting,162,47,2.55,1.45,3.75,5546.86,2.46,103.7,CHE
+Switzerland,Other Gift & Everyday,369,70,1.69,0.85,4.25,10661.15,1.95,86.7,CHE
+Switzerland,Toys & Games,175,46,1.95,0.85,2.95,3730.37,2.95,66.1,CHE
+United Kingdom,Bags & Accessories,77836,17303,2.08,1.66,3.25,1594022.8,2.08,100.0,GBR
+United Kingdom,Cards & Stationery,137162,22611,1.25,0.65,2.55,1950908.18,1.25,100.0,GBR
+United Kingdom,Christmas & Seasonal,33787,9171,1.63,0.85,2.95,525141.99,1.63,100.0,GBR
+United Kingdom,Garden & Outdoor,24575,11061,2.46,1.65,4.95,439389.21,2.46,100.0,GBR
+United Kingdom,Home Decor,186706,27111,2.51,1.28,5.95,3849499.27,2.51,100.0,GBR
+United Kingdom,Jewellery & Wearables,16871,5265,2.55,0.85,4.25,153242.57,2.55,100.0,GBR
+United Kingdom,Kitchen & Dining,208213,26958,2.89,1.65,4.95,3885434.61,2.89,100.0,GBR
+United Kingdom,Lighting,64460,18874,2.46,1.25,3.39,1479970.02,2.46,100.0,GBR
+United Kingdom,Other Gift & Everyday,102860,22190,1.95,1.25,3.95,1432157.07,1.95,100.0,GBR
+United Kingdom,Toys & Games,47816,16313,2.95,1.65,5.06,803577.63,2.95,100.0,GBR
