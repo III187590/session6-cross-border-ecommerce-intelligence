@@ -6,6 +6,8 @@ A working prototype that turns five real public data sources into a market-entry
 
 The project covers the full pipeline: **collect → clean → integrate → analyse → visualise → recommend**. The interactive dashboard is built with Streamlit and Plotly.
 
+**Deliverables:** a working Streamlit dashboard (`app.py`), a 10-page PDF business report (`reports/Cross-Border_E-commerce_Insight_Report.pdf`), and the reproducible pipeline below.
+
 ---
 
 ## 1. What it answers
@@ -169,7 +171,9 @@ python src/preprocess.py
 python src/analyze.py
 # 4. tests
 python -m pytest -q
-# 5. dashboard
+# 5. rebuild the PDF report (requires Microsoft Edge on Windows)
+python src/build_report_pdf.py
+# 6. dashboard
 streamlit run app.py
 ```
 
@@ -196,7 +200,8 @@ cross-border-ecommerce-intelligence/
 ├── src/
 │   ├── collect_data.py            # 5 public sources
 │   ├── preprocess.py              # cleaning, categories, aggregates
-│   └── analyze.py                 # country panel + scoring
+│   ├── analyze.py                 # country panel + scoring
+│   └── build_report_pdf.py        # Markdown report → styled PDF (Edge + PyMuPDF)
 ├── tests/
 │   ├── test_pipeline_data.py      # 9 data-validation tests
 │   └── test_dashboard.py          # 2 Streamlit smoke/interaction tests
@@ -204,7 +209,9 @@ cross-border-ecommerce-intelligence/
 │   ├── raw/                       # snapshots (git-ignored)
 │   └── processed/                 # analysis-ready CSV/JSON (committed)
 ├── reports/
-│   └── insight_report.md          # written business report
+│   ├── insight_report.md          # written business report (source)
+│   ├── insight_report.html        # print-ready report with SVG charts
+│   └── Cross-Border_E-commerce_Insight_Report.pdf  # final PDF report
 ```
 
 ---
