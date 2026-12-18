@@ -378,7 +378,7 @@ def build_html() -> str:
 def export_pdf() -> None:
     edge = find_edge()
     html_text = build_html()
-    REPORT_HTML.write_text(html_text, encoding="utf-8")
+    REPORT_HTML.write_text(html_text, encoding="utf-8", newline="\n")
 
     with tempfile.TemporaryDirectory(prefix="ecom_report_") as profile_dir:
         cmd = [
